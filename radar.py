@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""StreamRush Radar — surveillance des nouveaux clips Twitch, 100 % API officielle Twitch (Helix, jeton d'application).
+Toutes les 30 min : clips des dernières 48 h de chaque streamer suivi, vues, croissance (vues/heure depuis le passage
+précédent). Écrit data/clips.json (historique) et data/ranking.json / RANKING.md (classement). Aucune vidéo téléchargée."""
+import datetime as dt, json, os, urllib.parse, urllib.request
+from pathlib import Path
+
+STREAMERS = [l.strip().lower() for l in Path("streamers.txt").read_text().split() if l.strip() and not l.startswith("#")]
+CID, SEC = os.environ.get("TWITCH_CLIENT_ID", ""), os.environ.get("TWITCH_CLIENT_SECRET", "")
+DATA = Path("data"); DATA.mkdir(exist_ok=True)
+
+
+def req(url, data=None, headers=None):
+    r = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None, headers=headers or {})
+    with urllib.request.urlopen(r, timeout=30) as f:
+        return json.loads(f.read())
+
+
+def main():
+    if not CID or not SEC:
+        print("Secrets TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET absents : rien à faire"); return
+    tok = req("https://id.twitch.tv/oauth2/token", {"client_id": CID, "client_secret": SEC, "grant_type": "client_credentials"})["access_token"]
+    H = {"Client-Id": CID, "Authorization": f"Bearer {tok}"}
+    users = {}
+    for i in range(0, len(STREAMERS), 100):
+        q = "&".join(f"login={x}" for x in STREAMERS[i:i + 100])
+        users.update({u["login"]: u["id"] for u in req(f"https://api.twitch.tv/helix/users?{q}", headers=H)["data"]})
+    now = dt.datetime.now(dt.timezone.utc); since = (now - dt.timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    hist = json.loads((DATA / "clips.json").read_text()) if (DATA / "clips.json").exists() else {}
+    ts = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    for login, bid in users.items():
+        cur = None
+        for _ in range(3):
+            url = f"https://api.twitch.tv/helix/clips?broadcaster_id={bid}&started_at={since}&first=50" + (f"&after={cur}" if cur else "")
+            r = req(url, headers=H)
+            for c in r["data"]:
+                h = hist.setdefault(c["id"], {"login": login, "title": c["title"][:100], "created_at": c["created_at"],
+                                              "duration": c["duration"], "url": c["url"], "vod_offset": c.get("vod_offset"),
+                                              "game_id": c.get("game_id"), "samples": []})
+                h["samples"] = (h["samples"] + [[ts, c["view_count"]]])[-60:]
+            cur = r.get("pagination", {}).get("cursor")
+            if not cur:
+                break
+    # nettoyage : on garde 7 jours
+    cutoff = (now - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    hist = {k: v for k, v in hist.items() if v["created_at"] >= cutoff}
+    (DATA / "clips.json").write_text(json.dumps(hist, ensure_ascii=False))
+    rows = []
+    for k, v in hist.items():
+        s = v["samples"]
+        if not s or s[-1][0] != ts:
+            continue
+        views = s[-1][1]
+        age_h = max(0.25, (now - dt.datetime.fromisoformat(v["created_at"].replace("Z", "+00:00"))).total_seconds() / 3600)
+        if len(s) >= 2:
+            t0 = dt.datetime.fromisoformat(s[-2][0].replace("Z", "+00:00"))
+            growth = (views - s[-2][1]) / max(0.25, (now - t0).total_seconds() / 3600)
+        else:
+            growth = views / age_h
+        if not 10 <= v["duration"] <= 62:
+            continue
+        rows.append({"id": k, "login": v["login"], "title": v["title"], "views": views, "views_per_hour": round(growth, 1),
+                     "age_h": round(age_h, 1), "duration": v["duration"], "url": v["url"],
+                     "score": round(growth * 2 + views / age_h, 1)})
+    rows.sort(key=lambda r: -r["score"])
+    (DATA / "ranking.json").write_text(json.dumps({"updated": ts, "top": rows[:60]}, ensure_ascii=False, indent=1))
+    L = [f"# Radar StreamRush — {ts}", "", "| # | Streamer | Clip | Vues | Vues/h | Âge (h) | Durée |", "|---|---|---|---|---|---|---|"]
+    L += [f"| {i+1} | {r['login']} | [{r['title'][:50] or '(sans titre)'}]({r['url']}) | {r['views']} | {r['views_per_hour']} | {r['age_h']} | {r['duration']:.0f} s |"
+          for i, r in enumerate(rows[:40])]
+    Path("RANKING.md").write_text("\n".join(L), encoding="utf-8")
+    print(f"{len(users)} streamers, {len(rows)} clips classés")
+
+
+if __name__ == "__main__":
+    main()

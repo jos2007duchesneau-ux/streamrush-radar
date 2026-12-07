@@ -1,0 +1,17 @@
+# Streamers suivis (logins Twitch). La surveillance n'est PAS une autorisation de republier :
+# StreamRush ne publie que les créateurs autorisés par écrit (cloud/clip_rights.json du dépôt privé).
+lacy
+jasontheween
+kaicenat
+clix
+stableronaldo
+jynxzi
+plaqueboymax
+preme
+marlon
+fanum
+duke
+agent00
+caseoh_
+extraemily
+sketch
