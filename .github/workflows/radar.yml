@@ -18,5 +18,5 @@ jobs:
         run: python3 radar.py
       - run: |
           git config user.name "streamrush-radar"; git config user.email "radar@streamrush.invalid"
-          git add -A data RANKING.md && git commit -qm "radar $(date -u +%FT%H:%MZ)" || exit 0
+          git add -A data RANKING.md 2>/dev/null; git add -A data && git commit -qm "radar $(date -u +%FT%H:%MZ)" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; done

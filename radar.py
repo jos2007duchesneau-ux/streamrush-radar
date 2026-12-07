@@ -23,7 +23,12 @@ def req(url, data=None, headers=None):
 def main():
     if not CID or not SEC:
         print("Secrets TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET absents : rien à faire"); return
-    tok = req("https://id.twitch.tv/oauth2/token", {"client_id": CID, "client_secret": SEC, "grant_type": "client_credentials"})["access_token"]
+    try:
+        tok = req("https://id.twitch.tv/oauth2/token", {"client_id": CID, "client_secret": SEC, "grant_type": "client_credentials"})["access_token"]
+    except SystemExit as e:                       # identifiants refusés : état lisible, pas d'échec répété toutes les 30 min
+        (DATA / "status.json").write_text(json.dumps({"ok": False, "at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                                      "error": "Twitch a refusé les identifiants de l'application (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET) : " + str(e)[:160]}, ensure_ascii=False, indent=1))
+        print(e); return
     H = {"Client-Id": CID, "Authorization": f"Bearer {tok}"}
     users = {}
     for i in range(0, len(STREAMERS), 100):
@@ -72,6 +77,7 @@ def main():
     L += [f"| {i+1} | {r['login']} | [{r['title'][:50] or '(sans titre)'}]({r['url']}) | {r['views']} | {r['views_per_hour']} | {r['age_h']} | {r['duration']:.0f} s |"
           for i, r in enumerate(rows[:40])]
     Path("RANKING.md").write_text("\n".join(L), encoding="utf-8")
+    (DATA / "status.json").write_text(json.dumps({"ok": True, "at": ts, "streamers": len(users), "clips_ranked": len(rows)}, indent=1))
     print(f"{len(users)} streamers, {len(rows)} clips classés")
 
 
