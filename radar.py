@@ -35,6 +35,8 @@ def main():
         tok = req("https://id.twitch.tv/oauth2/token", {"client_id": CID, "client_secret": SEC, "grant_type": "client_credentials"})["access_token"]
     except SystemExit as e:                       # identifiants refusés : état lisible, pas d'échec répété toutes les 30 min
         print(json.dumps([diag("TWITCH_CLIENT_ID", RAW_CID, CID), diag("TWITCH_CLIENT_SECRET", RAW_SEC, SEC)], ensure_ascii=False))
+        import hashlib   # empreinte du Client ID (identifiant public, pas un secret) pour savoir de quelle application il vient
+        print("empreinte Client ID :", hashlib.sha256(CID.encode()).hexdigest()[:10])
         try:                                       # le Client ID existe-t-il ? (point d'accès public, sans secret)
             req("https://id.twitch.tv/oauth2/validate", headers={"Authorization": "OAuth invalid"})
         except SystemExit as v:
