@@ -37,6 +37,9 @@ def main():
         print(json.dumps([diag("TWITCH_CLIENT_ID", RAW_CID, CID), diag("TWITCH_CLIENT_SECRET", RAW_SEC, SEC)], ensure_ascii=False))
         import hashlib   # empreinte du Client ID (identifiant public, pas un secret) pour savoir de quelle application il vient
         print("empreinte Client ID :", hashlib.sha256(CID.encode()).hexdigest()[:10])
+        # 6 caractères d'empreinte SHA-256 du secret : impossible d'en déduire le secret (30 caractères aléatoires),
+        # mais permet de vérifier que GitHub contient bien la valeur copiée depuis Twitch
+        print("empreinte secret (6) :", hashlib.sha256(SEC.encode()).hexdigest()[:6])
         try:                                       # le Client ID existe-t-il ? (point d'accès public, sans secret)
             req("https://id.twitch.tv/oauth2/validate", headers={"Authorization": "OAuth invalid"})
         except SystemExit as v:
