@@ -2,7 +2,7 @@
 """StreamRush Radar — surveillance des nouveaux clips Twitch, 100 % API officielle Twitch (Helix, jeton d'application).
 Toutes les 30 min : clips des dernières 48 h de chaque streamer suivi, vues, croissance (vues/heure depuis le passage
 précédent). Écrit data/clips.json (historique) et data/ranking.json / RANKING.md (classement). Aucune vidéo téléchargée."""
-import datetime as dt, json, os, urllib.parse, urllib.request
+import datetime as dt, json, os, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 STREAMERS = [l.strip().lower() for l in Path("streamers.txt").read_text().split() if l.strip() and not l.startswith("#")]
@@ -11,9 +11,13 @@ DATA = Path("data"); DATA.mkdir(exist_ok=True)
 
 
 def req(url, data=None, headers=None):
-    r = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None, headers=headers or {})
-    with urllib.request.urlopen(r, timeout=30) as f:
-        return json.loads(f.read())
+    h = {"User-Agent": "StreamRushRadar/1.0 (+https://github.com/jos2007duchesneau-ux/streamrush-radar)", **(headers or {})}
+    r = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None, headers=h)
+    try:
+        with urllib.request.urlopen(r, timeout=30) as f:
+            return json.loads(f.read())
+    except urllib.error.HTTPError as e:   # journal sans secret : chemin de l'URL + message de Twitch
+        raise SystemExit(f"Twitch {e.code} sur {urllib.parse.urlparse(url).path} : {e.read()[:300].decode(errors='replace')}")
 
 
 def main():
