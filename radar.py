@@ -6,7 +6,15 @@ import datetime as dt, json, os, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 STREAMERS = [l.strip().lower() for l in Path("streamers.txt").read_text().split() if l.strip() and not l.startswith("#")]
-CID, SEC = os.environ.get("TWITCH_CLIENT_ID", ""), os.environ.get("TWITCH_CLIENT_SECRET", "")
+RAW_CID, RAW_SEC = os.environ.get("TWITCH_CLIENT_ID", ""), os.environ.get("TWITCH_CLIENT_SECRET", "")
+CID, SEC = RAW_CID.strip().strip('"').strip("'").strip(), RAW_SEC.strip().strip('"').strip("'").strip()
+
+
+def diag(name, raw, clean):
+    """Diagnostic SANS révéler la valeur : longueurs, espaces/retours à la ligne, guillemets, caractères hors [a-z0-9]."""
+    return {"secret": name, "longueur_brute": len(raw), "longueur_nettoyee": len(clean),
+            "espaces_ou_retours_ligne": raw != raw.strip(), "guillemets": any(q in raw for q in "\"'"),
+            "caracteres_inattendus": sum(1 for c in clean if not c.isalnum()), "majuscules": any(c.isupper() for c in clean)}
 DATA = Path("data"); DATA.mkdir(exist_ok=True)
 
 
@@ -26,6 +34,11 @@ def main():
     try:
         tok = req("https://id.twitch.tv/oauth2/token", {"client_id": CID, "client_secret": SEC, "grant_type": "client_credentials"})["access_token"]
     except SystemExit as e:                       # identifiants refusés : état lisible, pas d'échec répété toutes les 30 min
+        print(json.dumps([diag("TWITCH_CLIENT_ID", RAW_CID, CID), diag("TWITCH_CLIENT_SECRET", RAW_SEC, SEC)], ensure_ascii=False))
+        try:                                       # le Client ID existe-t-il ? (point d'accès public, sans secret)
+            req("https://id.twitch.tv/oauth2/validate", headers={"Authorization": "OAuth invalid"})
+        except SystemExit as v:
+            print("contrôle validate (attendu 401) :", str(v)[:120])
         (DATA / "status.json").write_text(json.dumps({"ok": False, "at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                                       "error": "Twitch a refusé les identifiants de l'application (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET) : " + str(e)[:160]}, ensure_ascii=False, indent=1))
         print(e); return
