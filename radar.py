@@ -29,9 +29,9 @@ def req(url, data=None, headers=None):
 
 
 def main():
+    global CID, SEC
     if not CID or not SEC:
         print("Secrets TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET absents : rien à faire"); return
-    global CID, SEC
     def token(cid, sec):
         return req("https://id.twitch.tv/oauth2/token", {"client_id": cid, "client_secret": sec, "grant_type": "client_credentials"})["access_token"]
     try:
