@@ -2,10 +2,11 @@ name: radar
 on:
   schedule:
     - cron: "7,37 * * * *"
+    - cron: "22,52 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
-concurrency: {group: radar, cancel-in-progress: false}
+concurrency: {group: radar, cancel-in-progress: true}
 jobs:
   radar:
     runs-on: ubuntu-latest

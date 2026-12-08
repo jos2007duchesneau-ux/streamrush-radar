@@ -1,17 +1,32 @@
-# Streamers suivis (logins Twitch). La surveillance n'est PAS une autorisation de republier :
-# StreamRush ne publie que les créateurs autorisés par écrit (cloud/clip_rights.json du dépôt privé).
+# Streamers suivis (logins Twitch) — ~30 fixes ; le radar ajoute jusqu'à 50 au total avec les émergents (lives IRL/Just Chatting).
+# Surveillance ≠ autorisation : seuls les créateurs de authorized.txt peuvent être republiés.
 lacy
 jasontheween
+preme
 kaicenat
+caseoh_
+jynxzi
 clix
 stableronaldo
-jynxzi
 plaqueboymax
-preme
 marlon
 fanum
 duke
 agent00
-caseoh_
 extraemily
 sketch
+xqc
+hasanabi
+ludwig
+emiru
+zoil
+sakurashymko
+yourragegaming
+silky
+arky
+nickeh30
+ninja
+tfue
+tarik
+shroud
+summit1g
