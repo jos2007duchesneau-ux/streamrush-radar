@@ -112,6 +112,8 @@ def main():
         if not s or s[-1][0] != ts or not 10 <= v["duration"] <= 62:
             continue
         views = s[-1][1]
+        if views < 150 and v["login"] not in AUTH:      # trop peu de vues pour juger (évite les extrapolations de clips neufs)
+            continue
         age_h = max(0.25, (now - iso(v["created_at"])).total_seconds() / 3600)
         # vitesse ACTUELLE : relevé précédent espacé d'au moins 20 min ; sinon (clip tout neuf) vues / âge si < 3 h
         vel, basis = None, "aucun relevé précédent"
@@ -119,8 +121,8 @@ def main():
             dh = (now - iso(t0)).total_seconds() / 3600
             if dh >= 0.33:
                 vel, basis = (views - v0) / dh, f"Δ sur {dh:.1f} h"; break
-        if vel is None and age_h <= 3:
-            vel, basis = views / age_h, "clip neuf (< 3 h) : vues ÷ âge"
+        if vel is None and age_h <= 3 and views >= 300:
+            vel, basis = views / max(age_h, 1.0), "clip neuf (< 3 h) : vues ÷ âge (≥ 1 h)"
         vel = vel or 0.0
         irl = v.get("game_id") in IRL_GAMES
         humor = len(HUMOR.findall(v["title"])); share = len(SHARE.findall(v["title"]))
