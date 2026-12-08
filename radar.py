@@ -112,7 +112,7 @@ def main():
         if not s or s[-1][0] != ts or not 10 <= v["duration"] <= 62:
             continue
         views = s[-1][1]
-        if views < 150 and v["login"] not in AUTH:      # trop peu de vues pour juger (évite les extrapolations de clips neufs)
+        if views < 500 and v["login"] not in AUTH:      # trop peu de vues pour juger (évite les extrapolations de clips neufs)
             continue
         age_h = max(0.25, (now - iso(v["created_at"])).total_seconds() / 3600)
         # vitesse ACTUELLE : relevé précédent espacé d'au moins 20 min ; sinon (clip tout neuf) vues / âge si < 3 h
@@ -135,6 +135,8 @@ def main():
                      "category": IRL_GAMES.get(v.get("game_id"), "jeu/autre"), "humor_hints": humor, "share_hints": share,
                      "authorized": auth, "url": v["url"], "thumbnail": v.get("thumbnail"), "score": round(score, 2)})
     rows.sort(key=lambda r: -r["score"])
+    per = {}                                                   # diversité : au plus 2 clips par streamer dans le top général
+    rows = [r for r in rows if r["authorized"] or per.setdefault(r["login"], []).append(1) or len(per[r["login"]]) <= 2]
     auth_rows = [r for r in rows if r["authorized"]]
     (DATA / "ranking.json").write_text(json.dumps({"updated": ts, "streamers": len(users), "top": rows[:80],
                                                    "top_authorized": auth_rows[:40]}, ensure_ascii=False, indent=1))
