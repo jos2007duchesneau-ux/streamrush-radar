@@ -1,0 +1,24 @@
+{
+ "_doc": "Potentiel YouTube Shorts par streamer (veille quotidienne des Shorts de clippeurs tiers, 72 h). Mis \u00e0 jour depuis la veille StreamRush.",
+ "updated": "2026-12-08T20:27+00:00",
+ "factors": {
+  "clix": 1.25,
+  "plaqueboymax": 0.6,
+  "adinross": 0.6,
+  "lacy": 1.3,
+  "stableronaldo": 1.24,
+  "jynxzi": 1.4,
+  "duke": 0.6,
+  "marlon": 1.18,
+  "silky": 1.17,
+  "jasontheween": 1.15,
+  "caseoh_": 1.24,
+  "extraemily": 0.6,
+  "kaicenat": 1.4,
+  "fanum": 0.6,
+  "emiru": 0.63,
+  "ishowspeed": 1.37,
+  "n3on": 1.22,
+  "xqc": 0.7
+ }
+}

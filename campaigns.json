@@ -1,0 +1,10 @@
+{
+ "_doc": "Fenêtres de campagnes (règles officielles Reach / Content Rewards). Seuls les clips Twitch issus de ces VOD, entre ces positions, sont autorisés pour ces campagnes. after = clips créés après cette date seulement.",
+ "windows": [
+  {"login": "stableronaldo", "video_id": "2951372661", "start": "1:21:10", "end": "3:22:00", "campaign": "CORE Gaming 229a8097", "tags": "#Fortnite #Stableronaldo"},
+  {"login": "lacy", "video_id": "2951415949", "start": "0:47:40", "end": "2:48:10", "campaign": "CORE Gaming 229a8097", "tags": "#Fortnite #Lacy"},
+  {"login": "emiru", "video_id": "2944650569", "start": "5:34:02", "end": "7:39:02", "campaign": "Emiru 71fd4b6c", "tags": "#fortnitecreative #uefn"},
+  {"login": "extraemily", "video_id": "2944718982", "start": "4:11:11", "end": "6:18:36", "campaign": "Emiru 71fd4b6c", "tags": "#fortnitecreative #uefn"}
+ ],
+ "after": {"clix": "2026-12-05T18:00:00Z"}
+}

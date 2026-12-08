@@ -18,6 +18,12 @@ def _list(f):
     return [x for x in out if re.fullmatch(r"[a-z0-9_]{3,25}", x)]
 
 FIXED, AUTH = _list("streamers.txt"), set(_list("authorized.txt"))
+TRENDS = json.loads(Path("trends.json").read_text()).get("factors", {}) if Path("trends.json").exists() else {}
+CAMP = json.loads(Path("campaigns.json").read_text()) if Path("campaigns.json").exists() else {"windows": [], "after": {}}
+
+
+def hms(x):
+    return sum(int(p) * k for p, k in zip(reversed(x.split(":")), (1, 60, 3600)))
 MAX_STREAMERS = 50
 RAW_CID, RAW_SEC = os.environ.get("TWITCH_CLIENT_ID", ""), os.environ.get("TWITCH_CLIENT_SECRET", "")
 CID, SEC = RAW_CID.strip().strip('"').strip("'").strip(), RAW_SEC.strip().strip('"').strip("'").strip()
@@ -97,6 +103,7 @@ def main():
                 h = hist.setdefault(c["id"], {"login": login, "title": c["title"][:100], "created_at": c["created_at"],
                                               "duration": c["duration"], "url": c["url"], "game_id": c.get("game_id"),
                                               "thumbnail": c.get("thumbnail_url"), "samples": []})
+                h["video_id"], h["vod_offset"] = c.get("video_id"), c.get("vod_offset")
                 h["samples"] = (h["samples"] + [[ts, c["view_count"]]])[-60:]
             cur = r.get("pagination", {}).get("cursor")
             if not cur:
@@ -127,13 +134,40 @@ def main():
         irl = v.get("game_id") in IRL_GAMES
         humor = len(HUMOR.findall(v["title"])); share = len(SHARE.findall(v["title"]))
         fresh = math.exp(-age_h / 24)                      # fraîcheur : ~0,37 à 24 h, ~0,14 à 48 h
-        auth = v["login"] in AUTH
+        auth = v["login"] in AUTH and v["created_at"] >= CAMP.get("after", {}).get(v["login"], "")
+        trend = TRENDS.get(v["login"], 1.0)                 # potentiel mesuré sur YouTube Shorts (veille quotidienne)
         score = (math.log1p(vel) * 3 + math.log1p(views) * 1.2) * (0.4 + fresh) * (1.35 if irl else 0.8) \
-            * (1 + 0.15 * min(humor, 3) + 0.08 * min(share, 3)) * (1.5 if auth else 1.0)
+            * (1 + 0.15 * min(humor, 3) + 0.08 * min(share, 3)) * (1.5 if auth else 1.0) * trend
         rows.append({"id": k, "login": v["login"], "title": v["title"], "views": views, "velocity_vph": round(vel, 1),
                      "velocity_basis": basis, "age_h": round(age_h, 1), "duration": v["duration"], "irl": irl,
                      "category": IRL_GAMES.get(v.get("game_id"), "jeu/autre"), "humor_hints": humor, "share_hints": share,
-                     "authorized": auth, "url": v["url"], "thumbnail": v.get("thumbnail"), "score": round(score, 2)})
+                     "authorized": auth, "yt_trend": trend, "url": v["url"], "thumbnail": v.get("thumbnail"), "score": round(score, 2)})
+    # 3b) clips des fenêtres de campagne (VOD précises) : Get Videos -> Get Clips de la période -> filtre video_id + position
+    camp_rows = []
+    for w in CAMP.get("windows", []):
+        try:
+            bid = users.get(w["login"]) or req(f"https://api.twitch.tv/helix/users?login={w['login']}", headers=H)["data"][0]["id"]
+            vids = req(f"https://api.twitch.tv/helix/videos?id={w['video_id']}", headers=H)["data"]
+            if not vids:
+                continue
+            v0 = iso(vids[0]["created_at"]); a, b = hms(w["start"]), hms(w["end"])
+            s0 = (v0 + dt.timedelta(seconds=a - 600)).strftime("%Y-%m-%dT%H:%M:%SZ"); s1 = (v0 + dt.timedelta(seconds=b + 600)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            cur = None
+            for _ in range(4):
+                r = req(f"https://api.twitch.tv/helix/clips?broadcaster_id={bid}&started_at={s0}&ended_at={s1}&first=100" + (f"&after={cur}" if cur else ""), headers=H)
+                for c in r["data"]:
+                    off = c.get("vod_offset")
+                    if c.get("video_id") == w["video_id"] and off is not None and a <= off <= b and 10 <= c["duration"] <= 62:
+                        camp_rows.append({"id": c["id"], "login": w["login"], "title": c["title"][:100], "views": c["view_count"],
+                                          "vod_offset": off, "duration": c["duration"], "campaign": w["campaign"], "tags": w["tags"],
+                                          "created_at": c["created_at"], "url": c["url"], "yt_trend": TRENDS.get(w["login"], 1.0)})
+                cur = r.get("pagination", {}).get("cursor")
+                if not cur:
+                    break
+        except SystemExit as e:
+            print("fenêtre", w["login"], e)
+    camp_rows.sort(key=lambda r: -r["views"] * r["yt_trend"])
+    (DATA / "campaign_clips.json").write_text(json.dumps({"updated": ts, "clips": camp_rows[:150]}, ensure_ascii=False, indent=1))
     rows.sort(key=lambda r: -r["score"])
     per = {}                                                   # diversité : au plus 2 clips par streamer dans le top général
     rows = [r for r in rows if r["authorized"] or per.setdefault(r["login"], []).append(1) or len(per[r["login"]]) <= 2]
@@ -150,9 +184,14 @@ def main():
     md = [f"# Radar StreamRush — {ts}", "", f"{len(users)} streamers suivis ({len(FIXED)} fixes + {len(users) - len(FIXED)} émergents), "
           f"{len(rows)} clips classés.", "", "## Meilleur potentiel (tous streamers)", *table(rows, 30), "",
           "## Créateurs AUTORISÉS (republication permise par écrit)", *table(auth_rows, 20), "",
+          "## Fenêtres de campagne (clips des VOD autorisées, triés par vues × potentiel YouTube)",
+          "| # | Streamer | Clip | Vues | Position VOD | Campagne | Hashtags |", "|---|---|---|---|---|---|---|",
+          *[f"| {i+1} | {r['login']} | [{(r['title'][:48] or '(sans titre)').replace('|', '/')}]({r['url']}) | {r['views']} | "
+            f"{r['vod_offset'] // 3600}:{r['vod_offset'] % 3600 // 60:02d}:{r['vod_offset'] % 60:02d} | {r['campaign']} | {r['tags']} |"
+            for i, r in enumerate(camp_rows[:25])], "",
           "## Streamers émergents (lives IRL / Just Chatting)", ", ".join(extra[:35]) or "—"]
     Path("RANKING.md").write_text("\n".join(md), encoding="utf-8")
-    status(ok=True, at=ts, streamers=len(users), emerging=len(users) - len(FIXED), clips_ranked=len(rows), secrets_inverses=swapped)
+    status(ok=True, at=ts, campaign_clips=len(camp_rows), streamers=len(users), emerging=len(users) - len(FIXED), clips_ranked=len(rows), secrets_inverses=swapped)
     print(f"{len(users)} streamers ({len(users) - len(FIXED)} émergents), {len(rows)} clips classés ; secrets inversés : {swapped}")
 
 
