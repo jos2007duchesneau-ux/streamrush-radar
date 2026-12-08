@@ -1,5 +1,6 @@
 {
- "ok": false,
- "at": "2026-12-08T18:53:20Z",
- "error": "Twitch a refusé les identifiants de l'application (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET) : Twitch 400 sur /oauth2/token : {\"status\":400,\"message\":\"invalid client\"}\n"
+ "ok": true,
+ "at": "2026-12-08T18:59:26Z",
+ "streamers": 15,
+ "clips_ranked": 1106
 }
