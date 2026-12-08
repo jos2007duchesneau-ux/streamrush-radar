@@ -2,20 +2,13 @@
 """StreamRush Radar — surveillance des nouveaux clips Twitch, 100 % API officielle Twitch (Helix, jeton d'application).
 Toutes les 30 min : clips des dernières 48 h de chaque streamer suivi, vues, croissance (vues/heure depuis le passage
 précédent). Écrit data/clips.json (historique) et data/ranking.json / RANKING.md (classement). Aucune vidéo téléchargée."""
-import datetime as dt, json, os, urllib.error, urllib.parse, urllib.request
+import datetime as dt, json, os, re, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
-STREAMERS = [l.strip().lower() for l in Path("streamers.txt").read_text().split() if l.strip() and not l.startswith("#")]
+STREAMERS = [l.split("#")[0].strip().lower() for l in Path("streamers.txt").read_text().splitlines()]
+STREAMERS = [x for x in STREAMERS if re.fullmatch(r"[a-z0-9_]{3,25}", x)]
 RAW_CID, RAW_SEC = os.environ.get("TWITCH_CLIENT_ID", ""), os.environ.get("TWITCH_CLIENT_SECRET", "")
 CID, SEC = RAW_CID.strip().strip('"').strip("'").strip(), RAW_SEC.strip().strip('"').strip("'").strip()
-
-
-def diag(name, raw, clean):
-    """Diagnostic SANS révéler la valeur : longueurs, espaces/retours à la ligne, guillemets, caractères hors [a-z0-9]."""
-    return {"secret": name, "longueur_brute": len(raw), "longueur_nettoyee": len(clean),
-            "espaces_ou_retours_ligne": raw != raw.strip(), "guillemets": any(q in raw for q in "\"'"),
-            "caracteres_inattendus": sum(1 for c in clean if not c.isalnum()), "majuscules": any(c.isupper() for c in clean)}
-DATA = Path("data"); DATA.mkdir(exist_ok=True)
 
 
 def req(url, data=None, headers=None):
@@ -42,16 +35,6 @@ def main():
             CID, SEC = SEC, CID
             print("NOTE : TWITCH_CLIENT_ID et TWITCH_CLIENT_SECRET sont inversés dans GitHub ; ordre corrigé automatiquement")
     except SystemExit as e:                       # identifiants refusés : état lisible, pas d'échec répété toutes les 30 min
-        print(json.dumps([diag("TWITCH_CLIENT_ID", RAW_CID, CID), diag("TWITCH_CLIENT_SECRET", RAW_SEC, SEC)], ensure_ascii=False))
-        import hashlib   # empreinte du Client ID (identifiant public, pas un secret) pour savoir de quelle application il vient
-        print("empreinte Client ID :", hashlib.sha256(CID.encode()).hexdigest()[:10])
-        # 6 caractères d'empreinte SHA-256 du secret : impossible d'en déduire le secret (30 caractères aléatoires),
-        # mais permet de vérifier que GitHub contient bien la valeur copiée depuis Twitch
-        print("empreinte secret (6) :", hashlib.sha256(SEC.encode()).hexdigest()[:6])
-        try:                                       # le Client ID existe-t-il ? (point d'accès public, sans secret)
-            req("https://id.twitch.tv/oauth2/validate", headers={"Authorization": "OAuth invalid"})
-        except SystemExit as v:
-            print("contrôle validate (attendu 401) :", str(v)[:120])
         (DATA / "status.json").write_text(json.dumps({"ok": False, "at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                                                       "error": "Twitch a refusé les identifiants de l'application (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET) : " + str(e)[:160]}, ensure_ascii=False, indent=1))
         print(e); return
