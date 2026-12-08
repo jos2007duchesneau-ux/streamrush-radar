@@ -10,6 +10,8 @@ STREAMERS = [x for x in STREAMERS if re.fullmatch(r"[a-z0-9_]{3,25}", x)]
 RAW_CID, RAW_SEC = os.environ.get("TWITCH_CLIENT_ID", ""), os.environ.get("TWITCH_CLIENT_SECRET", "")
 CID, SEC = RAW_CID.strip().strip('"').strip("'").strip(), RAW_SEC.strip().strip('"').strip("'").strip()
 
+DATA = Path("data"); DATA.mkdir(exist_ok=True)
+
 
 def req(url, data=None, headers=None):
     h = {"User-Agent": "StreamRushRadar/1.0 (+https://github.com/jos2007duchesneau-ux/streamrush-radar)", **(headers or {})}
