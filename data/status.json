@@ -1,5 +1,5 @@
 {
  "ok": false,
- "at": "2026-12-08T18:08:56Z",
- "error": "Twitch a refusé les identifiants de l'application (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET) : Twitch 403 sur /oauth2/token : {\"status\":403,\"message\":\"invalid client secret\"}\n"
+ "at": "2026-12-08T18:53:20Z",
+ "error": "Twitch a refusé les identifiants de l'application (TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET) : Twitch 400 sur /oauth2/token : {\"status\":400,\"message\":\"invalid client\"}\n"
 }
