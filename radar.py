@@ -31,8 +31,16 @@ def req(url, data=None, headers=None):
 def main():
     if not CID or not SEC:
         print("Secrets TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET absents : rien à faire"); return
+    global CID, SEC
+    def token(cid, sec):
+        return req("https://id.twitch.tv/oauth2/token", {"client_id": cid, "client_secret": sec, "grant_type": "client_credentials"})["access_token"]
     try:
-        tok = req("https://id.twitch.tv/oauth2/token", {"client_id": CID, "client_secret": SEC, "grant_type": "client_credentials"})["access_token"]
+        try:
+            tok = token(CID, SEC)
+        except SystemExit:
+            tok = token(SEC, CID)                 # secrets inversés dans GitHub : on essaie l'autre ordre
+            CID, SEC = SEC, CID
+            print("NOTE : TWITCH_CLIENT_ID et TWITCH_CLIENT_SECRET sont inversés dans GitHub ; ordre corrigé automatiquement")
     except SystemExit as e:                       # identifiants refusés : état lisible, pas d'échec répété toutes les 30 min
         print(json.dumps([diag("TWITCH_CLIENT_ID", RAW_CID, CID), diag("TWITCH_CLIENT_SECRET", RAW_SEC, SEC)], ensure_ascii=False))
         import hashlib   # empreinte du Client ID (identifiant public, pas un secret) pour savoir de quelle application il vient
