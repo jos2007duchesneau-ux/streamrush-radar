@@ -1,44 +1,64 @@
-# Radar StreamRush — 2026-12-08T18:59:26Z
+# Radar StreamRush — 2026-12-08T19:11:07Z
 
-| # | Streamer | Clip | Vues | Vues/h | Âge (h) | Durée |
-|---|---|---|---|---|---|---|
-| 1 | kaicenat | [marvel announcement](https://www.twitch.tv/kaicenat/clip/ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT) | 36900 | 2160.4 | 17.1 | 29 s |
-| 2 | caseoh_ | [what](https://www.twitch.tv/caseoh_/clip/LittleMildPorpoiseCoolStoryBro-9iXRgT1pDnX8QCJb) | 5166 | 185.1 | 27.9 | 60 s |
-| 3 | jynxzi | [PARDON???](https://www.twitch.tv/jynxzi/clip/FragileJazzyApeTheTarFu-LooMK45idLIC-1CD) | 6885 | 176.2 | 39.1 | 18 s |
-| 4 | kaicenat | [kai is being in a marvel movie thanking the fans](https://www.twitch.tv/kaicenat/clip/BillowingHeadstrongPigBrokeBack-jywq7JbSJEID5SFq) | 3095 | 175.5 | 17.6 | 30 s |
-| 5 | caseoh_ | [gotta yield](https://www.twitch.tv/caseoh_/clip/ComfortableHyperHareArgieB8-T70b81Rue6lDaEK9) | 620 | 146.5 | 4.2 | 60 s |
-| 6 | lacy | [Lacy Speaks On CORE Being Sponsored By Gentle Mons](https://www.twitch.tv/lacy/clip/HomelyArtsySandpiperArsonNoSexy-oXkoeQLgSqMwOGSL) | 1809 | 124.4 | 14.5 | 30 s |
-| 7 | caseoh_ | [cinema](https://www.twitch.tv/caseoh_/clip/SpunkyBoldDaikonTriHard-2Ae46_6_ajCEvtdk) | 2440 | 87.5 | 27.9 | 60 s |
-| 8 | jynxzi | [kid tries to get in jynxzi's hotel room while they](https://www.twitch.tv/jynxzi/clip/IncredulousHungryTitanHoneyBadger-x9Kb5cPn9rFS1Cua) | 2775 | 70.7 | 39.2 | 60 s |
-| 9 | stableronaldo | [ron plays new season of fn](https://www.twitch.tv/stableronaldo/clip/AdorableHelplessIcecreamRaccAttack-7L-BV_KcrtGqFdGh) | 3083 | 68.9 | 44.7 | 19 s |
-| 10 | lacy | [a](https://www.twitch.tv/lacy/clip/PlainFunnyTroutOSsloth-N8wkMT7WzQ1DLGiT) | 2880 | 64.2 | 44.9 | 16 s |
-| 11 | caseoh_ | [people](https://www.twitch.tv/caseoh_/clip/CrackyCogentDoveFeelsBadMan-eWa8hjPzC9WQsPGo) | 248 | 58.4 | 4.2 | 60 s |
-| 12 | clix | [1](https://www.twitch.tv/clix/clip/GrotesqueAuspiciousFlyKappaWealth-R9i1SkbYP_HRI5Aq) | 1147 | 56.7 | 20.2 | 60 s |
-| 13 | caseoh_ | [ggs](https://www.twitch.tv/caseoh_/clip/ShakingBrightEmuNotATK-6HVArVavg0iEdgmP) | 1594 | 56.2 | 28.3 | 60 s |
-| 14 | kaicenat | [w](https://www.twitch.tv/kaicenat/clip/HandsomeConfidentAdminTBTacoLeft-7r7NcfBxk8AW5Jou) | 913 | 51.7 | 17.7 | 30 s |
-| 15 | caseoh_ | [LMAO](https://www.twitch.tv/caseoh_/clip/StupidHandsomeSandstormWOOP-e6ryjP4nVHex3jj5) | 786 | 50.7 | 15.5 | 16 s |
-| 16 | lacy | [Lacy Glazes Kai Cenat For Getting Copyright Permis](https://www.twitch.tv/lacy/clip/CloudyThankfulParrotKappaClaus-jNhoQkb5L_GDjQRB) | 621 | 42.9 | 14.5 | 30 s |
-| 17 | caseoh_ | [just jump in](https://www.twitch.tv/caseoh_/clip/NaiveImportantDumplingsRiPepperonis-UwOogaeK2JmSN0NZ) | 1128 | 39.8 | 28.3 | 40 s |
-| 18 | jasontheween | [jason says the word](https://www.twitch.tv/jasontheween/clip/AggressiveGeniusCheesecakeSoBayed-YCevS_BFLcdISgY0) | 1610 | 39.4 | 40.8 | 14 s |
-| 19 | plaqueboymax | [LAST SONG WARS OF 2026](https://www.twitch.tv/plaqueboymax/clip/CrowdedEnergeticOxTheThing-EsA4IMPoHvBD884R) | 1610 | 39.4 | 40.9 | 58 s |
-| 20 | kaicenat | [?](https://www.twitch.tv/kaicenat/clip/ClearBreakablePassionfruitCeilingCat-SmmesZjHBom_FjsA) | 662 | 37.3 | 17.7 | 60 s |
-| 21 | caseoh_ | [ok bud](https://www.twitch.tv/caseoh_/clip/PrettiestNimbleSproutKappa-J_ilvIoqghS0W0Nj) | 1023 | 36.2 | 28.3 | 60 s |
-| 22 | lacy | [a](https://www.twitch.tv/lacy/clip/ModernRelievedSquirrelHeyGuys-sEkfh_32wZdJPvqT) | 1591 | 35.6 | 44.7 | 20 s |
-| 23 | caseoh_ | [tweaking](https://www.twitch.tv/caseoh_/clip/InventiveGorgeousShieldPanicBasket-QK77aUXEqUIPevEO) | 1001 | 35.0 | 28.6 | 60 s |
-| 24 | extraemily | [Emily got injured during the Nylon Party](https://www.twitch.tv/extraemily/clip/PolishedGloriousBillFailFish-rAQ-QUukGb8lWuSr) | 1560 | 34.3 | 45.5 | 60 s |
-| 25 | caseoh_ | [yup](https://www.twitch.tv/caseoh_/clip/EvilRenownedPorpoiseGivePLZ-7pf9m1IK7Immw51m) | 966 | 34.1 | 28.3 | 43 s |
-| 26 | agent00 | [z](https://www.twitch.tv/agent00/clip/BreakableEncouragingAppleHassanChop-J0t86hhwWIvmaOYW) | 1605 | 34.1 | 47.0 | 22 s |
-| 27 | caseoh_ | [age](https://www.twitch.tv/caseoh_/clip/FancyColdEndivePastaThat--K0zp3jQcbXTLsZh) | 116 | 33.5 | 3.5 | 60 s |
-| 28 | clix | [Clix insane first eval game, teamed up with veno x](https://www.twitch.tv/clix/clip/CrackyVenomousHyenaPRChase-h5mF8fb9kTaGnEQO) | 639 | 32.8 | 19.5 | 30 s |
-| 29 | jynxzi | [gooning mid match](https://www.twitch.tv/jynxzi/clip/WrongBlushingMonkeyPoooound-r-SfXOuRWsywuFel) | 597 | 28.5 | 20.9 | 26 s |
-| 30 | caseoh_ | [he loves it](https://www.twitch.tv/caseoh_/clip/EnticingColdSalsifySoonerLater-8hlNCPdDZfNKPmzM) | 96 | 27.9 | 3.4 | 60 s |
-| 31 | stableronaldo | [Joe Bart is in Stables Chat](https://www.twitch.tv/stableronaldo/clip/WonderfulPricklySwallowTheRinger-HQ6PZ3l6mWJ08hur) | 1196 | 27.3 | 43.9 | 24 s |
-| 32 | kaicenat | [?](https://www.twitch.tv/kaicenat/clip/EphemeralJollyGooseGrammarKing-0b1i4iRFzIzoYfqR) | 465 | 26.7 | 17.4 | 60 s |
-| 33 | lacy | [titties](https://www.twitch.tv/lacy/clip/ScrumptiousHeartlessPancakeTheRinger-WpsbdLVzWINsjLGi) | 1166 | 26.0 | 44.8 | 30 s |
-| 34 | caseoh_ | [look at this](https://www.twitch.tv/caseoh_/clip/PatientConsiderateBatFUNgineer-fM4iKaAavJRD58mh) | 361 | 26.0 | 13.9 | 51 s |
-| 35 | lacy | [a](https://www.twitch.tv/lacy/clip/AlluringThankfulHornetTheRinger-2w1h6uEZrNadtS0r) | 1077 | 24.2 | 44.5 | 11 s |
-| 36 | lacy | [Lacy reacts to core boys in doomsday😂](https://www.twitch.tv/lacy/clip/TameCrypticVampireTheRinger-yfTK0uFdRl6ItlAw) | 320 | 22.3 | 14.4 | 32 s |
-| 37 | lacy | [a](https://www.twitch.tv/lacy/clip/SneakyResilientTildeStrawBeary-5V6UiJujoK_q3S3n) | 932 | 21.0 | 44.4 | 38 s |
-| 38 | lacy | [a](https://www.twitch.tv/lacy/clip/TangibleTardyUdonFloof-GZ0V1a22BpkCPEKE) | 750 | 19.4 | 38.7 | 17 s |
-| 39 | clix | [a](https://www.twitch.tv/clix/clip/AttractiveVastPuffinPJSugar-YKGYxMe0hAOL-Jn5) | 868 | 18.8 | 46.3 | 22 s |
-| 40 | lacy | [a](https://www.twitch.tv/lacy/clip/SquarePoisedAyeayeJebaited-zSmRA9jh6EXN2Suq) | 784 | 18.5 | 42.5 | 60 s |
+42 streamers suivis (30 fixes + 12 émergents), 2176 clips classés.
+
+## Meilleur potentiel (tous streamers)
+| # | Streamer | Clip | Vues | Vitesse actuelle | Âge | Catégorie | Autorisé |
+|---|---|---|---|---|---|---|---|
+| 1 | peachjars | [cooking competition with Julia and Arther](https://www.twitch.tv/peachjars/clip/OnerousAbstruseOrangeSuperVinlin-5SIAl76ttWTIzCge) | 109 | 130.6/h (clip neuf (< 3 h) : vues ÷ âge) | 0.8 h | Just Chatting | — |
+| 2 | qoqsik | [ups](https://www.twitch.tv/qoqsik/clip/FilthyLuckyDolphinFeelsBadMan-dnCshDPa7hVIwOyg) | 274 | 177.9/h (clip neuf (< 3 h) : vues ÷ âge) | 1.5 h | Just Chatting | — |
+| 3 | qoqsik | [Qoqsik about living in Poland](https://www.twitch.tv/qoqsik/clip/TawdryObliqueMomRedCoat-SJib130bfIlV7vLn) | 53 | 87.2/h (clip neuf (< 3 h) : vues ÷ âge) | 0.6 h | Just Chatting | — |
+| 4 | qoqsik | [press conference](https://www.twitch.tv/qoqsik/clip/PlainDarkJuiceSSSsss-xtdHbLkEpdgMcLqv) | 125 | 67.6/h (clip neuf (< 3 h) : vues ÷ âge) | 1.8 h | Just Chatting | — |
+| 5 | qoqsik | [For now...](https://www.twitch.tv/qoqsik/clip/CrunchyBlindingSmoothieDogFace-B7T81DJ47bWZW129) | 59 | 34.9/h (clip neuf (< 3 h) : vues ÷ âge) | 1.7 h | Just Chatting | — |
+| 6 | qoqsik | [Hugo knows about every fart](https://www.twitch.tv/qoqsik/clip/DifferentProtectiveJuiceOpieOP-TR1VO5Dcoldtb1wX) | 52 | 31.7/h (clip neuf (< 3 h) : vues ÷ âge) | 1.6 h | Just Chatting | — |
+| 7 | qoqsik | [Im bored](https://www.twitch.tv/qoqsik/clip/LittleTemperedMushroomEleGiggle-VEFy6aE6HxcJR8Ix) | 55 | 27.7/h (clip neuf (< 3 h) : vues ÷ âge) | 2.0 h | Just Chatting | — |
+| 8 | qoqsik | [Luxemburg Toilet](https://www.twitch.tv/qoqsik/clip/PolishedObedientBananaNononoCat-13I-0WuxyvmRKsQb) | 29 | 30.6/h (clip neuf (< 3 h) : vues ÷ âge) | 0.9 h | Just Chatting | — |
+| 9 | qoqsik | [we are not hu...](https://www.twitch.tv/qoqsik/clip/ResilientBlazingSwanCoolCat-5JGgXWXuNkrQXYG3) | 28 | 25.7/h (clip neuf (< 3 h) : vues ÷ âge) | 1.1 h | Just Chatting | — |
+| 10 | qoqsik | [Busted](https://www.twitch.tv/qoqsik/clip/QuaintSlickChickpeaFloof-FYQ_LUSw039Dgr3g) | 30 | 19.3/h (clip neuf (< 3 h) : vues ÷ âge) | 1.6 h | Just Chatting | — |
+| 11 | lacy | [Lacy Speaks On CORE Being Sponsored By Gentle Mo](https://www.twitch.tv/lacy/clip/HomelyArtsySandpiperArsonNoSexy-oXkoeQLgSqMwOGSL) | 1835 | 0.0/h (aucun relevé précédent) | 14.7 h | Just Chatting | ✅ |
+| 12 | qoqsik | [leak](https://www.twitch.tv/qoqsik/clip/HelplessApatheticLampNotATK-MOEKRaVdLn6GfGDF) | 25 | 16.3/h (clip neuf (< 3 h) : vues ÷ âge) | 1.5 h | Just Chatting | — |
+| 13 | yonnajay | [notjing](https://www.twitch.tv/yonnajay/clip/SucculentModernPorpoiseStoneLightning-aJdzkr9jV78YrfZx) | 7 | 21.6/h (clip neuf (< 3 h) : vues ÷ âge) | 0.3 h | IRL | — |
+| 14 | lacy | [Lacy Glazes Kai Cenat For Getting Copyright Perm](https://www.twitch.tv/lacy/clip/CloudyThankfulParrotKappaClaus-jNhoQkb5L_GDjQRB) | 627 | 0.0/h (aucun relevé précédent) | 14.7 h | Just Chatting | ✅ |
+| 15 | qoqsik | [Ass is itchy, hold on](https://www.twitch.tv/qoqsik/clip/CrazyRefinedSwallowShadyLulu-F-M9CNorALAc0_P1) | 11 | 11.1/h (clip neuf (< 3 h) : vues ÷ âge) | 1.0 h | Just Chatting | — |
+| 16 | lacy | [Lacy reacts to core boys in doomsday😂](https://www.twitch.tv/lacy/clip/TameCrypticVampireTheRinger-yfTK0uFdRl6ItlAw) | 325 | 0.0/h (aucun relevé précédent) | 14.6 h | Just Chatting | ✅ |
+| 17 | tfue | [RAT A BIG ONE RIGHT HERE](https://www.twitch.tv/tfue/clip/WimpySleepyJaguarTBCheesePull-26Z4lU9FGg8Md3cS) | 23 | 67.1/h (clip neuf (< 3 h) : vues ÷ âge) | 0.3 h | jeu/autre | — |
+| 18 | chloe__irl | [Talking pretty girl, Chloé misses the turn.](https://www.twitch.tv/chloe__irl/clip/ExuberantObliqueJayFutureMan-g1IxONX9o857yxW5) | 13 | 5.5/h (clip neuf (< 3 h) : vues ÷ âge) | 2.4 h | IRL | — |
+| 19 | kaicenat | [marvel announcement](https://www.twitch.tv/kaicenat/clip/ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT) | 37250 | 0.0/h (aucun relevé précédent) | 17.3 h | Just Chatting | — |
+| 20 | chloe__irl | [This guy is steaming](https://www.twitch.tv/chloe__irl/clip/LachrymoseTawdryHyenaCoolCat-ZgQnK83Botgp6qtF) | 9 | 7.4/h (clip neuf (< 3 h) : vues ÷ âge) | 1.2 h | IRL | — |
+| 21 | qoqsik | [LM<AOOOO](https://www.twitch.tv/qoqsik/clip/PluckyPowerfulStinkbugPMSTwin-z02bvPuoRj8-5mnT) | 5 | 8.5/h (clip neuf (< 3 h) : vues ÷ âge) | 0.6 h | Just Chatting | — |
+| 22 | peachjars | [Apothicary Diary vs Sherwood RenFair](https://www.twitch.tv/peachjars/clip/PeppyBrainyCockroachTwitchRaid-MBNoWw33KOha-NLy) | 6 | 6.3/h (clip neuf (< 3 h) : vues ÷ âge) | 1.0 h | Just Chatting | — |
+| 23 | qoqsik | [yeah we helped with the conversation regard what](https://www.twitch.tv/qoqsik/clip/HandsomeDeterminedBarracudaMingLee-MLtXlknO_D6-hmOw) | 2 | 5.9/h (clip neuf (< 3 h) : vues ÷ âge) | 0.3 h | Just Chatting | — |
+| 24 | lacy | [Lacy Talks About Meeting Post Malone! 😂](https://www.twitch.tv/lacy/clip/BombasticEntertainingLorisWoofer-o5iQLjYLR6C3NSE8) | 166 | 0.0/h (aucun relevé précédent) | 14.7 h | Just Chatting | ✅ |
+| 25 | yonnajay | [only time will tell 😭](https://www.twitch.tv/yonnajay/clip/PunchyExuberantBeaverAMPEnergyCherry-0evzlOjg6E6z8GEU) | 1 | 3.8/h (clip neuf (< 3 h) : vues ÷ âge) | 0.3 h | IRL | — |
+| 26 | qoqsik | [velcuz #2](https://www.twitch.tv/qoqsik/clip/BadResilientLettuceAllenHuhu-EtK3kaQDNBZ3KWVm) | 8 | 6.1/h (clip neuf (< 3 h) : vues ÷ âge) | 1.3 h | Just Chatting | — |
+| 27 | qoqsik | [who this?](https://www.twitch.tv/qoqsik/clip/FreezingBlazingTapirWoofer-SV99vB9bzTd4ioqN) | 7 | 4.9/h (clip neuf (< 3 h) : vues ÷ âge) | 1.4 h | Just Chatting | — |
+| 28 | chloe__irl | [The roundabout that tips you over](https://www.twitch.tv/chloe__irl/clip/PhilanthropicEsteemedYamNotATK-2NdlLjLbzO4zSMaf) | 8 | 5.6/h (clip neuf (< 3 h) : vues ÷ âge) | 1.4 h | IRL | — |
+| 29 | chloe__irl | [We'll have, we'll have, we'll have 4 days](https://www.twitch.tv/chloe__irl/clip/JazzyIgnorantAlligatorAMPTropPunch-ONRwW3vl85rVJqZu) | 6 | 2.3/h (clip neuf (< 3 h) : vues ÷ âge) | 2.6 h | IRL | — |
+| 30 | peachjars | [is this rizz](https://www.twitch.tv/peachjars/clip/EndearingFamousPenguinKlappa-J8gGODp707y0g8tZ) | 5 | 4.3/h (clip neuf (< 3 h) : vues ÷ âge) | 1.2 h | Just Chatting | — |
+
+## Créateurs AUTORISÉS (republication permise par écrit)
+| # | Streamer | Clip | Vues | Vitesse actuelle | Âge | Catégorie | Autorisé |
+|---|---|---|---|---|---|---|---|
+| 1 | lacy | [Lacy Speaks On CORE Being Sponsored By Gentle Mo](https://www.twitch.tv/lacy/clip/HomelyArtsySandpiperArsonNoSexy-oXkoeQLgSqMwOGSL) | 1835 | 0.0/h (aucun relevé précédent) | 14.7 h | Just Chatting | ✅ |
+| 2 | lacy | [Lacy Glazes Kai Cenat For Getting Copyright Perm](https://www.twitch.tv/lacy/clip/CloudyThankfulParrotKappaClaus-jNhoQkb5L_GDjQRB) | 627 | 0.0/h (aucun relevé précédent) | 14.7 h | Just Chatting | ✅ |
+| 3 | lacy | [Lacy reacts to core boys in doomsday😂](https://www.twitch.tv/lacy/clip/TameCrypticVampireTheRinger-yfTK0uFdRl6ItlAw) | 325 | 0.0/h (aucun relevé précédent) | 14.6 h | Just Chatting | ✅ |
+| 4 | lacy | [Lacy Talks About Meeting Post Malone! 😂](https://www.twitch.tv/lacy/clip/BombasticEntertainingLorisWoofer-o5iQLjYLR6C3NSE8) | 166 | 0.0/h (aucun relevé précédent) | 14.7 h | Just Chatting | ✅ |
+| 5 | lacy | [Lacy Responds To DDG Giving Him Flowers! 😂](https://www.twitch.tv/lacy/clip/EsteemedCrepuscularLadiesBloodTrail-YvOo4573KwHLpXCj) | 66 | 0.0/h (aucun relevé précédent) | 14.4 h | Just Chatting | ✅ |
+| 6 | lacy | [ne](https://www.twitch.tv/lacy/clip/ExpensivePoisedPelicanNerfRedBlaster--dbX0J5ASxZ8vTsa) | 231 | 0.0/h (aucun relevé précédent) | 14.5 h | Just Chatting | ✅ |
+| 7 | lacy | [Lacy saw Kia’s comment telling Silk to smack him](https://www.twitch.tv/lacy/clip/DependableKawaiiNarwhalPraiseIt-eQb5oLQlIefmzqhR) | 36 | 0.0/h (aucun relevé précédent) | 14.1 h | Just Chatting | ✅ |
+| 8 | lacy | [Lacy gets caught red handed😳](https://www.twitch.tv/lacy/clip/TallBoxyTruffleImGlitch-QTBQa8qsNkbiNPNs) | 50 | 0.0/h (aucun relevé précédent) | 14.0 h | Just Chatting | ✅ |
+| 9 | jasontheween | [jason says the word](https://www.twitch.tv/jasontheween/clip/AggressiveGeniusCheesecakeSoBayed-YCevS_BFLcdISgY0) | 1611 | 0.0/h (aucun relevé précédent) | 41.0 h | Just Chatting | ✅ |
+| 10 | lacy | [a](https://www.twitch.tv/lacy/clip/TangibleTardyUdonFloof-GZ0V1a22BpkCPEKE) | 750 | 0.0/h (aucun relevé précédent) | 38.9 h | Just Chatting | ✅ |
+| 11 | lacy | [the hole keeps getting deeper](https://www.twitch.tv/lacy/clip/EntertainingChillyTaroUnSane-feFErHpaYSbPpsEm) | 57 | 0.0/h (aucun relevé précédent) | 14.4 h | Just Chatting | ✅ |
+| 12 | jasontheween | [he jealous omg](https://www.twitch.tv/jasontheween/clip/LaconicKindTurtleGivePLZ-0Olwhw4kAlNL5guI) | 325 | 0.0/h (aucun relevé précédent) | 42.4 h | Just Chatting | ✅ |
+| 13 | lacy | [a](https://www.twitch.tv/lacy/clip/SquarePoisedAyeayeJebaited-zSmRA9jh6EXN2Suq) | 785 | 0.0/h (aucun relevé précédent) | 42.6 h | Just Chatting | ✅ |
+| 14 | jasontheween | [U GOT MAIL](https://www.twitch.tv/jasontheween/clip/FlirtyCourageousOtterSquadGoals-z3RdXStK_szD14wN) | 724 | 0.0/h (aucun relevé précédent) | 42.4 h | Just Chatting | ✅ |
+| 15 | jasontheween | [jason](https://www.twitch.tv/jasontheween/clip/GeniusGrotesqueScorpionCoolCat-f4GMH3m_kEyQvMYK) | 468 | 0.0/h (aucun relevé précédent) | 41.4 h | Just Chatting | ✅ |
+| 16 | lacy | [Lacy 4](https://www.twitch.tv/lacy/clip/NurturingObliqueTofuTakeNRG-ElKrTpQFbSMmHQKd) | 36 | 0.0/h (aucun relevé précédent) | 13.0 h | Just Chatting | ✅ |
+| 17 | jasontheween | [JASON CRASH 💔](https://www.twitch.tv/jasontheween/clip/HealthyApatheticIcecreamSSSsss-Fsos-_fWgdyU0oPx) | 281 | 0.0/h (aucun relevé précédent) | 37.3 h | Just Chatting | ✅ |
+| 18 | lacy | [🔴 STEELERS vs TEXANS WATCHPARTY 🔴 STEELERS SUPER](https://www.twitch.tv/lacy/clip/PeppySmokyDoveBudBlast-gI5BALCXFzekTpls) | 65 | 0.0/h (aucun relevé précédent) | 39.7 h | Just Chatting | ✅ |
+| 19 | lacy | [lacy leaks some info about poste malone concert](https://www.twitch.tv/lacy/clip/ShyBadOwlHeyGirl-zo2j2S9WqmBje2d-) | 19 | 0.0/h (aucun relevé précédent) | 7.6 h | Just Chatting | ✅ |
+| 20 | jasontheween | [7 Days of Yugi LMAO](https://www.twitch.tv/jasontheween/clip/SwissMoralCamelAMPTropPunch-d0QqeUPW3GeIc5d2) | 111 | 0.0/h (aucun relevé précédent) | 36.6 h | Just Chatting | ✅ |
+
+## Streamers émergents (lives IRL / Just Chatting)
+zackrawrr, central_committee, qoqsik, yogscast, vedal987, michimochievee, themajorityreport, denims, yonnajay, chloe__irl, peachjars, nykchazza

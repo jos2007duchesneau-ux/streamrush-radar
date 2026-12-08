@@ -1,6 +1,8 @@
 {
  "ok": true,
- "at": "2026-12-08T18:59:26Z",
- "streamers": 15,
- "clips_ranked": 1106
+ "at": "2026-12-08T19:11:07Z",
+ "streamers": 42,
+ "emerging": 12,
+ "clips_ranked": 2176,
+ "secrets_inverses": true
 }
