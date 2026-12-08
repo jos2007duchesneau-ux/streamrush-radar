@@ -1,4 +1,3 @@
-# Créateurs dont la republication sur YouTube Shorts est autorisée PAR ÉCRIT (campagnes rejointes, règles archivées).
-# Source de vérité : cloud/clip_rights.json (dépôt privé). Mise à jour par la veille des campagnes.
 lacy
 jasontheween
+clix
