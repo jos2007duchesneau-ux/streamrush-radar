@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16T07:31:47Z",
+ "updated": "2026-12-16T07:46:20Z",
  "streamers": 50,
  "top": [
   {
    "id": "AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI",
    "login": "caseoh_",
    "title": "They’re crazy about bingo 😂😂",
-   "views": 610,
-   "velocity_vph": 434.8,
+   "views": 627,
+   "velocity_vph": 381.1,
    "velocity_basis": "clip neuf (< 3 h) : vues ÷ âge (≥ 1 h)",
-   "age_h": 1.4,
+   "age_h": 1.6,
    "duration": 37,
    "irl": false,
    "category": "jeu/autre",
@@ -19,16 +19,16 @@
    "yt_trend": 1.24,
    "url": "https://www.twitch.tv/caseoh_/clip/AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/df1a0ff2-5367-45a4-8385-263168e7d18d/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 55.63
+   "score": 54.46
   },
   {
    "id": "ImportantBovineLaptopFunRun-F4QdblZDBdcjOonE",
    "login": "caseoh_",
    "title": "Caseoh walks into a dookie explosion 💩🤢🤣🤣",
-   "views": 834,
-   "velocity_vph": 834.0,
+   "views": 1152,
+   "velocity_vph": 1151.0,
    "velocity_basis": "clip neuf (< 3 h) : vues ÷ âge (≥ 1 h)",
-   "age_h": 0.8,
+   "age_h": 1.0,
    "duration": 15.9,
    "irl": false,
    "category": "jeu/autre",
@@ -38,16 +38,16 @@
    "yt_trend": 1.24,
    "url": "https://www.twitch.tv/caseoh_/clip/ImportantBovineLaptopFunRun-F4QdblZDBdcjOonE",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/83793b43-aa88-47f9-84d1-752c7a719e92/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 49.88
+   "score": 51.9
   },
   {
    "id": "EphemeralArtisticSnakeHassaanChop-L_e2csMSKrOPVG18",
    "login": "lacy",
    "title": "a",
-   "views": 1803,
-   "velocity_vph": 53.2,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.5,
+   "views": 1806,
+   "velocity_vph": 52.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.7,
    "duration": 23.5,
    "irl": true,
    "category": "Just Chatting",
@@ -57,16 +57,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/EphemeralArtisticSnakeHassaanChop-L_e2csMSKrOPVG18",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/90b64f16-515f-436f-bd83-00c31299be98/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 34.69
+   "score": 34.5
   },
   {
    "id": "GoldenHilariousWaffleFailFish-go3UeyLwEjvOoGJV",
    "login": "lacy",
    "title": "SILKY FALLS LMAO",
-   "views": 1494,
-   "velocity_vph": 14.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "views": 1495,
+   "velocity_vph": 14.6,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.0,
    "duration": 10.5,
    "irl": true,
    "category": "Just Chatting",
@@ -76,16 +76,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/GoldenHilariousWaffleFailFish-go3UeyLwEjvOoGJV",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fd58a96e-e468-47c8-9505-2817b8b34bd2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 33.29
+   "score": 33.1
   },
   {
    "id": "AntsyMotionlessWerewolfBigBrother-VLPcbogks0yimg7E",
    "login": "lacy",
    "title": "a",
    "views": 884,
-   "velocity_vph": 23.1,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.2,
+   "velocity_vph": 22.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.4,
    "duration": 32.4,
    "irl": true,
    "category": "Just Chatting",
@@ -95,16 +95,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/AntsyMotionlessWerewolfBigBrother-VLPcbogks0yimg7E",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e522cbb7-ec95-4982-a354-ba388e05eedd/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 29.39
+   "score": 29.2
   },
   {
    "id": "UglyFunnySpaghettiNerfBlueBlaster-9FfRERW_RnBOyf0Q",
    "login": "stableronaldo",
    "title": "LMAO",
-   "views": 5118,
-   "velocity_vph": 83.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "views": 5131,
+   "velocity_vph": 82.9,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.9,
    "duration": 10,
    "irl": true,
    "category": "Just Chatting",
@@ -114,16 +114,16 @@
    "yt_trend": 1.24,
    "url": "https://www.twitch.tv/stableronaldo/clip/UglyFunnySpaghettiNerfBlueBlaster-9FfRERW_RnBOyf0Q",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cc3788a5-ef87-47f3-8d46-1d93da394fb6/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 29.28
+   "score": 29.15
   },
   {
    "id": "GenerousSpotlessGoatPJSalt-07IgqB6amz2OF07v",
    "login": "jasontheween",
    "title": "RIP WOO",
-   "views": 1920,
-   "velocity_vph": 30.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "views": 1922,
+   "velocity_vph": 30.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.0,
    "duration": 10.7,
    "irl": true,
    "category": "Just Chatting",
@@ -133,16 +133,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/GenerousSpotlessGoatPJSalt-07IgqB6amz2OF07v",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fdd4d4c2-d9b1-4c78-9362-41c26bd29211/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 29.25
+   "score": 29.09
   },
   {
    "id": "ClearHealthyCatTwitchRPG-Wj28-HgbFArTps0M",
    "login": "stableronaldo",
    "title": "holy laiys🤣🤣",
-   "views": 1578,
-   "velocity_vph": 29.2,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 32.3,
+   "views": 1580,
+   "velocity_vph": 28.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.5,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -152,16 +152,16 @@
    "yt_trend": 1.24,
    "url": "https://www.twitch.tv/stableronaldo/clip/ClearHealthyCatTwitchRPG-Wj28-HgbFArTps0M",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f3cbffcd-a58f-43c2-a331-29e846070e2d/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 27.39
+   "score": 27.23
   },
   {
    "id": "PeppyBenevolentDiamondCorgiDerp-DbvK-cE9it06fiCp",
    "login": "lacy",
    "title": "a",
    "views": 638,
-   "velocity_vph": 16.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.0,
+   "velocity_vph": 16.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.3,
    "duration": 21.1,
    "irl": true,
    "category": "Just Chatting",
@@ -171,16 +171,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/PeppyBenevolentDiamondCorgiDerp-DbvK-cE9it06fiCp",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a5737d82-1dc3-463d-abd8-2b8a7c8b19ee/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 27.27
+   "score": 27.09
   },
   {
    "id": "AnnoyingRoundMelonKappaWealth-CTS_ERyNon8Ym7ja",
    "login": "lacy",
    "title": "a",
    "views": 415,
-   "velocity_vph": 12.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.3,
+   "velocity_vph": 12.1,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.6,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -190,16 +190,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/AnnoyingRoundMelonKappaWealth-CTS_ERyNon8Ym7ja",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/495d278e-ca29-48b4-acad-bb6fb89de211/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 26.98
+   "score": 26.78
   },
   {
    "id": "JazzyArtsySoymilkTwitchRaid-Gyle34fh5yg1MBMG",
    "login": "lacy",
    "title": "a",
    "views": 427,
-   "velocity_vph": 12.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.8,
+   "velocity_vph": 12.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 31.1,
    "duration": 46.4,
    "irl": true,
    "category": "Just Chatting",
@@ -209,16 +209,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/JazzyArtsySoymilkTwitchRaid-Gyle34fh5yg1MBMG",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ff7d61de-3270-4e41-b3b1-20bcffde5820/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 26.84
+   "score": 26.65
   },
   {
    "id": "SweetSuspiciousButterPanicBasket-S59zq4OUoIi8VZvG",
    "login": "lacy",
    "title": "a",
    "views": 564,
-   "velocity_vph": 13.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 34.7,
+   "velocity_vph": 13.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.0,
    "duration": 43.9,
    "irl": true,
    "category": "Just Chatting",
@@ -228,16 +228,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SweetSuspiciousButterPanicBasket-S59zq4OUoIi8VZvG",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5bb629eb-7f51-45c2-a74e-9e4fa1d40e27/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 26.2
+   "score": 26.03
   },
   {
    "id": "ProductiveTrappedPistachioMVGame-cSbLeNafJhmg6R7D",
    "login": "lacy",
    "title": "a",
    "views": 383,
-   "velocity_vph": 11.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.6,
+   "velocity_vph": 10.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.9,
    "duration": 54.8,
    "irl": true,
    "category": "Just Chatting",
@@ -247,16 +247,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/ProductiveTrappedPistachioMVGame-cSbLeNafJhmg6R7D",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7e53838f-7b36-4cdc-9a64-2dababf661cc/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 26.09
+   "score": 25.9
   },
   {
    "id": "DirtyAgitatedDootUncleNox-TOv1KLuSOWG3IUvU",
    "login": "lacy",
    "title": "Marlon Flys A Plane For The First Time With Lacy! 😂",
-   "views": 248,
+   "views": 249,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.0,
+   "age_h": 11.3,
    "duration": 27.2,
    "irl": true,
    "category": "Just Chatting",
@@ -266,16 +266,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/DirtyAgitatedDootUncleNox-TOv1KLuSOWG3IUvU",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/36ffe6bd-b4ac-48db-9d66-a8460f425caa/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 25.0
+   "score": 24.86
   },
   {
    "id": "SwissBlitheMarrowKAPOW-EpcqUCQ_6QMo6MlF",
    "login": "lacy",
    "title": "a",
    "views": 449,
-   "velocity_vph": 10.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 34.0,
+   "velocity_vph": 10.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.2,
    "duration": 25.7,
    "irl": true,
    "category": "Just Chatting",
@@ -285,16 +285,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SwissBlitheMarrowKAPOW-EpcqUCQ_6QMo6MlF",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8b693e81-d652-4f24-802d-299a00e75516/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 24.98
+   "score": 24.8
   },
   {
    "id": "RoundAlertGalagoSpicyBoy-MCsxXD0VNJubJdDn",
    "login": "angryginge13",
    "title": "i usually skip this part…",
-   "views": 652,
-   "velocity_vph": 45.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 14.4,
+   "views": 656,
+   "velocity_vph": 45.4,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 14.6,
    "duration": 60,
    "irl": true,
    "category": "IRL",
@@ -304,16 +304,16 @@
    "yt_trend": 1.0,
    "url": "https://www.twitch.tv/angryginge13/clip/RoundAlertGalagoSpicyBoy-MCsxXD0VNJubJdDn",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/74b99a09-8fdb-4962-8d15-df32abc21a38/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 24.76
+   "score": 24.59
   },
   {
    "id": "FrozenLittleLionHoneyBadger-IxzMPxf3T3484w3e",
    "login": "lacy",
    "title": "Lacy Leaves The Guys To Cook A Steak! 😂",
    "views": 158,
-   "velocity_vph": 3.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 32.1,
+   "velocity_vph": 3.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.4,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -323,16 +323,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/FrozenLittleLionHoneyBadger-IxzMPxf3T3484w3e",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a729f759-0380-44cc-81b8-77b8bee924d1/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 24.01
+   "score": 23.82
   },
   {
    "id": "TalentedGlutenFreeWrenThunBeast-wvPL1xkgUKByM7nB",
    "login": "lacy",
    "title": "W joke? 😹✌️",
    "views": 106,
-   "velocity_vph": 4.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.0,
+   "velocity_vph": 4.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.3,
    "duration": 13.8,
    "irl": true,
    "category": "Just Chatting",
@@ -342,16 +342,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/TalentedGlutenFreeWrenThunBeast-wvPL1xkgUKByM7nB",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cdbb8bec-08e7-48c6-ae1a-cfac02f40ed3/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 23.68
+   "score": 23.49
   },
   {
    "id": "ExuberantFrozenArmadilloWholeWheat-mdrBSpQPSvmmYszM",
    "login": "lacy",
    "title": "a",
    "views": 355,
-   "velocity_vph": 8.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.6,
+   "velocity_vph": 8.1,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.9,
    "duration": 39.4,
    "irl": true,
    "category": "Just Chatting",
@@ -361,16 +361,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/ExuberantFrozenArmadilloWholeWheat-mdrBSpQPSvmmYszM",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2230951e-f9a8-461c-96a8-96bc26b71dfa/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 23.35
+   "score": 23.19
   },
   {
    "id": "ReliableBelovedKoalaWoofer-KoujTHjP0x-jiNcY",
    "login": "jasontheween",
    "title": "COREMAS",
-   "views": 530,
+   "views": 531,
    "velocity_vph": 9.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.4,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.6,
    "duration": 43,
    "irl": true,
    "category": "Just Chatting",
@@ -380,16 +380,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/ReliableBelovedKoalaWoofer-KoujTHjP0x-jiNcY",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c0890138-9fcb-4078-8867-9cf20a092366/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 23.09
+   "score": 22.95
   },
   {
    "id": "TenderSoftCheesePJSugar-RMqZey57EFEE9HTI",
    "login": "lacy",
    "title": "lacy and silky droppin 5k",
-   "views": 112,
+   "views": 113,
    "velocity_vph": 5.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 28.0,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 28.2,
    "duration": 29.9,
    "irl": true,
    "category": "Just Chatting",
@@ -399,16 +399,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/TenderSoftCheesePJSugar-RMqZey57EFEE9HTI",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d77e7623-28d4-42de-915b-628f721d56d2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 22.39
+   "score": 22.3
   },
   {
    "id": "SparklingOddWeaselTooSpicy-0N7EBqT7ga2BNF9c",
    "login": "lacy",
    "title": "joke",
-   "views": 999,
+   "views": 1003,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.5,
+   "age_h": 11.7,
    "duration": 37.4,
    "irl": true,
    "category": "Just Chatting",
@@ -418,16 +418,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SparklingOddWeaselTooSpicy-0N7EBqT7ga2BNF9c",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b8343a56-d037-4107-a794-a153471ecc45/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 22.26
+   "score": 22.14
   },
   {
    "id": "GloriousZealousPanPanicBasket-mabE7zj1-4pvi7_F",
    "login": "marlon",
    "title": "🎄COREMAS DAY 1🎄 IN UTAH SKEEING 🎄",
-   "views": 2987,
-   "velocity_vph": 58.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.2,
+   "views": 2989,
+   "velocity_vph": 58.0,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.5,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -437,16 +437,16 @@
    "yt_trend": 1.18,
    "url": "https://www.twitch.tv/marlon/clip/GloriousZealousPanPanicBasket-mabE7zj1-4pvi7_F",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e995e8c1-efd2-4363-8e54-a69872556cd9/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.97
+   "score": 21.84
   },
   {
    "id": "GloriousTenaciousBadgerKappa-aB6qKatek7MJKd7N",
    "login": "marlon",
    "title": "gat",
-   "views": 2503,
-   "velocity_vph": 59.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 34.8,
+   "views": 2504,
+   "velocity_vph": 59.0,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.0,
    "duration": 23.6,
    "irl": true,
    "category": "Just Chatting",
@@ -456,16 +456,16 @@
    "yt_trend": 1.18,
    "url": "https://www.twitch.tv/marlon/clip/GloriousTenaciousBadgerKappa-aB6qKatek7MJKd7N",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/13103139-7391-4f79-b4e2-821931660adc/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.95
+   "score": 21.83
   },
   {
    "id": "PeppyAverageOxTBCheesePull-pYFjKilLFPshW5oD",
    "login": "jasontheween",
    "title": "silky dead",
    "views": 766,
-   "velocity_vph": 8.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "velocity_vph": 7.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.0,
    "duration": 22.4,
    "irl": true,
    "category": "Just Chatting",
@@ -475,16 +475,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/PeppyAverageOxTBCheesePull-pYFjKilLFPshW5oD",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c15c4536-4bc4-4333-9ef1-f0fe59370221/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.88
+   "score": 21.72
   },
   {
    "id": "UnusualPricklyAppleShazBotstix-YfazsAqyocaSaePz",
    "login": "jasontheween",
    "title": "LOL",
-   "views": 1641,
+   "views": 1661,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.5,
+   "age_h": 10.7,
    "duration": 34,
    "irl": true,
    "category": "Just Chatting",
@@ -494,16 +494,35 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/UnusualPricklyAppleShazBotstix-YfazsAqyocaSaePz",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1b5155e8-2415-468b-adc1-bace45731ff9/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.65
+   "score": 21.55
+  },
+  {
+   "id": "GloriousKawaiiPlumFUNgineer-twLwIj7i0KjB23Va",
+   "login": "lacy",
+   "title": "a",
+   "views": 713,
+   "velocity_vph": 0.0,
+   "velocity_basis": "aucun relevé précédent",
+   "age_h": 11.6,
+   "duration": 20.4,
+   "irl": true,
+   "category": "Just Chatting",
+   "humor_hints": 0,
+   "share_hints": 0,
+   "authorized": true,
+   "yt_trend": 1.3,
+   "url": "https://www.twitch.tv/lacy/clip/GloriousKawaiiPlumFUNgineer-twLwIj7i0KjB23Va",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/16f90d37-5138-49ff-8b5e-6874101d7a85/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "score": 21.09
   },
   {
    "id": "BillowingTsundereChimpanzeeMrDestructoid-no2OujoLu0CgvGfS",
    "login": "ludwig",
    "title": "after giving you your what???:?",
    "views": 658,
-   "velocity_vph": 16.8,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.0,
+   "velocity_vph": 16.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.2,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -513,26 +532,7 @@
    "yt_trend": 1.0,
    "url": "https://www.twitch.tv/ludwig/clip/BillowingTsundereChimpanzeeMrDestructoid-no2OujoLu0CgvGfS",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/dc064aa0-d61c-4403-a52c-fa4285f6fd6f/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.17
-  },
-  {
-   "id": "GloriousKawaiiPlumFUNgineer-twLwIj7i0KjB23Va",
-   "login": "lacy",
-   "title": "a",
-   "views": 703,
-   "velocity_vph": 0.0,
-   "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.4,
-   "duration": 20.4,
-   "irl": true,
-   "category": "Just Chatting",
-   "humor_hints": 0,
-   "share_hints": 0,
-   "authorized": true,
-   "yt_trend": 1.3,
-   "url": "https://www.twitch.tv/lacy/clip/GloriousKawaiiPlumFUNgineer-twLwIj7i0KjB23Va",
-   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/16f90d37-5138-49ff-8b5e-6874101d7a85/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.17
+   "score": 21.02
   },
   {
    "id": "DaintyLazyRaisinWutFace-IA0Upl5cc2Wpz34e",
@@ -540,8 +540,8 @@
    "title": "silky eats shi again",
    "views": 426,
    "velocity_vph": 4.2,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.9,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -551,16 +551,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/DaintyLazyRaisinWutFace-IA0Upl5cc2Wpz34e",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/499524c1-f129-44e5-a15c-18fffb8d8190/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 20.81
+   "score": 20.65
   },
   {
    "id": "ExcitedCuriousCodPanicVis-mB_6Ps_Psk31EBru",
    "login": "jasontheween",
    "title": "IT WAS DESTINED TO FAIL!!!",
    "views": 111,
-   "velocity_vph": 2.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.1,
+   "velocity_vph": 2.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.4,
    "duration": 32.1,
    "irl": true,
    "category": "Just Chatting",
@@ -570,16 +570,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/ExcitedCuriousCodPanicVis-mB_6Ps_Psk31EBru",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b0de174a-ad09-423b-990e-e0d6ce14e5f4/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 20.64
+   "score": 20.47
   },
   {
    "id": "AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
    "login": "kaicenat",
    "title": "rdj",
-   "views": 1293,
+   "views": 1458,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 5.6,
+   "age_h": 5.8,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -589,16 +589,16 @@
    "yt_trend": 1.4,
    "url": "https://www.twitch.tv/kaicenat/clip/AdorablePricklyCaterpillarDatSheffy--3Dwzcsg8Ybw1wV7",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bbfbf256-65fc-4b3d-8332-4f94cd638405/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 19.38
+   "score": 19.58
   },
   {
    "id": "PeacefulDelightfulSamosaUncleNox-Nm_6Oc7RzzZ7Yp1j",
    "login": "jasontheween",
    "title": "text",
-   "views": 486,
+   "views": 495,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 7.9,
+   "age_h": 8.2,
    "duration": 37,
    "irl": true,
    "category": "Just Chatting",
@@ -608,16 +608,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/PeacefulDelightfulSamosaUncleNox-Nm_6Oc7RzzZ7Yp1j",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a04787cc-9ca8-41cf-91c2-967511d5e82b/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 19.35
+   "score": 19.28
   },
   {
    "id": "MushyPlausibleTardigradeBrokeBack--r12gOisaN3ZDzEv",
    "login": "zackrawrr",
    "title": "[DROPS ON] UNBANNED POE 2 YES I WILL TRY VIBECODING TODAY FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES B",
-   "views": 796,
+   "views": 799,
    "velocity_vph": 11.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.9,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 36.2,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -627,16 +627,16 @@
    "yt_trend": 1.0,
    "url": "https://www.twitch.tv/zackrawrr/clip/MushyPlausibleTardigradeBrokeBack--r12gOisaN3ZDzEv",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8b05b24b-9ca1-4661-b3c5-061c65713e8c/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 19.02
+   "score": 18.97
   },
   {
    "id": "BumblingWonderfulPineappleKappaRoss-ZIHCYGPkxDjbeJaL",
    "login": "lacy",
    "title": "a",
-   "views": 336,
+   "views": 344,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.1,
+   "age_h": 11.3,
    "duration": 56.6,
    "irl": true,
    "category": "Just Chatting",
@@ -646,16 +646,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/BumblingWonderfulPineappleKappaRoss-ZIHCYGPkxDjbeJaL",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3c1d147d-cfbe-4199-9b38-5e0bf288959e/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.95
+   "score": 18.91
   },
   {
    "id": "MiniatureLaconicBurritoKlappa-kYTfA2CXcjeW6upp",
    "login": "lacy",
    "title": "a",
-   "views": 235,
+   "views": 240,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.7,
+   "age_h": 8.9,
    "duration": 15,
    "irl": true,
    "category": "Just Chatting",
@@ -665,16 +665,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/MiniatureLaconicBurritoKlappa-kYTfA2CXcjeW6upp",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0e842db5-8259-4981-bdf6-3da65a558c3d/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.93
+   "score": 18.88
   },
   {
    "id": "AttractiveAmericanYakWTRuck-UXzKwaBrMo4uHGQ8",
    "login": "silky",
    "title": "⛷️COREMAS DAY 1⛷️SNOW TRIP⛷️WE IN UTAH⛷️GREAT VIBES⛷️GET IN HERE ⛷️ !core !patreon",
    "views": 617,
-   "velocity_vph": 6.8,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.0,
+   "velocity_vph": 6.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.3,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -684,16 +684,16 @@
    "yt_trend": 1.17,
    "url": "https://www.twitch.tv/silky/clip/AttractiveAmericanYakWTRuck-UXzKwaBrMo4uHGQ8",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8c3dd338-dd76-462a-b5b8-f02ae91ce317/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.75
+   "score": 18.61
   },
   {
    "id": "PlumpVivaciousLorisLeeroyJenkins-J1lTxNKJu8ePQuZU",
    "login": "lacy",
    "title": "a",
-   "views": 267,
+   "views": 273,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.2,
+   "age_h": 10.4,
    "duration": 31.4,
    "irl": true,
    "category": "Just Chatting",
@@ -703,16 +703,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/PlumpVivaciousLorisLeeroyJenkins-J1lTxNKJu8ePQuZU",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8281a833-47d2-451d-933d-23b6b5e956a8/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.63
+   "score": 18.59
   },
   {
    "id": "SecretiveOriginalSrirachaKreygasm-0ptAJXg5GcMBuAea",
    "login": "lacy",
    "title": "SON",
-   "views": 265,
+   "views": 266,
    "velocity_vph": 2.8,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 32.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.0,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -722,7 +722,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SecretiveOriginalSrirachaKreygasm-0ptAJXg5GcMBuAea",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d05a996a-3028-4ede-b307-afca92e6e2f9/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.48
+   "score": 18.44
   },
   {
    "id": "ProtectiveWealthyCoyotePunchTrees-DvZ7QXhvv3zB7ZZj",
@@ -731,7 +731,7 @@
    "views": 59,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.2,
+   "age_h": 11.4,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -741,16 +741,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/ProtectiveWealthyCoyotePunchTrees-DvZ7QXhvv3zB7ZZj",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ed21e472-cedd-4cea-b412-599eb6ec5837/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.48
+   "score": 18.37
   },
   {
    "id": "PoliteCrowdedWormBrainSlug-GB_vL3k8XYaSMUsW",
    "login": "lacy",
    "title": "core sing",
    "views": 110,
-   "velocity_vph": 3.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 31.3,
+   "velocity_vph": 3.6,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 31.6,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -760,16 +760,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/PoliteCrowdedWormBrainSlug-GB_vL3k8XYaSMUsW",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7527315d-e2c9-4b37-b651-58de9fbd27d2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.14
+   "score": 18.0
   },
   {
    "id": "MagnificentYawningDunlinDancingBanana--vtih_UZu5ynuVcV",
    "login": "jasontheween",
    "title": "adapt falls",
    "views": 339,
-   "velocity_vph": 4.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.9,
+   "velocity_vph": 4.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.1,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -779,16 +779,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/MagnificentYawningDunlinDancingBanana--vtih_UZu5ynuVcV",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b9211979-2a18-45eb-8489-26f7637153fb/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.0
+   "score": 17.87
   },
   {
    "id": "FurryGenerousEggnogBudBlast-eraJsLSeFQJMR30D",
    "login": "lacy",
    "title": "a",
-   "views": 209,
+   "views": 213,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.1,
+   "age_h": 10.3,
    "duration": 20.4,
    "irl": true,
    "category": "Just Chatting",
@@ -798,7 +798,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/FurryGenerousEggnogBudBlast-eraJsLSeFQJMR30D",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c84f70e0-7d2d-46b8-88b6-0939e325fe0d/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 17.86
+   "score": 17.81
   },
   {
    "id": "TameInterestingWolverineMikeHogu-vgxafeNAFGdrQsgJ",
@@ -806,8 +806,8 @@
    "title": "😂",
    "views": 66,
    "velocity_vph": 1.8,
-   "velocity_basis": "Δ sur 15.3 h",
-   "age_h": 31.3,
+   "velocity_basis": "Δ sur 15.5 h",
+   "age_h": 31.5,
    "duration": 20.7,
    "irl": true,
    "category": "Just Chatting",
@@ -817,16 +817,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/TameInterestingWolverineMikeHogu-vgxafeNAFGdrQsgJ",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fed5264a-56e7-4241-b9e5-9b4ec1564d89/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 17.75
+   "score": 17.61
   },
   {
    "id": "TastyMushyZucchiniPoooound-Pu9qT4oXOR-k6MXa",
    "login": "lacy",
    "title": "lacy does a backflip",
    "views": 115,
-   "velocity_vph": 3.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 32.4,
+   "velocity_vph": 3.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.6,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -836,7 +836,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/TastyMushyZucchiniPoooound-Pu9qT4oXOR-k6MXa",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/463c5d1a-dfc3-4842-aa50-57c795275417/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 17.5
+   "score": 17.36
   },
   {
    "id": "ColdbloodedPleasantChimpanzeeCeilingCat-AdeoCfHF_GfG0uqr",
@@ -845,7 +845,7 @@
    "views": 56,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.1,
+   "age_h": 8.3,
    "duration": 17.2,
    "irl": true,
    "category": "Just Chatting",
@@ -855,7 +855,7 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/ColdbloodedPleasantChimpanzeeCeilingCat-AdeoCfHF_GfG0uqr",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7770cf86-b0ed-4298-a7da-c58c3cddbcd8/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 17.36
+   "score": 17.25
   },
   {
    "id": "AwkwardTentativeWhaleOSfrog-mQXP7KMJcIHWeMaE",
@@ -863,8 +863,8 @@
    "title": "ron and jason",
    "views": 79,
    "velocity_vph": 2.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 31.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.0,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -874,16 +874,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/AwkwardTentativeWhaleOSfrog-mQXP7KMJcIHWeMaE",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5ace6a71-ac8c-4091-9745-aeabbf7985a4/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.98
+   "score": 16.85
   },
   {
    "id": "PlumpCalmRaccoonOSsloth-4O9RuejMnK9_81WJ",
    "login": "clix",
    "title": "End Of The Texas, Dallas Era 😭😭😭",
    "views": 70,
-   "velocity_vph": 3.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 29.2,
+   "velocity_vph": 3.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 29.4,
    "duration": 30,
    "irl": false,
    "category": "jeu/autre",
@@ -893,16 +893,16 @@
    "yt_trend": 1.25,
    "url": "https://www.twitch.tv/clix/clip/PlumpCalmRaccoonOSsloth-4O9RuejMnK9_81WJ",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5f010393-92e1-4d49-bf8b-8c66669885f3/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.77
+   "score": 16.63
   },
   {
    "id": "SmoggyCovertPlumageNononoCat-zDwNsbpUbmhzRi9G",
    "login": "lacy",
    "title": "ayo",
    "views": 93,
-   "velocity_vph": 2.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 31.7,
+   "velocity_vph": 2.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 31.9,
    "duration": 33.6,
    "irl": true,
    "category": "Just Chatting",
@@ -912,16 +912,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SmoggyCovertPlumageNononoCat-zDwNsbpUbmhzRi9G",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4d851af5-3b32-4226-9ad9-78d2148f671c/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.71
+   "score": 16.58
   },
   {
    "id": "PlacidZealousBasenjiTBTacoLeft-U0SIOjXJGCiSGg5r",
    "login": "angryginge13",
    "title": "Ending",
-   "views": 1009,
-   "velocity_vph": 32.6,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.9,
+   "views": 1014,
+   "velocity_vph": 32.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.2,
    "duration": 60,
    "irl": true,
    "category": "IRL",
@@ -931,16 +931,16 @@
    "yt_trend": 1.0,
    "url": "https://www.twitch.tv/angryginge13/clip/PlacidZealousBasenjiTBTacoLeft-U0SIOjXJGCiSGg5r",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e87605fd-b19f-4915-824c-4bad3ab9dd86/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.36
+   "score": 16.29
   },
   {
    "id": "SlipperyLongKiwiKappaClaus-PMZC5TX1x46l_Xbe",
    "login": "clix",
    "title": "Rapid apologizing",
    "views": 1076,
-   "velocity_vph": 16.1,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.8,
+   "velocity_vph": 15.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.0,
    "duration": 30,
    "irl": false,
    "category": "jeu/autre",
@@ -950,16 +950,16 @@
    "yt_trend": 1.25,
    "url": "https://www.twitch.tv/clix/clip/SlipperyLongKiwiKappaClaus-PMZC5TX1x46l_Xbe",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e7af1706-a488-41b1-b9c5-d36618274483/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.33
+   "score": 16.22
   },
   {
    "id": "SplendidDistinctHeronSuperVinlin-A-8_L_3x3E43YZ06",
    "login": "jasontheween",
    "title": "rip",
-   "views": 245,
+   "views": 248,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.4,
+   "age_h": 10.6,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -969,7 +969,7 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/SplendidDistinctHeronSuperVinlin-A-8_L_3x3E43YZ06",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7cd0d9bf-08bb-4b97-b7ef-b385fa734628/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.13
+   "score": 16.06
   },
   {
    "id": "OriginalApatheticNewtAMPTropPunch--4wPs85yjdh6ru9N",
@@ -977,8 +977,8 @@
    "title": "Core skiing down a mountain taw",
    "views": 149,
    "velocity_vph": 3.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.6,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.9,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -988,7 +988,7 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/OriginalApatheticNewtAMPTropPunch--4wPs85yjdh6ru9N",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0cda732a-32df-4183-9840-bcac7130804b/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.11
+   "score": 15.98
   },
   {
    "id": "EnticingPiliableAsteriskPeoplesChamp-0YAR1HtVu4gPYReJ",
@@ -996,8 +996,8 @@
    "title": "silky falls again 😂",
    "views": 103,
    "velocity_vph": 1.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.6,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.9,
    "duration": 17.9,
    "irl": true,
    "category": "Just Chatting",
@@ -1007,7 +1007,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/EnticingPiliableAsteriskPeoplesChamp-0YAR1HtVu4gPYReJ",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c785d664-dcf9-4269-b846-55aa52e227f6/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.04
+   "score": 15.92
   },
   {
    "id": "ShortPlainFishShazBotstix-2p0BcmM6MZIdIrvQ",
@@ -1016,7 +1016,7 @@
    "views": 121,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.2,
+   "age_h": 10.4,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -1026,7 +1026,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/ShortPlainFishShazBotstix-2p0BcmM6MZIdIrvQ",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0b097a68-310c-4201-9ba2-5d96b3f3a50a/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.01
+   "score": 15.91
   },
   {
    "id": "SuspiciousCleanAirGuitarDatBoi-pe0GbSxkvcLzawfj",
@@ -1035,7 +1035,7 @@
    "views": 174,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.7,
+   "age_h": 8.9,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1045,16 +1045,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/SuspiciousCleanAirGuitarDatBoi-pe0GbSxkvcLzawfj",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7d11ac9b-4c5f-45a7-ad4e-8ac0cad95cdd/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 15.82
+   "score": 15.71
   },
   {
    "id": "HonorableBlightedSalsifyGOWSkull-kNKJFlFW9gb0GAHA",
    "login": "jasontheween",
    "title": "Ron and Jason trolling on the aviator radio while flying the airplane",
-   "views": 87,
+   "views": 89,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 7.2,
+   "age_h": 7.4,
    "duration": 59.5,
    "irl": true,
    "category": "Just Chatting",
@@ -1064,26 +1064,7 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/HonorableBlightedSalsifyGOWSkull-kNKJFlFW9gb0GAHA",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9cea8c04-d4d4-4388-97c7-de0c13215125/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 15.43
-  },
-  {
-   "id": "KathishImpartialSkunkJonCarnage-LtZTFwxL5TchXcfw",
-   "login": "lacy",
-   "title": "med rare",
-   "views": 78,
-   "velocity_vph": 2.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 32.1,
-   "duration": 30,
-   "irl": true,
-   "category": "Just Chatting",
-   "humor_hints": 0,
-   "share_hints": 0,
-   "authorized": true,
-   "yt_trend": 1.3,
-   "url": "https://www.twitch.tv/lacy/clip/KathishImpartialSkunkJonCarnage-LtZTFwxL5TchXcfw",
-   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0ab11854-2870-4daa-88b7-dade9d1aa4e2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 15.39
+   "score": 15.41
   },
   {
    "id": "ToughDeafChoughBuddhaBar-Ie1RqFxa-IWl-CNE",
@@ -1092,7 +1073,7 @@
    "views": 101,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.2,
+   "age_h": 10.5,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -1102,16 +1083,35 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/ToughDeafChoughBuddhaBar-Ie1RqFxa-IWl-CNE",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a52fb455-85ab-4ea9-ab40-b4092a52ce92/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 15.38
+   "score": 15.28
+  },
+  {
+   "id": "KathishImpartialSkunkJonCarnage-LtZTFwxL5TchXcfw",
+   "login": "lacy",
+   "title": "med rare",
+   "views": 78,
+   "velocity_vph": 2.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.3,
+   "duration": 30,
+   "irl": true,
+   "category": "Just Chatting",
+   "humor_hints": 0,
+   "share_hints": 0,
+   "authorized": true,
+   "yt_trend": 1.3,
+   "url": "https://www.twitch.tv/lacy/clip/KathishImpartialSkunkJonCarnage-LtZTFwxL5TchXcfw",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0ab11854-2870-4daa-88b7-dade9d1aa4e2/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "score": 15.27
   },
   {
    "id": "ResoluteWittyVelociraptorNerfRedBlaster-mTu93rDTdTccHJ5F",
    "login": "lirik",
    "title": "Lirik's AI Game",
    "views": 1217,
-   "velocity_vph": 27.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 38.1,
+   "velocity_vph": 27.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 38.3,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -1121,7 +1121,7 @@
    "yt_trend": 1.0,
    "url": "https://www.twitch.tv/lirik/clip/ResoluteWittyVelociraptorNerfRedBlaster-mTu93rDTdTccHJ5F",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ab495be7-3c87-4ee5-8c81-ee244d6b16e5/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 15.18
+   "score": 15.09
   },
   {
    "id": "GorgeousPlacidMuleTooSpicy-MTG2fj2421Mm4aGV",
@@ -1130,7 +1130,7 @@
    "views": 34,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.6,
+   "age_h": 8.9,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1140,16 +1140,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/GorgeousPlacidMuleTooSpicy-MTG2fj2421Mm4aGV",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d37a5ac9-1ed2-493e-9c27-40695a80986e/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 15.18
+   "score": 15.08
   },
   {
    "id": "PiliableClumsyPicklesPanicBasket-eSEuIax4cRuWxaRZ",
    "login": "xqc",
    "title": "xqc's AI slop anime accidentally turns hasan and asmongold gay",
-   "views": 14972,
+   "views": 15862,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 3.4,
+   "age_h": 3.7,
    "duration": 57,
    "irl": true,
    "category": "Just Chatting",
@@ -1159,7 +1159,7 @@
    "yt_trend": 0.7,
    "url": "https://www.twitch.tv/xqc/clip/PiliableClumsyPicklesPanicBasket-eSEuIax4cRuWxaRZ",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6c99b70b-e5ea-4f3f-b535-841c522e0ee1/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 14.92
+   "score": 14.91
   },
   {
    "id": "WiseAlertPlumagePunchTrees-3J9msVH0QHnM7NN-",
@@ -1167,8 +1167,8 @@
    "title": "⛷️ CORE SNOW TRIP ⛷️ SKI MOUNTAIN ⛷️ COREMAS DAY 1 ⛷️ BUILDING A SNOWMAN ⛷️ TUBING ⛷️ !CLIPPING",
    "views": 57,
    "velocity_vph": 1.1,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.7,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -1178,7 +1178,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/WiseAlertPlumagePunchTrees-3J9msVH0QHnM7NN-",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7200416b-13db-4313-b6e0-d4f236318a64/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 14.83
+   "score": 14.72
   },
   {
    "id": "AgileExcitedRedpandaStoneLightning-5nHxgo1RjGtUcedG",
@@ -1187,7 +1187,7 @@
    "views": 116,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.4,
+   "age_h": 8.6,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1197,7 +1197,7 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/AgileExcitedRedpandaStoneLightning-5nHxgo1RjGtUcedG",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/20a6245f-9612-4383-84f9-7ad729a2c369/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 14.72
+   "score": 14.62
   },
   {
    "id": "PhilanthropicAuspiciousGarlicFUNgineer-Y3clVnfx8pwywMX0",
@@ -1205,8 +1205,8 @@
    "title": "Lacy the blueberry",
    "views": 179,
    "velocity_vph": 1.2,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 34.9,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.1,
    "duration": 18.2,
    "irl": true,
    "category": "Just Chatting",
@@ -1216,16 +1216,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/PhilanthropicAuspiciousGarlicFUNgineer-Y3clVnfx8pwywMX0",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b720f215-0563-4a4c-ae7d-01dd0a0c69c2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 14.4
+   "score": 14.3
   },
   {
    "id": "CharmingManlyGoshawkSwiftRage-DOzN-98ETLKhXkNE",
    "login": "jynxzi",
    "title": "hivise",
-   "views": 1593,
-   "velocity_vph": 43.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 36.6,
+   "views": 1599,
+   "velocity_vph": 43.4,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 36.8,
    "duration": 30,
    "irl": false,
    "category": "jeu/autre",
@@ -1235,7 +1235,7 @@
    "yt_trend": 1.4,
    "url": "https://www.twitch.tv/jynxzi/clip/CharmingManlyGoshawkSwiftRage-DOzN-98ETLKhXkNE",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/50baf51b-0349-407b-9d0f-1b15fd17b022/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 14.01
+   "score": 13.95
   },
   {
    "id": "HelpfulBrainySmoothieHeyGuys-rSDdUJPnj-oVOtOs",
@@ -1243,8 +1243,8 @@
    "title": "my crew we out",
    "views": 78,
    "velocity_vph": 1.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.8,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1254,16 +1254,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/HelpfulBrainySmoothieHeyGuys-rSDdUJPnj-oVOtOs",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c031fcf6-fd72-40e5-87e3-7b8ce2311f9f/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 13.93
+   "score": 13.83
   },
   {
    "id": "CarefulOptimisticGaurDuDudu-mM50oBMSxm2NpKdn",
    "login": "tfue",
    "title": "tfue teamate straight cheating?",
-   "views": 1816,
-   "velocity_vph": 52.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 24.2,
+   "views": 1818,
+   "velocity_vph": 51.6,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 24.5,
    "duration": 11.2,
    "irl": false,
    "category": "jeu/autre",
@@ -1273,7 +1273,7 @@
    "yt_trend": 1.0,
    "url": "https://www.twitch.tv/tfue/clip/CarefulOptimisticGaurDuDudu-mM50oBMSxm2NpKdn",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d39f0c29-26ad-44c3-99b6-cfc34bebdea6/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 13.83
+   "score": 13.73
   },
   {
    "id": "StormyUnusualHumanRedCoat-GySIYKFI7qx2Nm4n",
@@ -1282,7 +1282,7 @@
    "views": 42,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 6.8,
+   "age_h": 7.1,
    "duration": 13.4,
    "irl": true,
    "category": "Just Chatting",
@@ -1292,16 +1292,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/StormyUnusualHumanRedCoat-GySIYKFI7qx2Nm4n",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/96c23cbe-7793-4b0f-bd3a-8cd0087017b8/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 13.7
+   "score": 13.61
   },
   {
    "id": "GlamorousWonderfulMelon4Head-dO5MtHGCSKASt47H",
    "login": "jasontheween",
    "title": "woah",
-   "views": 63,
+   "views": 64,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 6.6,
+   "age_h": 6.8,
    "duration": 23.6,
    "irl": true,
    "category": "Just Chatting",
@@ -1311,16 +1311,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/GlamorousWonderfulMelon4Head-dO5MtHGCSKASt47H",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7381ab99-112f-41cc-ba7f-d4b06814d384/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 13.48
+   "score": 13.44
   },
   {
    "id": "KnottySmoggyPidgeonRiPepperonis-RauRVa_xLNArJIBD",
    "login": "lacy",
    "title": "⛷️ CORE SNOW TRIP ⛷️ SKI MOUNTAIN ⛷️ COREMAS DAY 1 ⛷️ BUILDING A SNOWMAN ⛷️ TUBING ⛷️ !CLIPPING",
    "views": 34,
-   "velocity_vph": 0.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.9,
+   "velocity_vph": 0.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 31.2,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1330,7 +1330,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/KnottySmoggyPidgeonRiPepperonis-RauRVa_xLNArJIBD",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7b7288a9-dab1-4a02-94c9-740022dc12ba/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 13.41
+   "score": 13.31
   },
   {
    "id": "CharmingGorgeousEelGivePLZ-ysJyjaPW-SlWvQLt",
@@ -1338,8 +1338,8 @@
    "title": "lacy forces drew into dressing room wit him",
    "views": 80,
    "velocity_vph": 0.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.4,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.6,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1349,16 +1349,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/CharmingGorgeousEelGivePLZ-ysJyjaPW-SlWvQLt",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d6bde260-90a9-4cbf-812f-957a4dacf353/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 13.14
+   "score": 13.05
   },
   {
    "id": "CoweringBusyGoatRaccAttack-077PxjlYuh4XTKSu",
    "login": "realzbluewater2",
    "title": "hired on THE SPOT 😭✌️",
-   "views": 7243,
+   "views": 7247,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 3.9,
+   "age_h": 4.2,
    "duration": 35.5,
    "irl": false,
    "category": "jeu/autre",
@@ -1368,16 +1368,16 @@
    "yt_trend": 1.0,
    "url": "https://www.twitch.tv/realzbluewater2/clip/CoweringBusyGoatRaccAttack-077PxjlYuh4XTKSu",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c3dda117-e668-4be0-89f6-9d6a633d0556/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 13.11
+   "score": 13.02
   },
   {
    "id": "WildDirtyPrariedogDxAbomb-68xEBDEgsUYwrtaR",
    "login": "hasanabi",
    "title": "San Diego mentioned",
    "views": 807,
-   "velocity_vph": 10.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.5,
+   "velocity_vph": 10.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.8,
    "duration": 23.9,
    "irl": true,
    "category": "Just Chatting",
@@ -1387,16 +1387,16 @@
    "yt_trend": 1.0,
    "url": "https://www.twitch.tv/hasanabi/clip/WildDirtyPrariedogDxAbomb-68xEBDEgsUYwrtaR",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6e3e5827-0c28-4353-8ebf-e527323fdfa2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 12.98
+   "score": 12.89
   },
   {
    "id": "FilthyTriangularPangolinKeepo-FATHM4j1ZL9x_ZIm",
    "login": "silky",
    "title": "rap",
-   "views": 500,
+   "views": 505,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.6,
+   "age_h": 8.8,
    "duration": 49.9,
    "irl": true,
    "category": "Just Chatting",
@@ -1406,7 +1406,7 @@
    "yt_trend": 1.17,
    "url": "https://www.twitch.tv/silky/clip/FilthyTriangularPangolinKeepo-FATHM4j1ZL9x_ZIm",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/40ffc3d5-7875-49ea-953f-3175eb6ce7c8/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 12.95
+   "score": 12.89
   },
   {
    "id": "CaringWealthyCatMikeHogu-Osv11V8g7EiuAgxC",
@@ -1415,7 +1415,7 @@
    "views": 29,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.5,
+   "age_h": 8.7,
    "duration": 28.7,
    "irl": true,
    "category": "Just Chatting",
@@ -1425,35 +1425,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/CaringWealthyCatMikeHogu-Osv11V8g7EiuAgxC",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8bc05363-1ebf-4c80-b54e-022bb7eb264d/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 12.79
-  },
-  {
-   "id": "HotVainSpindleBCWarrior-yRADjdsYbj2ZDvWE",
-   "login": "lacy",
-   "title": "lacy by himself",
-   "views": 41,
-   "velocity_vph": 1.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.1,
-   "duration": 60,
-   "irl": true,
-   "category": "Just Chatting",
-   "humor_hints": 0,
-   "share_hints": 0,
-   "authorized": true,
-   "yt_trend": 1.3,
-   "url": "https://www.twitch.tv/lacy/clip/HotVainSpindleBCWarrior-yRADjdsYbj2ZDvWE",
-   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/187f230a-0dd3-42ac-8c02-1f814c2c6685/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 12.76
+   "score": 12.71
   },
   {
    "id": "HedonisticAlluringCarrotSmoocherZ-K88wYqf-hiVvrXUW",
    "login": "lacy",
    "title": "Ayo?",
-   "views": 47,
+   "views": 48,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 14.0,
+   "age_h": 14.2,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1463,7 +1444,26 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/HedonisticAlluringCarrotSmoocherZ-K88wYqf-hiVvrXUW",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/475dc0ad-7429-4cbc-9f27-f20426a92a6d/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 12.67
+   "score": 12.66
+  },
+  {
+   "id": "HotVainSpindleBCWarrior-yRADjdsYbj2ZDvWE",
+   "login": "lacy",
+   "title": "lacy by himself",
+   "views": 41,
+   "velocity_vph": 1.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.3,
+   "duration": 60,
+   "irl": true,
+   "category": "Just Chatting",
+   "humor_hints": 0,
+   "share_hints": 0,
+   "authorized": true,
+   "yt_trend": 1.3,
+   "url": "https://www.twitch.tv/lacy/clip/HotVainSpindleBCWarrior-yRADjdsYbj2ZDvWE",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/187f230a-0dd3-42ac-8c02-1f814c2c6685/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "score": 12.65
   },
   {
    "id": "BusyFurryCocoaFunRun-ZgX_6SYjoVsSNazc",
@@ -1472,7 +1472,7 @@
    "views": 16,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.4,
+   "age_h": 11.7,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1482,7 +1482,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/BusyFurryCocoaFunRun-ZgX_6SYjoVsSNazc",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ed53e813-1137-4897-8379-47c6baa7a826/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 12.61
+   "score": 12.53
   },
   {
    "id": "SaltyBrightAntSoonerLater-ryzUFTY0vQGTLS9D",
@@ -1491,7 +1491,7 @@
    "views": 59,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.6,
+   "age_h": 8.8,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1501,26 +1501,26 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/SaltyBrightAntSoonerLater-ryzUFTY0vQGTLS9D",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/77239ae5-d200-45ac-b72a-1699f67a0902/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 12.57
+   "score": 12.49
   },
   {
-   "id": "PhilanthropicFancyDogKappaWealth-LXnJiZk9DWIkTnCq",
-   "login": "jasontheween",
-   "title": "fries",
-   "views": 57,
-   "velocity_vph": 0.0,
-   "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.5,
+   "id": "SpotlessShakingPanOneHand-HojmEzNEmVbjFE93",
+   "login": "lacy",
+   "title": "Gay ahh",
+   "views": 53,
+   "velocity_vph": 1.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.1,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
    "humor_hints": 0,
    "share_hints": 0,
    "authorized": true,
-   "yt_trend": 1.15,
-   "url": "https://www.twitch.tv/jasontheween/clip/PhilanthropicFancyDogKappaWealth-LXnJiZk9DWIkTnCq",
-   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/82b527c1-1ac1-4e2e-b784-faab7bbb10a1/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 12.5
+   "yt_trend": 1.3,
+   "url": "https://www.twitch.tv/lacy/clip/SpotlessShakingPanOneHand-HojmEzNEmVbjFE93",
+   "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ba40e887-2d1b-47d7-92e0-4368ba6b02ad/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "score": 12.48
   }
  ],
  "top_authorized": [
@@ -1528,10 +1528,10 @@
    "id": "EphemeralArtisticSnakeHassaanChop-L_e2csMSKrOPVG18",
    "login": "lacy",
    "title": "a",
-   "views": 1803,
-   "velocity_vph": 53.2,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.5,
+   "views": 1806,
+   "velocity_vph": 52.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.7,
    "duration": 23.5,
    "irl": true,
    "category": "Just Chatting",
@@ -1541,16 +1541,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/EphemeralArtisticSnakeHassaanChop-L_e2csMSKrOPVG18",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/90b64f16-515f-436f-bd83-00c31299be98/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 34.69
+   "score": 34.5
   },
   {
    "id": "GoldenHilariousWaffleFailFish-go3UeyLwEjvOoGJV",
    "login": "lacy",
    "title": "SILKY FALLS LMAO",
-   "views": 1494,
-   "velocity_vph": 14.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "views": 1495,
+   "velocity_vph": 14.6,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.0,
    "duration": 10.5,
    "irl": true,
    "category": "Just Chatting",
@@ -1560,16 +1560,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/GoldenHilariousWaffleFailFish-go3UeyLwEjvOoGJV",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fd58a96e-e468-47c8-9505-2817b8b34bd2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 33.29
+   "score": 33.1
   },
   {
    "id": "AntsyMotionlessWerewolfBigBrother-VLPcbogks0yimg7E",
    "login": "lacy",
    "title": "a",
    "views": 884,
-   "velocity_vph": 23.1,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.2,
+   "velocity_vph": 22.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.4,
    "duration": 32.4,
    "irl": true,
    "category": "Just Chatting",
@@ -1579,16 +1579,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/AntsyMotionlessWerewolfBigBrother-VLPcbogks0yimg7E",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e522cbb7-ec95-4982-a354-ba388e05eedd/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 29.39
+   "score": 29.2
   },
   {
    "id": "GenerousSpotlessGoatPJSalt-07IgqB6amz2OF07v",
    "login": "jasontheween",
    "title": "RIP WOO",
-   "views": 1920,
-   "velocity_vph": 30.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "views": 1922,
+   "velocity_vph": 30.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.0,
    "duration": 10.7,
    "irl": true,
    "category": "Just Chatting",
@@ -1598,16 +1598,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/GenerousSpotlessGoatPJSalt-07IgqB6amz2OF07v",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fdd4d4c2-d9b1-4c78-9362-41c26bd29211/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 29.25
+   "score": 29.09
   },
   {
    "id": "PeppyBenevolentDiamondCorgiDerp-DbvK-cE9it06fiCp",
    "login": "lacy",
    "title": "a",
    "views": 638,
-   "velocity_vph": 16.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 35.0,
+   "velocity_vph": 16.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.3,
    "duration": 21.1,
    "irl": true,
    "category": "Just Chatting",
@@ -1617,16 +1617,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/PeppyBenevolentDiamondCorgiDerp-DbvK-cE9it06fiCp",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a5737d82-1dc3-463d-abd8-2b8a7c8b19ee/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 27.27
+   "score": 27.09
   },
   {
    "id": "AnnoyingRoundMelonKappaWealth-CTS_ERyNon8Ym7ja",
    "login": "lacy",
    "title": "a",
    "views": 415,
-   "velocity_vph": 12.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.3,
+   "velocity_vph": 12.1,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.6,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1636,16 +1636,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/AnnoyingRoundMelonKappaWealth-CTS_ERyNon8Ym7ja",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/495d278e-ca29-48b4-acad-bb6fb89de211/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 26.98
+   "score": 26.78
   },
   {
    "id": "JazzyArtsySoymilkTwitchRaid-Gyle34fh5yg1MBMG",
    "login": "lacy",
    "title": "a",
    "views": 427,
-   "velocity_vph": 12.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.8,
+   "velocity_vph": 12.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 31.1,
    "duration": 46.4,
    "irl": true,
    "category": "Just Chatting",
@@ -1655,16 +1655,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/JazzyArtsySoymilkTwitchRaid-Gyle34fh5yg1MBMG",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ff7d61de-3270-4e41-b3b1-20bcffde5820/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 26.84
+   "score": 26.65
   },
   {
    "id": "SweetSuspiciousButterPanicBasket-S59zq4OUoIi8VZvG",
    "login": "lacy",
    "title": "a",
    "views": 564,
-   "velocity_vph": 13.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 34.7,
+   "velocity_vph": 13.5,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 35.0,
    "duration": 43.9,
    "irl": true,
    "category": "Just Chatting",
@@ -1674,16 +1674,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SweetSuspiciousButterPanicBasket-S59zq4OUoIi8VZvG",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5bb629eb-7f51-45c2-a74e-9e4fa1d40e27/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 26.2
+   "score": 26.03
   },
   {
    "id": "ProductiveTrappedPistachioMVGame-cSbLeNafJhmg6R7D",
    "login": "lacy",
    "title": "a",
    "views": 383,
-   "velocity_vph": 11.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.6,
+   "velocity_vph": 10.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.9,
    "duration": 54.8,
    "irl": true,
    "category": "Just Chatting",
@@ -1693,16 +1693,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/ProductiveTrappedPistachioMVGame-cSbLeNafJhmg6R7D",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7e53838f-7b36-4cdc-9a64-2dababf661cc/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 26.09
+   "score": 25.9
   },
   {
    "id": "DirtyAgitatedDootUncleNox-TOv1KLuSOWG3IUvU",
    "login": "lacy",
    "title": "Marlon Flys A Plane For The First Time With Lacy! 😂",
-   "views": 248,
+   "views": 249,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.0,
+   "age_h": 11.3,
    "duration": 27.2,
    "irl": true,
    "category": "Just Chatting",
@@ -1712,16 +1712,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/DirtyAgitatedDootUncleNox-TOv1KLuSOWG3IUvU",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/36ffe6bd-b4ac-48db-9d66-a8460f425caa/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 25.0
+   "score": 24.86
   },
   {
    "id": "SwissBlitheMarrowKAPOW-EpcqUCQ_6QMo6MlF",
    "login": "lacy",
    "title": "a",
    "views": 449,
-   "velocity_vph": 10.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 34.0,
+   "velocity_vph": 10.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.2,
    "duration": 25.7,
    "irl": true,
    "category": "Just Chatting",
@@ -1731,16 +1731,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SwissBlitheMarrowKAPOW-EpcqUCQ_6QMo6MlF",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8b693e81-d652-4f24-802d-299a00e75516/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 24.98
+   "score": 24.8
   },
   {
    "id": "FrozenLittleLionHoneyBadger-IxzMPxf3T3484w3e",
    "login": "lacy",
    "title": "Lacy Leaves The Guys To Cook A Steak! 😂",
    "views": 158,
-   "velocity_vph": 3.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 32.1,
+   "velocity_vph": 3.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.4,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1750,16 +1750,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/FrozenLittleLionHoneyBadger-IxzMPxf3T3484w3e",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a729f759-0380-44cc-81b8-77b8bee924d1/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 24.01
+   "score": 23.82
   },
   {
    "id": "TalentedGlutenFreeWrenThunBeast-wvPL1xkgUKByM7nB",
    "login": "lacy",
    "title": "W joke? 😹✌️",
    "views": 106,
-   "velocity_vph": 4.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.0,
+   "velocity_vph": 4.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.3,
    "duration": 13.8,
    "irl": true,
    "category": "Just Chatting",
@@ -1769,16 +1769,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/TalentedGlutenFreeWrenThunBeast-wvPL1xkgUKByM7nB",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cdbb8bec-08e7-48c6-ae1a-cfac02f40ed3/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 23.68
+   "score": 23.49
   },
   {
    "id": "ExuberantFrozenArmadilloWholeWheat-mdrBSpQPSvmmYszM",
    "login": "lacy",
    "title": "a",
    "views": 355,
-   "velocity_vph": 8.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.6,
+   "velocity_vph": 8.1,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.9,
    "duration": 39.4,
    "irl": true,
    "category": "Just Chatting",
@@ -1788,16 +1788,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/ExuberantFrozenArmadilloWholeWheat-mdrBSpQPSvmmYszM",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2230951e-f9a8-461c-96a8-96bc26b71dfa/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 23.35
+   "score": 23.19
   },
   {
    "id": "ReliableBelovedKoalaWoofer-KoujTHjP0x-jiNcY",
    "login": "jasontheween",
    "title": "COREMAS",
-   "views": 530,
+   "views": 531,
    "velocity_vph": 9.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.4,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.6,
    "duration": 43,
    "irl": true,
    "category": "Just Chatting",
@@ -1807,16 +1807,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/ReliableBelovedKoalaWoofer-KoujTHjP0x-jiNcY",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c0890138-9fcb-4078-8867-9cf20a092366/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 23.09
+   "score": 22.95
   },
   {
    "id": "TenderSoftCheesePJSugar-RMqZey57EFEE9HTI",
    "login": "lacy",
    "title": "lacy and silky droppin 5k",
-   "views": 112,
+   "views": 113,
    "velocity_vph": 5.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 28.0,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 28.2,
    "duration": 29.9,
    "irl": true,
    "category": "Just Chatting",
@@ -1826,16 +1826,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/TenderSoftCheesePJSugar-RMqZey57EFEE9HTI",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d77e7623-28d4-42de-915b-628f721d56d2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 22.39
+   "score": 22.3
   },
   {
    "id": "SparklingOddWeaselTooSpicy-0N7EBqT7ga2BNF9c",
    "login": "lacy",
    "title": "joke",
-   "views": 999,
+   "views": 1003,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.5,
+   "age_h": 11.7,
    "duration": 37.4,
    "irl": true,
    "category": "Just Chatting",
@@ -1845,16 +1845,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SparklingOddWeaselTooSpicy-0N7EBqT7ga2BNF9c",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b8343a56-d037-4107-a794-a153471ecc45/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 22.26
+   "score": 22.14
   },
   {
    "id": "PeppyAverageOxTBCheesePull-pYFjKilLFPshW5oD",
    "login": "jasontheween",
    "title": "silky dead",
    "views": 766,
-   "velocity_vph": 8.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "velocity_vph": 7.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.0,
    "duration": 22.4,
    "irl": true,
    "category": "Just Chatting",
@@ -1864,16 +1864,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/PeppyAverageOxTBCheesePull-pYFjKilLFPshW5oD",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c15c4536-4bc4-4333-9ef1-f0fe59370221/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.88
+   "score": 21.72
   },
   {
    "id": "UnusualPricklyAppleShazBotstix-YfazsAqyocaSaePz",
    "login": "jasontheween",
    "title": "LOL",
-   "views": 1641,
+   "views": 1661,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.5,
+   "age_h": 10.7,
    "duration": 34,
    "irl": true,
    "category": "Just Chatting",
@@ -1883,16 +1883,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/UnusualPricklyAppleShazBotstix-YfazsAqyocaSaePz",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1b5155e8-2415-468b-adc1-bace45731ff9/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.65
+   "score": 21.55
   },
   {
    "id": "GloriousKawaiiPlumFUNgineer-twLwIj7i0KjB23Va",
    "login": "lacy",
    "title": "a",
-   "views": 703,
+   "views": 713,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.4,
+   "age_h": 11.6,
    "duration": 20.4,
    "irl": true,
    "category": "Just Chatting",
@@ -1902,7 +1902,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/GloriousKawaiiPlumFUNgineer-twLwIj7i0KjB23Va",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/16f90d37-5138-49ff-8b5e-6874101d7a85/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 21.17
+   "score": 21.09
   },
   {
    "id": "DaintyLazyRaisinWutFace-IA0Upl5cc2Wpz34e",
@@ -1910,8 +1910,8 @@
    "title": "silky eats shi again",
    "views": 426,
    "velocity_vph": 4.2,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.9,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -1921,16 +1921,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/DaintyLazyRaisinWutFace-IA0Upl5cc2Wpz34e",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/499524c1-f129-44e5-a15c-18fffb8d8190/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 20.81
+   "score": 20.65
   },
   {
    "id": "ExcitedCuriousCodPanicVis-mB_6Ps_Psk31EBru",
    "login": "jasontheween",
    "title": "IT WAS DESTINED TO FAIL!!!",
    "views": 111,
-   "velocity_vph": 2.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.1,
+   "velocity_vph": 2.3,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.4,
    "duration": 32.1,
    "irl": true,
    "category": "Just Chatting",
@@ -1940,16 +1940,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/ExcitedCuriousCodPanicVis-mB_6Ps_Psk31EBru",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b0de174a-ad09-423b-990e-e0d6ce14e5f4/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 20.64
+   "score": 20.47
   },
   {
    "id": "PeacefulDelightfulSamosaUncleNox-Nm_6Oc7RzzZ7Yp1j",
    "login": "jasontheween",
    "title": "text",
-   "views": 486,
+   "views": 495,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 7.9,
+   "age_h": 8.2,
    "duration": 37,
    "irl": true,
    "category": "Just Chatting",
@@ -1959,16 +1959,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/PeacefulDelightfulSamosaUncleNox-Nm_6Oc7RzzZ7Yp1j",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a04787cc-9ca8-41cf-91c2-967511d5e82b/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 19.35
+   "score": 19.28
   },
   {
    "id": "BumblingWonderfulPineappleKappaRoss-ZIHCYGPkxDjbeJaL",
    "login": "lacy",
    "title": "a",
-   "views": 336,
+   "views": 344,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.1,
+   "age_h": 11.3,
    "duration": 56.6,
    "irl": true,
    "category": "Just Chatting",
@@ -1978,16 +1978,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/BumblingWonderfulPineappleKappaRoss-ZIHCYGPkxDjbeJaL",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3c1d147d-cfbe-4199-9b38-5e0bf288959e/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.95
+   "score": 18.91
   },
   {
    "id": "MiniatureLaconicBurritoKlappa-kYTfA2CXcjeW6upp",
    "login": "lacy",
    "title": "a",
-   "views": 235,
+   "views": 240,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.7,
+   "age_h": 8.9,
    "duration": 15,
    "irl": true,
    "category": "Just Chatting",
@@ -1997,16 +1997,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/MiniatureLaconicBurritoKlappa-kYTfA2CXcjeW6upp",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0e842db5-8259-4981-bdf6-3da65a558c3d/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.93
+   "score": 18.88
   },
   {
    "id": "PlumpVivaciousLorisLeeroyJenkins-J1lTxNKJu8ePQuZU",
    "login": "lacy",
    "title": "a",
-   "views": 267,
+   "views": 273,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.2,
+   "age_h": 10.4,
    "duration": 31.4,
    "irl": true,
    "category": "Just Chatting",
@@ -2016,16 +2016,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/PlumpVivaciousLorisLeeroyJenkins-J1lTxNKJu8ePQuZU",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8281a833-47d2-451d-933d-23b6b5e956a8/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.63
+   "score": 18.59
   },
   {
    "id": "SecretiveOriginalSrirachaKreygasm-0ptAJXg5GcMBuAea",
    "login": "lacy",
    "title": "SON",
-   "views": 265,
+   "views": 266,
    "velocity_vph": 2.8,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 32.7,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 33.0,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -2035,7 +2035,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SecretiveOriginalSrirachaKreygasm-0ptAJXg5GcMBuAea",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d05a996a-3028-4ede-b307-afca92e6e2f9/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.48
+   "score": 18.44
   },
   {
    "id": "ProtectiveWealthyCoyotePunchTrees-DvZ7QXhvv3zB7ZZj",
@@ -2044,7 +2044,7 @@
    "views": 59,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 11.2,
+   "age_h": 11.4,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -2054,16 +2054,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/ProtectiveWealthyCoyotePunchTrees-DvZ7QXhvv3zB7ZZj",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ed21e472-cedd-4cea-b412-599eb6ec5837/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.48
+   "score": 18.37
   },
   {
    "id": "PoliteCrowdedWormBrainSlug-GB_vL3k8XYaSMUsW",
    "login": "lacy",
    "title": "core sing",
    "views": 110,
-   "velocity_vph": 3.7,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 31.3,
+   "velocity_vph": 3.6,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 31.6,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -2073,16 +2073,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/PoliteCrowdedWormBrainSlug-GB_vL3k8XYaSMUsW",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7527315d-e2c9-4b37-b651-58de9fbd27d2/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.14
+   "score": 18.0
   },
   {
    "id": "MagnificentYawningDunlinDancingBanana--vtih_UZu5ynuVcV",
    "login": "jasontheween",
    "title": "adapt falls",
    "views": 339,
-   "velocity_vph": 4.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.9,
+   "velocity_vph": 4.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.1,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -2092,16 +2092,16 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/MagnificentYawningDunlinDancingBanana--vtih_UZu5ynuVcV",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b9211979-2a18-45eb-8489-26f7637153fb/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 18.0
+   "score": 17.87
   },
   {
    "id": "FurryGenerousEggnogBudBlast-eraJsLSeFQJMR30D",
    "login": "lacy",
    "title": "a",
-   "views": 209,
+   "views": 213,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.1,
+   "age_h": 10.3,
    "duration": 20.4,
    "irl": true,
    "category": "Just Chatting",
@@ -2111,7 +2111,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/FurryGenerousEggnogBudBlast-eraJsLSeFQJMR30D",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c84f70e0-7d2d-46b8-88b6-0939e325fe0d/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 17.86
+   "score": 17.81
   },
   {
    "id": "TameInterestingWolverineMikeHogu-vgxafeNAFGdrQsgJ",
@@ -2119,8 +2119,8 @@
    "title": "😂",
    "views": 66,
    "velocity_vph": 1.8,
-   "velocity_basis": "Δ sur 15.3 h",
-   "age_h": 31.3,
+   "velocity_basis": "Δ sur 15.5 h",
+   "age_h": 31.5,
    "duration": 20.7,
    "irl": true,
    "category": "Just Chatting",
@@ -2130,16 +2130,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/TameInterestingWolverineMikeHogu-vgxafeNAFGdrQsgJ",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fed5264a-56e7-4241-b9e5-9b4ec1564d89/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 17.75
+   "score": 17.61
   },
   {
    "id": "TastyMushyZucchiniPoooound-Pu9qT4oXOR-k6MXa",
    "login": "lacy",
    "title": "lacy does a backflip",
    "views": 115,
-   "velocity_vph": 3.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 32.4,
+   "velocity_vph": 3.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.6,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -2149,7 +2149,7 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/TastyMushyZucchiniPoooound-Pu9qT4oXOR-k6MXa",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/463c5d1a-dfc3-4842-aa50-57c795275417/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 17.5
+   "score": 17.36
   },
   {
    "id": "ColdbloodedPleasantChimpanzeeCeilingCat-AdeoCfHF_GfG0uqr",
@@ -2158,7 +2158,7 @@
    "views": 56,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 8.1,
+   "age_h": 8.3,
    "duration": 17.2,
    "irl": true,
    "category": "Just Chatting",
@@ -2168,7 +2168,7 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/ColdbloodedPleasantChimpanzeeCeilingCat-AdeoCfHF_GfG0uqr",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7770cf86-b0ed-4298-a7da-c58c3cddbcd8/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 17.36
+   "score": 17.25
   },
   {
    "id": "AwkwardTentativeWhaleOSfrog-mQXP7KMJcIHWeMaE",
@@ -2176,8 +2176,8 @@
    "title": "ron and jason",
    "views": 79,
    "velocity_vph": 2.4,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 31.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 32.0,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -2187,16 +2187,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/AwkwardTentativeWhaleOSfrog-mQXP7KMJcIHWeMaE",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5ace6a71-ac8c-4091-9745-aeabbf7985a4/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.98
+   "score": 16.85
   },
   {
    "id": "PlumpCalmRaccoonOSsloth-4O9RuejMnK9_81WJ",
    "login": "clix",
    "title": "End Of The Texas, Dallas Era 😭😭😭",
    "views": 70,
-   "velocity_vph": 3.3,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 29.2,
+   "velocity_vph": 3.2,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 29.4,
    "duration": 30,
    "irl": false,
    "category": "jeu/autre",
@@ -2206,16 +2206,16 @@
    "yt_trend": 1.25,
    "url": "https://www.twitch.tv/clix/clip/PlumpCalmRaccoonOSsloth-4O9RuejMnK9_81WJ",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5f010393-92e1-4d49-bf8b-8c66669885f3/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.77
+   "score": 16.63
   },
   {
    "id": "SmoggyCovertPlumageNononoCat-zDwNsbpUbmhzRi9G",
    "login": "lacy",
    "title": "ayo",
    "views": 93,
-   "velocity_vph": 2.9,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 31.7,
+   "velocity_vph": 2.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 31.9,
    "duration": 33.6,
    "irl": true,
    "category": "Just Chatting",
@@ -2225,16 +2225,16 @@
    "yt_trend": 1.3,
    "url": "https://www.twitch.tv/lacy/clip/SmoggyCovertPlumageNononoCat-zDwNsbpUbmhzRi9G",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4d851af5-3b32-4226-9ad9-78d2148f671c/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.71
+   "score": 16.58
   },
   {
    "id": "SlipperyLongKiwiKappaClaus-PMZC5TX1x46l_Xbe",
    "login": "clix",
    "title": "Rapid apologizing",
    "views": 1076,
-   "velocity_vph": 16.1,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 33.8,
+   "velocity_vph": 15.8,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 34.0,
    "duration": 30,
    "irl": false,
    "category": "jeu/autre",
@@ -2244,16 +2244,16 @@
    "yt_trend": 1.25,
    "url": "https://www.twitch.tv/clix/clip/SlipperyLongKiwiKappaClaus-PMZC5TX1x46l_Xbe",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e7af1706-a488-41b1-b9c5-d36618274483/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.33
+   "score": 16.22
   },
   {
    "id": "SplendidDistinctHeronSuperVinlin-A-8_L_3x3E43YZ06",
    "login": "jasontheween",
    "title": "rip",
-   "views": 245,
+   "views": 248,
    "velocity_vph": 0.0,
    "velocity_basis": "aucun relevé précédent",
-   "age_h": 10.4,
+   "age_h": 10.6,
    "duration": 30,
    "irl": true,
    "category": "Just Chatting",
@@ -2263,7 +2263,7 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/SplendidDistinctHeronSuperVinlin-A-8_L_3x3E43YZ06",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7cd0d9bf-08bb-4b97-b7ef-b385fa734628/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.13
+   "score": 16.06
   },
   {
    "id": "OriginalApatheticNewtAMPTropPunch--4wPs85yjdh6ru9N",
@@ -2271,8 +2271,8 @@
    "title": "Core skiing down a mountain taw",
    "views": 149,
    "velocity_vph": 3.0,
-   "velocity_basis": "Δ sur 13.9 h",
-   "age_h": 30.6,
+   "velocity_basis": "Δ sur 14.2 h",
+   "age_h": 30.9,
    "duration": 60,
    "irl": true,
    "category": "Just Chatting",
@@ -2282,7 +2282,7 @@
    "yt_trend": 1.15,
    "url": "https://www.twitch.tv/jasontheween/clip/OriginalApatheticNewtAMPTropPunch--4wPs85yjdh6ru9N",
    "thumbnail": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0cda732a-32df-4183-9840-bcac7130804b/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "score": 16.11
+   "score": 15.98
   }
  ]
 }
