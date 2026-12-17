@@ -13,11 +13,11 @@
  },
  "central_committee": {
   "viewers": 6134,
-  "seen": "2026-12-17T15:53:18Z"
+  "seen": "2026-12-17T18:43:21Z"
  },
  "qoqsik": {
   "viewers": 5574,
-  "seen": "2026-12-11T16:19:54Z"
+  "seen": "2026-12-17T18:43:21Z"
  },
  "yogscast": {
   "viewers": 4837,
@@ -29,11 +29,11 @@
  },
  "themajorityreport": {
   "viewers": 3466,
-  "seen": "2026-12-16T18:53:20Z"
+  "seen": "2026-12-17T18:43:21Z"
  },
  "denims": {
   "viewers": 8082,
-  "seen": "2026-12-17T15:53:18Z"
+  "seen": "2026-12-17T18:43:21Z"
  },
  "shylily": {
   "viewers": 3524,
@@ -44,8 +44,8 @@
   "seen": "2026-12-13T00:30:56Z"
  },
  "misterarther": {
-  "viewers": 1786,
-  "seen": "2026-12-15T17:36:52Z"
+  "viewers": 1911,
+  "seen": "2026-12-17T18:43:21Z"
  },
  "lospollostv": {
   "viewers": 8186,
@@ -277,7 +277,7 @@
  },
  "squchan": {
   "viewers": 2669,
-  "seen": "2026-12-14T21:44:02Z"
+  "seen": "2026-12-17T18:43:21Z"
  },
  "chiblee": {
   "viewers": 1917,
@@ -320,12 +320,12 @@
   "seen": "2026-12-15T16:13:30Z"
  },
  "zentreya": {
-  "viewers": 2613,
-  "seen": "2026-12-15T17:36:52Z"
+  "viewers": 3448,
+  "seen": "2026-12-17T18:43:21Z"
  },
  "austinshow": {
-  "viewers": 2178,
-  "seen": "2026-12-15T17:36:52Z"
+  "viewers": 2522,
+  "seen": "2026-12-17T18:43:21Z"
  },
  "theprimeagen": {
   "viewers": 1944,
@@ -378,5 +378,29 @@
  "rosedoodle": {
   "viewers": 3834,
   "seen": "2026-12-17T15:53:18Z"
+ },
+ "yurnboi": {
+  "viewers": 1591,
+  "seen": "2026-12-17T18:43:21Z"
+ },
+ "averageharry_": {
+  "viewers": 2360,
+  "seen": "2026-12-17T18:43:21Z"
+ },
+ "gigguk": {
+  "viewers": 2261,
+  "seen": "2026-12-17T18:43:21Z"
+ },
+ "agendafreetv": {
+  "viewers": 2074,
+  "seen": "2026-12-17T18:43:21Z"
+ },
+ "lyasyaa": {
+  "viewers": 2064,
+  "seen": "2026-12-17T18:43:21Z"
+ },
+ "alinity": {
+  "viewers": 1657,
+  "seen": "2026-12-17T18:43:21Z"
  }
 }
