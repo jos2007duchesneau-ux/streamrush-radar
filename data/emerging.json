@@ -16,8 +16,8 @@
   "seen": "2026-12-18T19:20:11Z"
  },
  "qoqsik": {
-  "viewers": 8738,
-  "seen": "2026-12-20T10:56:24Z"
+  "viewers": 13651,
+  "seen": "2026-12-20T14:25:11Z"
  },
  "yogscast": {
   "viewers": 4837,
@@ -41,7 +41,7 @@
  },
  "jinnytty": {
   "viewers": 5320,
-  "seen": "2026-12-20T10:56:24Z"
+  "seen": "2026-12-20T14:25:11Z"
  },
  "misterarther": {
   "viewers": 1911,
@@ -66,10 +66,6 @@
  "vanillamace": {
   "viewers": 15412,
   "seen": "2026-12-19T19:46:36Z"
- },
- "studytme": {
-  "viewers": 1878,
-  "seen": "2026-12-13T13:49:59Z"
  },
  "maya": {
   "viewers": 9419,
@@ -109,7 +105,7 @@
  },
  "deme": {
   "viewers": 2722,
-  "seen": "2026-12-19T18:38:16Z"
+  "seen": "2026-12-20T14:25:11Z"
  },
  "rdcgaming": {
   "viewers": 11329,
@@ -158,18 +154,6 @@
  "elina": {
   "viewers": 1829,
   "seen": "2026-12-18T23:52:20Z"
- },
- "kattycore": {
-  "viewers": 1636,
-  "seen": "2026-12-13T13:37:03Z"
- },
- "makofukasame": {
-  "viewers": 2387,
-  "seen": "2026-12-13T13:49:59Z"
- },
- "borahaehq7": {
-  "viewers": 1588,
-  "seen": "2026-12-13T13:37:03Z"
  },
  "realzbluewater2": {
   "viewers": 4795,
@@ -257,7 +241,7 @@
  },
  "taysmcrr": {
   "viewers": 3298,
-  "seen": "2026-12-20T00:09:33Z"
+  "seen": "2026-12-20T14:25:11Z"
  },
  "buffpup": {
   "viewers": 1749,
@@ -353,7 +337,7 @@
  },
  "mooda": {
   "viewers": 2667,
-  "seen": "2026-12-20T10:56:24Z"
+  "seen": "2026-12-20T14:25:11Z"
  },
  "alveus": {
   "viewers": 2094,
@@ -365,7 +349,7 @@
  },
  "ddg": {
   "viewers": 7435,
-  "seen": "2026-12-20T10:56:24Z"
+  "seen": "2026-12-20T14:25:11Z"
  },
  "atrioc": {
   "viewers": 3120,
@@ -626,5 +610,13 @@
  "xinyu": {
   "viewers": 2600,
   "seen": "2026-12-20T10:56:24Z"
+ },
+ "nymn": {
+  "viewers": 1608,
+  "seen": "2026-12-20T14:25:11Z"
+ },
+ "loeya": {
+  "viewers": 1556,
+  "seen": "2026-12-20T14:25:11Z"
  }
 }
