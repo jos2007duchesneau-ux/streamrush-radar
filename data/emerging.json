@@ -9,7 +9,7 @@
  },
  "zackrawrr": {
   "viewers": 43857,
-  "seen": "2026-12-20T01:50:48Z"
+  "seen": "2026-12-20T20:10:30Z"
  },
  "central_committee": {
   "viewers": 6134,
@@ -17,7 +17,7 @@
  },
  "qoqsik": {
   "viewers": 23567,
-  "seen": "2026-12-20T18:48:11Z"
+  "seen": "2026-12-20T20:10:30Z"
  },
  "yogscast": {
   "viewers": 4837,
@@ -37,7 +37,7 @@
  },
  "shylily": {
   "viewers": 3750,
-  "seen": "2026-12-19T18:38:16Z"
+  "seen": "2026-12-20T20:10:30Z"
  },
  "jinnytty": {
   "viewers": 5320,
@@ -205,7 +205,7 @@
  },
  "squchan": {
   "viewers": 3104,
-  "seen": "2026-12-20T18:48:11Z"
+  "seen": "2026-12-20T20:10:30Z"
  },
  "chiblee": {
   "viewers": 1917,
@@ -225,7 +225,7 @@
  },
  "cinna": {
   "viewers": 4628,
-  "seen": "2026-12-18T22:54:32Z"
+  "seen": "2026-12-20T20:10:30Z"
  },
  "nikolarn": {
   "viewers": 2134,
@@ -248,8 +248,8 @@
   "seen": "2026-12-15T16:13:30Z"
  },
  "zentreya": {
-  "viewers": 3904,
-  "seen": "2026-12-20T18:48:11Z"
+  "viewers": 4791,
+  "seen": "2026-12-20T20:10:30Z"
  },
  "austinshow": {
   "viewers": 3066,
@@ -349,7 +349,7 @@
  },
  "ddg": {
   "viewers": 7435,
-  "seen": "2026-12-20T18:48:11Z"
+  "seen": "2026-12-20T20:10:30Z"
  },
  "atrioc": {
   "viewers": 3120,
@@ -360,8 +360,8 @@
   "seen": "2026-12-17T23:03:02Z"
  },
  "aquwa": {
-  "viewers": 1569,
-  "seen": "2026-12-17T23:03:02Z"
+  "viewers": 1986,
+  "seen": "2026-12-20T20:10:30Z"
  },
  "pokemon": {
   "viewers": 1530,
@@ -397,7 +397,7 @@
  },
  "itskatchii": {
   "viewers": 2216,
-  "seen": "2026-12-20T18:48:11Z"
+  "seen": "2026-12-20T20:10:30Z"
  },
  "maligoshik": {
   "viewers": 1544,
@@ -533,7 +533,7 @@
  },
  "upminaa": {
   "viewers": 2248,
-  "seen": "2026-12-20T18:48:11Z"
+  "seen": "2026-12-20T20:10:30Z"
  },
  "aztecross": {
   "viewers": 1712,
@@ -642,5 +642,9 @@
  "jlcs2": {
   "viewers": 2631,
   "seen": "2026-12-20T18:48:11Z"
+ },
+ "max_fewtrell": {
+  "viewers": 1965,
+  "seen": "2026-12-20T20:10:30Z"
  }
 }
