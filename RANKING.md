@@ -1,64 +1,64 @@
-# Radar StreamRush — 2026-12-23T02:35:48Z
+# Radar StreamRush — 2026-12-23T07:48:24Z
 
-50 streamers suivis (30 fixes + 20 émergents), 309 clips classés.
+50 streamers suivis (30 fixes + 20 émergents), 307 clips classés.
 
 ## Meilleur potentiel (tous streamers)
 | # | Streamer | Clip | Vues | Vitesse actuelle | Âge | Catégorie | Autorisé |
 |---|---|---|---|---|---|---|---|
-| 1 | lacy | [LMFAO LACY X CLIX](https://www.twitch.tv/lacy/clip/ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF) | 1041 | 243.8/h (Δ sur 1.3 h) | 4.7 h | Just Chatting | ✅ |
-| 2 | lacy | [a](https://www.twitch.tv/lacy/clip/GoodKnottyCiderPicoMause-q7-aTpVV_n9wNSmU) | 504 | 234.7/h (Δ sur 1.3 h) | 5.3 h | Just Chatting | ✅ |
-| 3 | clix | [First Tap cap store](https://www.twitch.tv/clix/clip/CrepuscularDaintyMetalSuperVinlin--CqYKdgMt9KFYX4m) | 903 | 185.8/h (Δ sur 1.3 h) | 4.9 h | Just Chatting | ✅ |
-| 4 | kaicenat | [walmart shopping with kai and agent](https://www.twitch.tv/kaicenat/clip/PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM) | 939 | 473.9/h (Δ sur 1.3 h) | 4.0 h | Just Chatting | — |
-| 5 | clix | [tapcap fans](https://www.twitch.tv/clix/clip/NiceLongBeanMingLee-AwAVczZXp7dJy2Pl) | 434 | 163.6/h (Δ sur 1.3 h) | 5.2 h | Just Chatting | ✅ |
-| 6 | lacy | [lacy and clix opens they’re first tapcap store](https://www.twitch.tv/lacy/clip/TardyImpartialTruffleTwitchRaid-Nne8ot84uOPer68W) | 328 | 72.6/h (Δ sur 1.3 h) | 4.9 h | Just Chatting | ✅ |
-| 7 | lacy | [a](https://www.twitch.tv/lacy/clip/EnthusiasticSlickShrewDendiFace-W2y5Ew8PTCkH4VVf) | 218 | 104.0/h (Δ sur 1.3 h) | 3.5 h | Just Chatting | ✅ |
-| 8 | clix | [aura - clix lacy tapcap fans](https://www.twitch.tv/clix/clip/ManlyJazzySmoothieAsianGlow-VBLxQpdefbPJGg8p) | 209 | 91.7/h (Δ sur 1.3 h) | 5.1 h | Just Chatting | ✅ |
-| 9 | stableronaldo | [WOAHHHHH](https://www.twitch.tv/stableronaldo/clip/GiantObliqueGarlicAliens-NIgDfmrvcSK45t7c) | 1053 | 732.3/h (Δ sur 1.3 h) | 3.6 h | Just Chatting | — |
-| 10 | clix | [alan](https://www.twitch.tv/clix/clip/FragileLitigiousAnacondaAsianGlow-YXENoEi71b7l60Z-) | 287 | 39.0/h (Δ sur 1.3 h) | 3.8 h | Just Chatting | ✅ |
-| 11 | clix | [tapcap mystery box irl - og slime guy](https://www.twitch.tv/clix/clip/SarcasticAmazingPanAMPEnergyCherry-2-P4LR5y8zew7imP) | 85 | 25.2/h (Δ sur 1.3 h) | 3.7 h | Just Chatting | ✅ |
-| 12 | clix | [free tapcap into crowd](https://www.twitch.tv/clix/clip/CulturedPoliteBibimbapKAPOW-wR5zq52YGT8Stp1o) | 146 | 54.3/h (Δ sur 1.3 h) | 5.0 h | Just Chatting | ✅ |
-| 13 | clix | [magic trick](https://www.twitch.tv/clix/clip/ZanyBlueGoblinTF2John-2Ok081oHQff-T4nO) | 119 | 46.6/h (Δ sur 1.3 h) | 4.7 h | Just Chatting | ✅ |
-| 14 | lacy | [TAPCAP CHRISTMAS 2026](https://www.twitch.tv/lacy/clip/CrispyCourteousDurianHeyGuys-nCELb0SBVak_DRlf) | 150 | 34.4/h (Δ sur 1.3 h) | 5.0 h | Just Chatting | ✅ |
-| 15 | clix | [a](https://www.twitch.tv/clix/clip/LuckyMoralOkapiKippa-niGFrwlY9Cu9UwQH) | 103 | 43.6/h (Δ sur 1.3 h) | 4.7 h | Just Chatting | ✅ |
-| 16 | jasontheween | [CAUGHT](https://www.twitch.tv/jasontheween/clip/SingleHeartlessCucumberCoolStoryBro-MF2A2fz_PkMWThM4) | 61 | 19.9/h (Δ sur 1.3 h) | 2.6 h | Just Chatting | ✅ |
-| 17 | clix | [damnnn](https://www.twitch.tv/clix/clip/SincereDoubtfulWitchChefFrank-NnmYVCP2U6rfyy1p) | 47 | 26.0/h (Δ sur 1.3 h) | 1.9 h | Just Chatting | ✅ |
-| 18 | clix | [tapcaps Christmas drop sold out](https://www.twitch.tv/clix/clip/PiliableOilyCarrotAMPEnergyCherry-Il4KH2wa-vtjBDEj) | 84 | 23.7/h (Δ sur 1.3 h) | 3.8 h | Just Chatting | ✅ |
-| 19 | lacy | [clix sar on santa(lacy)lap](https://www.twitch.tv/lacy/clip/PopularQuaintSwanCoolStoryBro-6pJcDp6pwpX3aX9T) | 77 | 21.4/h (Δ sur 1.3 h) | 5.0 h | Just Chatting | ✅ |
-| 20 | clix | [ewzfsdgr](https://www.twitch.tv/clix/clip/BoredCredulousArugulaTheThing-NXZUmDGEalNKNB7R) | 103 | 16.1/h (Δ sur 1.3 h) | 2.8 h | Just Chatting | ✅ |
-| 21 | jasontheween | [lol](https://www.twitch.tv/jasontheween/clip/HeadstrongBoredMinkHassaanChop-CQcDYIaKwFntTBV_) | 115 | 31.3/h (Δ sur 1.3 h) | 4.8 h | Just Chatting | ✅ |
-| 22 | lacy | [TAP CAP](https://www.twitch.tv/lacy/clip/AliveAnnoyingPotPanicBasket-GmFKlJC_jqk4BqWA) | 97 | 19.1/h (Δ sur 1.3 h) | 5.7 h | Just Chatting | ✅ |
-| 23 | jasontheween | [LOL](https://www.twitch.tv/jasontheween/clip/KitschyTameTapirFeelsBadMan--8UTwfTiCn5_o7OU) | 45 | 18.3/h (Δ sur 1.3 h) | 1.9 h | Just Chatting | ✅ |
-| 24 | lacy | [omg](https://www.twitch.tv/lacy/clip/LachrymoseArbitraryCoffeeM4xHeh-lwewkxCdg_KFo3Ly) | 28 | 7.6/h (Δ sur 1.3 h) | 2.9 h | Just Chatting | ✅ |
-| 25 | jasontheween | [🔴JASON X DUB X TBANKS🔴CHRISTMAS VIBES🔴BACK TO AR](https://www.twitch.tv/jasontheween/clip/SourMoldyPeppermintLeeroyJenkins-R8szRwYLP748ciuB) | 74 | 16.8/h (Δ sur 1.3 h) | 5.1 h | Just Chatting | ✅ |
-| 26 | lacy | [troll](https://www.twitch.tv/lacy/clip/CleanResourcefulDelicataDxCat-T3h6Ng2NaGe5RHTF) | 35 | 11.5/h (Δ sur 1.3 h) | 4.7 h | Just Chatting | ✅ |
-| 27 | jasontheween | [Ron and and Jay troll ba](https://www.twitch.tv/jasontheween/clip/RoughLovelySharkTakeNRG-_XLtguUR-RgxLe42) | 35 | 8.4/h (Δ sur 1.3 h) | 7.8 h | Just Chatting | ✅ |
-| 28 | joe_bartolozzi | [bro what😭😭😭😭](https://www.twitch.tv/joe_bartolozzi/clip/SpikyEmpathicKathyDancingBaby-s9knjbtY0xXo6gE7) | 1128 | 178.1/h (Δ sur 1.3 h) | 6.6 h | jeu/autre | — |
-| 29 | xqc | [indie game dev copies KSP](https://www.twitch.tv/xqc/clip/AgileTallMacaroniAllenHuhu-227f0gUhB825vpe6) | 8631 | 1288.0/h (Δ sur 1.3 h) | 4.7 h | Just Chatting | — |
-| 30 | clix | [clip](https://www.twitch.tv/clix/clip/SweetMuddyBisonUncleNox-PdmXSqN8NrzHVOXP) | 81 | 6.1/h (Δ sur 1.3 h) | 3.5 h | Just Chatting | ✅ |
+| 1 | lacy | [LMFAO LACY X CLIX](https://www.twitch.tv/lacy/clip/ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF) | 1593 | 105.9/h (Δ sur 5.2 h) | 9.9 h | Just Chatting | ✅ |
+| 2 | caseoh_ | [OH LAWWWWD Caseoh falling in the toilet 😂😂🤣🤣](https://www.twitch.tv/caseoh_/clip/AthleticComfortableKangarooBrainSlug-m03xXBnbuvh7EVJs) | 1456 | 1274.9/h (clip neuf (< 3 h) : vues ÷ âge (≥ 1 h)) | 1.1 h | jeu/autre | — |
+| 3 | kaicenat | [walmart shopping with kai and agent](https://www.twitch.tv/kaicenat/clip/PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM) | 2128 | 228.2/h (Δ sur 5.2 h) | 9.2 h | Just Chatting | — |
+| 4 | lacy | [a](https://www.twitch.tv/lacy/clip/GoodKnottyCiderPicoMause-q7-aTpVV_n9wNSmU) | 969 | 89.2/h (Δ sur 5.2 h) | 10.5 h | Just Chatting | ✅ |
+| 5 | jasontheween | [WHATTT](https://www.twitch.tv/jasontheween/clip/ArtisticUgliestPrariedogCoolStoryBro-mBR29NVT2pmhFlyA) | 382 | 46.6/h (Δ sur 5.2 h) | 6.5 h | Just Chatting | ✅ |
+| 6 | clix | [First Tap cap store](https://www.twitch.tv/clix/clip/CrepuscularDaintyMetalSuperVinlin--CqYKdgMt9KFYX4m) | 1249 | 66.4/h (Δ sur 5.2 h) | 10.1 h | Just Chatting | ✅ |
+| 7 | clix | [tapcap fans](https://www.twitch.tv/clix/clip/NiceLongBeanMingLee-AwAVczZXp7dJy2Pl) | 854 | 80.6/h (Δ sur 5.2 h) | 10.5 h | Just Chatting | ✅ |
+| 8 | lacy | [a](https://www.twitch.tv/lacy/clip/EnthusiasticSlickShrewDendiFace-W2y5Ew8PTCkH4VVf) | 479 | 50.1/h (Δ sur 5.2 h) | 8.7 h | Just Chatting | ✅ |
+| 9 | stableronaldo | [larp kid 😭](https://www.twitch.tv/stableronaldo/clip/SmokyRudeCormorantWutFace-fvBOEJWjyWn_7tWx) | 815 | 79.7/h (Δ sur 5.2 h) | 6.9 h | Just Chatting | — |
+| 10 | jasontheween | [CAUGHT](https://www.twitch.tv/jasontheween/clip/SingleHeartlessCucumberCoolStoryBro-MF2A2fz_PkMWThM4) | 155 | 18.0/h (Δ sur 5.2 h) | 7.8 h | Just Chatting | ✅ |
+| 11 | lacy | [lacy and clix opens they’re first tapcap store](https://www.twitch.tv/lacy/clip/TardyImpartialTruffleTwitchRaid-Nne8ot84uOPer68W) | 414 | 16.5/h (Δ sur 5.2 h) | 10.1 h | Just Chatting | ✅ |
+| 12 | stableronaldo | [WOAHHHHH](https://www.twitch.tv/stableronaldo/clip/GiantObliqueGarlicAliens-NIgDfmrvcSK45t7c) | 2267 | 233.0/h (Δ sur 5.2 h) | 8.8 h | Just Chatting | — |
+| 13 | clix | [aura - clix lacy tapcap fans](https://www.twitch.tv/clix/clip/ManlyJazzySmoothieAsianGlow-VBLxQpdefbPJGg8p) | 365 | 29.9/h (Δ sur 5.2 h) | 10.4 h | Just Chatting | ✅ |
+| 14 | clix | [tapcap mystery box irl - og slime guy](https://www.twitch.tv/clix/clip/SarcasticAmazingPanAMPEnergyCherry-2-P4LR5y8zew7imP) | 165 | 15.4/h (Δ sur 5.2 h) | 8.9 h | Just Chatting | ✅ |
+| 15 | clix | [free tapcap into crowd](https://www.twitch.tv/clix/clip/CulturedPoliteBibimbapKAPOW-wR5zq52YGT8Stp1o) | 254 | 20.7/h (Δ sur 5.2 h) | 10.2 h | Just Chatting | ✅ |
+| 16 | clix | [tapcaps Christmas drop sold out](https://www.twitch.tv/clix/clip/PiliableOilyCarrotAMPEnergyCherry-Il4KH2wa-vtjBDEj) | 180 | 18.4/h (Δ sur 5.2 h) | 9.0 h | Just Chatting | ✅ |
+| 17 | clix | [magic trick](https://www.twitch.tv/clix/clip/ZanyBlueGoblinTF2John-2Ok081oHQff-T4nO) | 216 | 18.6/h (Δ sur 5.2 h) | 10.0 h | Just Chatting | ✅ |
+| 18 | jasontheween | [lol](https://www.twitch.tv/jasontheween/clip/HeadstrongBoredMinkHassaanChop-CQcDYIaKwFntTBV_) | 234 | 22.8/h (Δ sur 5.2 h) | 10.0 h | Just Chatting | ✅ |
+| 19 | clix | [a](https://www.twitch.tv/clix/clip/LuckyMoralOkapiKippa-niGFrwlY9Cu9UwQH) | 183 | 15.4/h (Δ sur 5.2 h) | 9.9 h | Just Chatting | ✅ |
+| 20 | clix | [alan](https://www.twitch.tv/clix/clip/FragileLitigiousAnacondaAsianGlow-YXENoEi71b7l60Z-) | 332 | 8.6/h (Δ sur 5.2 h) | 9.0 h | Just Chatting | ✅ |
+| 21 | lacy | [TAPCAP CHRISTMAS 2026](https://www.twitch.tv/lacy/clip/CrispyCourteousDurianHeyGuys-nCELb0SBVak_DRlf) | 202 | 10.0/h (Δ sur 5.2 h) | 10.2 h | Just Chatting | ✅ |
+| 22 | jasontheween | [???](https://www.twitch.tv/jasontheween/clip/LightLittleSlothFutureMan-H7kAR6Vo0tqBPZLz) | 74 | 5.9/h (Δ sur 5.2 h) | 5.9 h | Just Chatting | ✅ |
+| 23 | jasontheween | [sunny mail](https://www.twitch.tv/jasontheween/clip/GenerousSpikyJamCopyThis-IKSHjltUHzLcQ04z) | 118 | 11.5/h (Δ sur 5.2 h) | 6.1 h | Just Chatting | ✅ |
+| 24 | jasontheween | [🔴JASON X DUB X TBANKS🔴CHRISTMAS VIBES🔴BACK TO AR](https://www.twitch.tv/jasontheween/clip/SourMoldyPeppermintLeeroyJenkins-R8szRwYLP748ciuB) | 164 | 17.3/h (Δ sur 5.2 h) | 10.3 h | Just Chatting | ✅ |
+| 25 | lacy | [clix sar on santa(lacy)lap](https://www.twitch.tv/lacy/clip/PopularQuaintSwanCoolStoryBro-6pJcDp6pwpX3aX9T) | 116 | 7.5/h (Δ sur 5.2 h) | 10.2 h | Just Chatting | ✅ |
+| 26 | xqc | [indie game dev copies KSP](https://www.twitch.tv/xqc/clip/AgileTallMacaroniAllenHuhu-227f0gUhB825vpe6) | 14209 | 1070.6/h (Δ sur 5.2 h) | 10.0 h | Just Chatting | — |
+| 27 | lacy | [WW grandpa and grandson](https://www.twitch.tv/lacy/clip/HedonisticTangibleDunlinBloodTrail-XySKMeiEWSNdyREh) | 36 | 4.4/h (Δ sur 5.2 h) | 9.9 h | Just Chatting | ✅ |
+| 28 | lacy | [TAP CAP](https://www.twitch.tv/lacy/clip/AliveAnnoyingPotPanicBasket-GmFKlJC_jqk4BqWA) | 130 | 6.3/h (Δ sur 5.2 h) | 10.9 h | Just Chatting | ✅ |
+| 29 | realkatieb | [schlatt ft](https://www.twitch.tv/realkatieb/clip/CourageousCorrectJayMau5-Eg_JWyp9ndr59yu3) | 849 | 126.9/h (Δ sur 5.2 h) | 10.2 h | Just Chatting | — |
+| 30 | lacy | [omg](https://www.twitch.tv/lacy/clip/LachrymoseArbitraryCoffeeM4xHeh-lwewkxCdg_KFo3Ly) | 49 | 4.0/h (Δ sur 5.2 h) | 8.1 h | Just Chatting | ✅ |
 
 ## Créateurs AUTORISÉS (republication permise par écrit)
 | # | Streamer | Clip | Vues | Vitesse actuelle | Âge | Catégorie | Autorisé |
 |---|---|---|---|---|---|---|---|
-| 1 | lacy | [LMFAO LACY X CLIX](https://www.twitch.tv/lacy/clip/ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF) | 1041 | 243.8/h (Δ sur 1.3 h) | 4.7 h | Just Chatting | ✅ |
-| 2 | lacy | [a](https://www.twitch.tv/lacy/clip/GoodKnottyCiderPicoMause-q7-aTpVV_n9wNSmU) | 504 | 234.7/h (Δ sur 1.3 h) | 5.3 h | Just Chatting | ✅ |
-| 3 | clix | [First Tap cap store](https://www.twitch.tv/clix/clip/CrepuscularDaintyMetalSuperVinlin--CqYKdgMt9KFYX4m) | 903 | 185.8/h (Δ sur 1.3 h) | 4.9 h | Just Chatting | ✅ |
-| 4 | clix | [tapcap fans](https://www.twitch.tv/clix/clip/NiceLongBeanMingLee-AwAVczZXp7dJy2Pl) | 434 | 163.6/h (Δ sur 1.3 h) | 5.2 h | Just Chatting | ✅ |
-| 5 | lacy | [lacy and clix opens they’re first tapcap store](https://www.twitch.tv/lacy/clip/TardyImpartialTruffleTwitchRaid-Nne8ot84uOPer68W) | 328 | 72.6/h (Δ sur 1.3 h) | 4.9 h | Just Chatting | ✅ |
-| 6 | lacy | [a](https://www.twitch.tv/lacy/clip/EnthusiasticSlickShrewDendiFace-W2y5Ew8PTCkH4VVf) | 218 | 104.0/h (Δ sur 1.3 h) | 3.5 h | Just Chatting | ✅ |
-| 7 | clix | [aura - clix lacy tapcap fans](https://www.twitch.tv/clix/clip/ManlyJazzySmoothieAsianGlow-VBLxQpdefbPJGg8p) | 209 | 91.7/h (Δ sur 1.3 h) | 5.1 h | Just Chatting | ✅ |
-| 8 | clix | [alan](https://www.twitch.tv/clix/clip/FragileLitigiousAnacondaAsianGlow-YXENoEi71b7l60Z-) | 287 | 39.0/h (Δ sur 1.3 h) | 3.8 h | Just Chatting | ✅ |
-| 9 | clix | [tapcap mystery box irl - og slime guy](https://www.twitch.tv/clix/clip/SarcasticAmazingPanAMPEnergyCherry-2-P4LR5y8zew7imP) | 85 | 25.2/h (Δ sur 1.3 h) | 3.7 h | Just Chatting | ✅ |
-| 10 | clix | [free tapcap into crowd](https://www.twitch.tv/clix/clip/CulturedPoliteBibimbapKAPOW-wR5zq52YGT8Stp1o) | 146 | 54.3/h (Δ sur 1.3 h) | 5.0 h | Just Chatting | ✅ |
-| 11 | clix | [magic trick](https://www.twitch.tv/clix/clip/ZanyBlueGoblinTF2John-2Ok081oHQff-T4nO) | 119 | 46.6/h (Δ sur 1.3 h) | 4.7 h | Just Chatting | ✅ |
-| 12 | lacy | [TAPCAP CHRISTMAS 2026](https://www.twitch.tv/lacy/clip/CrispyCourteousDurianHeyGuys-nCELb0SBVak_DRlf) | 150 | 34.4/h (Δ sur 1.3 h) | 5.0 h | Just Chatting | ✅ |
-| 13 | clix | [a](https://www.twitch.tv/clix/clip/LuckyMoralOkapiKippa-niGFrwlY9Cu9UwQH) | 103 | 43.6/h (Δ sur 1.3 h) | 4.7 h | Just Chatting | ✅ |
-| 14 | jasontheween | [CAUGHT](https://www.twitch.tv/jasontheween/clip/SingleHeartlessCucumberCoolStoryBro-MF2A2fz_PkMWThM4) | 61 | 19.9/h (Δ sur 1.3 h) | 2.6 h | Just Chatting | ✅ |
-| 15 | clix | [damnnn](https://www.twitch.tv/clix/clip/SincereDoubtfulWitchChefFrank-NnmYVCP2U6rfyy1p) | 47 | 26.0/h (Δ sur 1.3 h) | 1.9 h | Just Chatting | ✅ |
-| 16 | clix | [tapcaps Christmas drop sold out](https://www.twitch.tv/clix/clip/PiliableOilyCarrotAMPEnergyCherry-Il4KH2wa-vtjBDEj) | 84 | 23.7/h (Δ sur 1.3 h) | 3.8 h | Just Chatting | ✅ |
-| 17 | lacy | [clix sar on santa(lacy)lap](https://www.twitch.tv/lacy/clip/PopularQuaintSwanCoolStoryBro-6pJcDp6pwpX3aX9T) | 77 | 21.4/h (Δ sur 1.3 h) | 5.0 h | Just Chatting | ✅ |
-| 18 | clix | [ewzfsdgr](https://www.twitch.tv/clix/clip/BoredCredulousArugulaTheThing-NXZUmDGEalNKNB7R) | 103 | 16.1/h (Δ sur 1.3 h) | 2.8 h | Just Chatting | ✅ |
-| 19 | jasontheween | [lol](https://www.twitch.tv/jasontheween/clip/HeadstrongBoredMinkHassaanChop-CQcDYIaKwFntTBV_) | 115 | 31.3/h (Δ sur 1.3 h) | 4.8 h | Just Chatting | ✅ |
-| 20 | lacy | [TAP CAP](https://www.twitch.tv/lacy/clip/AliveAnnoyingPotPanicBasket-GmFKlJC_jqk4BqWA) | 97 | 19.1/h (Δ sur 1.3 h) | 5.7 h | Just Chatting | ✅ |
+| 1 | lacy | [LMFAO LACY X CLIX](https://www.twitch.tv/lacy/clip/ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF) | 1593 | 105.9/h (Δ sur 5.2 h) | 9.9 h | Just Chatting | ✅ |
+| 2 | lacy | [a](https://www.twitch.tv/lacy/clip/GoodKnottyCiderPicoMause-q7-aTpVV_n9wNSmU) | 969 | 89.2/h (Δ sur 5.2 h) | 10.5 h | Just Chatting | ✅ |
+| 3 | jasontheween | [WHATTT](https://www.twitch.tv/jasontheween/clip/ArtisticUgliestPrariedogCoolStoryBro-mBR29NVT2pmhFlyA) | 382 | 46.6/h (Δ sur 5.2 h) | 6.5 h | Just Chatting | ✅ |
+| 4 | clix | [First Tap cap store](https://www.twitch.tv/clix/clip/CrepuscularDaintyMetalSuperVinlin--CqYKdgMt9KFYX4m) | 1249 | 66.4/h (Δ sur 5.2 h) | 10.1 h | Just Chatting | ✅ |
+| 5 | clix | [tapcap fans](https://www.twitch.tv/clix/clip/NiceLongBeanMingLee-AwAVczZXp7dJy2Pl) | 854 | 80.6/h (Δ sur 5.2 h) | 10.5 h | Just Chatting | ✅ |
+| 6 | lacy | [a](https://www.twitch.tv/lacy/clip/EnthusiasticSlickShrewDendiFace-W2y5Ew8PTCkH4VVf) | 479 | 50.1/h (Δ sur 5.2 h) | 8.7 h | Just Chatting | ✅ |
+| 7 | jasontheween | [CAUGHT](https://www.twitch.tv/jasontheween/clip/SingleHeartlessCucumberCoolStoryBro-MF2A2fz_PkMWThM4) | 155 | 18.0/h (Δ sur 5.2 h) | 7.8 h | Just Chatting | ✅ |
+| 8 | lacy | [lacy and clix opens they’re first tapcap store](https://www.twitch.tv/lacy/clip/TardyImpartialTruffleTwitchRaid-Nne8ot84uOPer68W) | 414 | 16.5/h (Δ sur 5.2 h) | 10.1 h | Just Chatting | ✅ |
+| 9 | clix | [aura - clix lacy tapcap fans](https://www.twitch.tv/clix/clip/ManlyJazzySmoothieAsianGlow-VBLxQpdefbPJGg8p) | 365 | 29.9/h (Δ sur 5.2 h) | 10.4 h | Just Chatting | ✅ |
+| 10 | clix | [tapcap mystery box irl - og slime guy](https://www.twitch.tv/clix/clip/SarcasticAmazingPanAMPEnergyCherry-2-P4LR5y8zew7imP) | 165 | 15.4/h (Δ sur 5.2 h) | 8.9 h | Just Chatting | ✅ |
+| 11 | clix | [free tapcap into crowd](https://www.twitch.tv/clix/clip/CulturedPoliteBibimbapKAPOW-wR5zq52YGT8Stp1o) | 254 | 20.7/h (Δ sur 5.2 h) | 10.2 h | Just Chatting | ✅ |
+| 12 | clix | [tapcaps Christmas drop sold out](https://www.twitch.tv/clix/clip/PiliableOilyCarrotAMPEnergyCherry-Il4KH2wa-vtjBDEj) | 180 | 18.4/h (Δ sur 5.2 h) | 9.0 h | Just Chatting | ✅ |
+| 13 | clix | [magic trick](https://www.twitch.tv/clix/clip/ZanyBlueGoblinTF2John-2Ok081oHQff-T4nO) | 216 | 18.6/h (Δ sur 5.2 h) | 10.0 h | Just Chatting | ✅ |
+| 14 | jasontheween | [lol](https://www.twitch.tv/jasontheween/clip/HeadstrongBoredMinkHassaanChop-CQcDYIaKwFntTBV_) | 234 | 22.8/h (Δ sur 5.2 h) | 10.0 h | Just Chatting | ✅ |
+| 15 | clix | [a](https://www.twitch.tv/clix/clip/LuckyMoralOkapiKippa-niGFrwlY9Cu9UwQH) | 183 | 15.4/h (Δ sur 5.2 h) | 9.9 h | Just Chatting | ✅ |
+| 16 | clix | [alan](https://www.twitch.tv/clix/clip/FragileLitigiousAnacondaAsianGlow-YXENoEi71b7l60Z-) | 332 | 8.6/h (Δ sur 5.2 h) | 9.0 h | Just Chatting | ✅ |
+| 17 | lacy | [TAPCAP CHRISTMAS 2026](https://www.twitch.tv/lacy/clip/CrispyCourteousDurianHeyGuys-nCELb0SBVak_DRlf) | 202 | 10.0/h (Δ sur 5.2 h) | 10.2 h | Just Chatting | ✅ |
+| 18 | jasontheween | [???](https://www.twitch.tv/jasontheween/clip/LightLittleSlothFutureMan-H7kAR6Vo0tqBPZLz) | 74 | 5.9/h (Δ sur 5.2 h) | 5.9 h | Just Chatting | ✅ |
+| 19 | jasontheween | [sunny mail](https://www.twitch.tv/jasontheween/clip/GenerousSpikyJamCopyThis-IKSHjltUHzLcQ04z) | 118 | 11.5/h (Δ sur 5.2 h) | 6.1 h | Just Chatting | ✅ |
+| 20 | jasontheween | [🔴JASON X DUB X TBANKS🔴CHRISTMAS VIBES🔴BACK TO AR](https://www.twitch.tv/jasontheween/clip/SourMoldyPeppermintLeeroyJenkins-R8szRwYLP748ciuB) | 164 | 17.3/h (Δ sur 5.2 h) | 10.3 h | Just Chatting | ✅ |
 
 ## Fenêtres de campagne (clips des VOD autorisées, triés par vues × potentiel YouTube)
 | # | Streamer | Clip | Vues | Position VOD | Campagne | Hashtags |
