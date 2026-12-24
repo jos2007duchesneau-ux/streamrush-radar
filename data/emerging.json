@@ -37,7 +37,7 @@
  },
  "jinnytty": {
   "viewers": 5320,
-  "seen": "2026-12-23T21:16:20Z"
+  "seen": "2026-12-24T08:44:18Z"
  },
  "misterarther": {
   "viewers": 2020,
@@ -57,7 +57,7 @@
  },
  "yugi2x": {
   "viewers": 7651,
-  "seen": "2026-12-24T01:59:24Z"
+  "seen": "2026-12-24T08:44:18Z"
  },
  "vanillamace": {
   "viewers": 18150,
@@ -89,7 +89,7 @@
  },
  "robcdee": {
   "viewers": 5008,
-  "seen": "2026-12-24T01:59:24Z"
+  "seen": "2026-12-24T08:44:18Z"
  },
  "nihmune": {
   "viewers": 2778,
@@ -129,11 +129,7 @@
  },
  "maximilian_dood": {
   "viewers": 6766,
-  "seen": "2026-12-22T09:10:00Z"
- },
- "bonnie": {
-  "viewers": 3518,
-  "seen": "2026-12-17T07:10:27Z"
+  "seen": "2026-12-24T08:44:18Z"
  },
  "penta": {
   "viewers": 2746,
@@ -247,10 +243,6 @@
   "viewers": 1878,
   "seen": "2026-12-22T00:25:59Z"
  },
- "reemknocks": {
-  "viewers": 1768,
-  "seen": "2026-12-17T07:10:27Z"
- },
  "pokelawls": {
   "viewers": 2096,
   "seen": "2026-12-17T15:53:18Z"
@@ -293,7 +285,7 @@
  },
  "mooda": {
   "viewers": 2738,
-  "seen": "2026-12-23T02:35:48Z"
+  "seen": "2026-12-24T08:44:18Z"
  },
  "alveus": {
   "viewers": 2555,
@@ -305,7 +297,7 @@
  },
  "ddg": {
   "viewers": 7435,
-  "seen": "2026-12-24T01:59:24Z"
+  "seen": "2026-12-24T08:44:18Z"
  },
  "atrioc": {
   "viewers": 3120,
@@ -441,7 +433,7 @@
  },
  "flight23white": {
   "viewers": 4422,
-  "seen": "2026-12-21T02:44:00Z"
+  "seen": "2026-12-24T08:44:18Z"
  },
  "clioaite": {
   "viewers": 2346,
@@ -794,5 +786,9 @@
  "cheebathehutt": {
   "viewers": 1518,
   "seen": "2026-12-23T21:39:26Z"
+ },
+ "jayasset": {
+  "viewers": 1654,
+  "seen": "2026-12-24T08:44:18Z"
  }
 }
