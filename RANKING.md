@@ -1,64 +1,64 @@
-# Radar StreamRush — 2026-12-28T19:29:21Z
+# Radar StreamRush — 2026-12-28T21:06:11Z
 
-50 streamers suivis (30 fixes + 20 émergents), 284 clips classés.
+50 streamers suivis (30 fixes + 20 émergents), 281 clips classés.
 
 ## Meilleur potentiel (tous streamers)
 | # | Streamer | Clip | Vues | Vitesse actuelle | Âge | Catégorie | Autorisé |
 |---|---|---|---|---|---|---|---|
-| 1 | lacy | [lacy want ti be pro](https://www.twitch.tv/lacy/clip/ZanySuaveBoarRlyTho-JOKvi2XT3Fx7IEOq) | 2059 | 52.6/h (Δ sur 9.2 h) | 25.3 h | Just Chatting | ✅ |
-| 2 | summit1g | [less spit](https://www.twitch.tv/summit1g/clip/LivelyWanderingRabbitBCWarrior-50n9CBNySM-Ym4WV) | 23331 | 874.9/h (Δ sur 9.2 h) | 21.3 h | Just Chatting | — |
-| 3 | lacy | [lacy give small streamer life changing deal](https://www.twitch.tv/lacy/clip/SuperFurryGrasshopperPJSugar-B9bN_1LtXE0NnUWN) | 139 | 7.9/h (Δ sur 9.2 h) | 18.1 h | Just Chatting | ✅ |
-| 4 | lacy | [lacy ask how’s pro](https://www.twitch.tv/lacy/clip/MotionlessKawaiiCrowDeIlluminati-OSg9LixiDLfVqu1o) | 646 | 15.7/h (Δ sur 9.2 h) | 25.3 h | Just Chatting | ✅ |
-| 5 | lacy | [😂](https://www.twitch.tv/lacy/clip/UninterestedDependableOpossumPupper-U5hTkcxdckzMoO-4) | 147 | 6.7/h (Δ sur 9.2 h) | 21.4 h | Just Chatting | ✅ |
-| 6 | lacy | [w rage quit](https://www.twitch.tv/lacy/clip/BombasticPlausibleSardineSSSsss-eCH521RQZX3qm5vZ) | 1325 | 21.1/h (Δ sur 9.2 h) | 42.1 h | Just Chatting | ✅ |
-| 7 | lacy | [Lacy and Clix open their store](https://www.twitch.tv/lacy/clip/RudeRelievedGoldfishEleGiggle-yrbRJFt9fL5ZQ156) | 264 | 9.1/h (Δ sur 9.2 h) | 22.8 h | Just Chatting | ✅ |
-| 8 | lacy | [lasy trolled](https://www.twitch.tv/lacy/clip/GenerousTalentedPepperTheRinger-fKe5gcB5PHZ2NVCs) | 409 | 13.5/h (Δ sur 9.2 h) | 25.3 h | Just Chatting | ✅ |
-| 9 | lacy | [a](https://www.twitch.tv/lacy/clip/InterestingUnsightlyGarageTooSpicy-V7CNm64fgUDsDX0W) | 2044 | 43.1/h (Δ sur 9.2 h) | 44.7 h | Just Chatting | ✅ |
-| 10 | lacy | [rage quit😂😂](https://www.twitch.tv/lacy/clip/ConfidentAttractiveSandwichVoteYea-SAFly1twstjodmrN) | 526 | 7.6/h (Δ sur 9.2 h) | 44.8 h | Just Chatting | ✅ |
-| 11 | caseoh_ | [I guess we just cool with it](https://www.twitch.tv/caseoh_/clip/SwissThoughtfulGuanacoNotATK-qea1aTV8zuJtYP-V) | 3100 | 195.6/h (Δ sur 9.2 h) | 14.5 h | jeu/autre | — |
-| 12 | lacy | [I swear](https://www.twitch.tv/lacy/clip/AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV) | 1948 | 28.6/h (Δ sur 9.2 h) | 42.1 h | Just Chatting | ✅ |
-| 13 | yourragegaming | [Rage reacts to Emily's voice acting in Santa Cla](https://www.twitch.tv/yourragegaming/clip/PatientPoorDadVoHiYo-UfPxRqcvkBGFjyHk) | 501 | 36.7/h (Δ sur 9.2 h) | 12.8 h | Just Chatting | — |
-| 14 | arky | [Sunny??](https://www.twitch.tv/arky/clip/LaconicHonorableTurnipDendiFace-mpmsxLenvEKuO5gB) | 1099 | 29.2/h (Δ sur 9.2 h) | 14.9 h | Just Chatting | — |
-| 15 | lacy | [???](https://www.twitch.tv/lacy/clip/DistinctDreamyGazelleBibleThump-HBEX8MDijt_nbVrL) | 691 | 10.1/h (Δ sur 9.2 h) | 44.9 h | Just Chatting | ✅ |
-| 16 | lacy | [a](https://www.twitch.tv/lacy/clip/SleepyExcitedCoyotePartyTime-HTuispvZQWunIwM8) | 918 | 26.0/h (Δ sur 9.2 h) | 44.3 h | Just Chatting | ✅ |
-| 17 | lacy | [L0 0700](https://www.twitch.tv/lacy/clip/ObedientAuspiciousCurryVoteYea-NtVej6GrsMVZRCqN) | 222 | 7.1/h (Δ sur 9.2 h) | 22.8 h | Just Chatting | ✅ |
-| 18 | clix | [clix cold sus](https://www.twitch.tv/clix/clip/JoyousBashfulCheesecakeDeIlluminati-Zie_g_cfcvgjUDEU) | 567 | 45.5/h (Δ sur 9.2 h) | 15.9 h | jeu/autre | ✅ |
-| 19 | yourragegaming | [lmao](https://www.twitch.tv/yourragegaming/clip/BrightStrangeOrcaHeyGuys-fV7xThltEl9IoIrv) | 642 | 36.3/h (Δ sur 9.2 h) | 16.8 h | Just Chatting | — |
-| 20 | lirik | [Lirik reaction to Summit](https://www.twitch.tv/lirik/clip/OnerousObesePelicanSoonerLater-y-dRobr0jtJFfaa1) | 1539 | 82.8/h (Δ sur 9.2 h) | 26.1 h | Just Chatting | — |
-| 21 | lacy | [Lacy playing after long time](https://www.twitch.tv/lacy/clip/TardyEnchantingYogurtKevinTurtle--_BoMC8ofd3MHf0T) | 225 | 6.4/h (Δ sur 9.2 h) | 25.2 h | Just Chatting | ✅ |
-| 22 | lacy | [a](https://www.twitch.tv/lacy/clip/NastySplendidCarabeefAliens-eCVaQv5R9ZtnC8mu) | 598 | 17.2/h (Δ sur 9.2 h) | 43.6 h | Just Chatting | ✅ |
-| 23 | zackrawrr | [WE ARE COOKED](https://www.twitch.tv/zackrawrr/clip/FrozenUninterestedLeopardHotPokket-NhikGLWZ0GDuREOe) | 1804 | 88.8/h (Δ sur 9.2 h) | 22.6 h | Just Chatting | — |
-| 24 | jynxzi | [oops](https://www.twitch.tv/jynxzi/clip/AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe) | 3876 | 145.6/h (Δ sur 9.2 h) | 20.2 h | jeu/autre | — |
-| 25 | lacy | [smash](https://www.twitch.tv/lacy/clip/AntsyConcernedPieKlappa-Vm0Fb28TTBp69fR4) | 677 | 10.6/h (Δ sur 9.2 h) | 41.9 h | Just Chatting | ✅ |
-| 26 | lacy | [L brother](https://www.twitch.tv/lacy/clip/ClearProudBeanVoteYea-aIeCXpEb_JBupXxG) | 49 | 2.3/h (Δ sur 9.2 h) | 21.5 h | Just Chatting | ✅ |
-| 27 | zackrawrr | [asmonaware](https://www.twitch.tv/zackrawrr/clip/TemperedWrongPigeonPoooound-hpII4vA8Bf0_qnvi) | 802 | 39.4/h (Δ sur 9.2 h) | 17.8 h | Just Chatting | — |
-| 28 | lacy | [a](https://www.twitch.tv/lacy/clip/AgitatedPrettyShieldRalpherZ-HvTNQG_3Y5FMN_ID) | 464 | 12.4/h (Δ sur 9.2 h) | 43.2 h | Just Chatting | ✅ |
-| 29 | lacy | [VIRAL 2](https://www.twitch.tv/lacy/clip/ExpensiveAstuteLionMoreCowbell-V9mP_SOA1ZuOxR4c) | 64 | 3.1/h (Δ sur 9.2 h) | 21.5 h | Just Chatting | ✅ |
-| 30 | jynxzi | [???](https://www.twitch.tv/jynxzi/clip/SpicyPlayfulTarsierDBstyle-mii9muxY78PQthYv) | 908 | 37.5/h (Δ sur 9.2 h) | 21.8 h | jeu/autre | — |
+| 1 | lacy | [lacy want ti be pro](https://www.twitch.tv/lacy/clip/ZanySuaveBoarRlyTho-JOKvi2XT3Fx7IEOq) | 2111 | 32.2/h (Δ sur 1.6 h) | 26.9 h | Just Chatting | ✅ |
+| 2 | lacy | [lacy give small streamer life changing deal](https://www.twitch.tv/lacy/clip/SuperFurryGrasshopperPJSugar-B9bN_1LtXE0NnUWN) | 166 | 16.7/h (Δ sur 1.6 h) | 19.7 h | Just Chatting | ✅ |
+| 3 | summit1g | [less spit](https://www.twitch.tv/summit1g/clip/LivelyWanderingRabbitBCWarrior-50n9CBNySM-Ym4WV) | 24775 | 894.7/h (Δ sur 1.6 h) | 22.9 h | Just Chatting | — |
+| 4 | lacy | [😂](https://www.twitch.tv/lacy/clip/UninterestedDependableOpossumPupper-U5hTkcxdckzMoO-4) | 164 | 10.5/h (Δ sur 1.6 h) | 23.0 h | Just Chatting | ✅ |
+| 5 | lacy | [Lacy and Clix open their store](https://www.twitch.tv/lacy/clip/RudeRelievedGoldfishEleGiggle-yrbRJFt9fL5ZQ156) | 287 | 14.3/h (Δ sur 1.6 h) | 24.4 h | Just Chatting | ✅ |
+| 6 | lacy | [a](https://www.twitch.tv/lacy/clip/InterestingUnsightlyGarageTooSpicy-V7CNm64fgUDsDX0W) | 2159 | 71.3/h (Δ sur 1.6 h) | 46.3 h | Just Chatting | ✅ |
+| 7 | clix | [clix cold rapid trio chem](https://www.twitch.tv/clix/clip/ResilientAlertWhaleMoreCowbell-_SdG9xG--CwB73dX) | 1636 | 154.3/h (Δ sur 1.6 h) | 18.0 h | jeu/autre | ✅ |
+| 8 | lacy | [w rage quit](https://www.twitch.tv/lacy/clip/BombasticPlausibleSardineSSSsss-eCH521RQZX3qm5vZ) | 1357 | 19.8/h (Δ sur 1.6 h) | 43.7 h | Just Chatting | ✅ |
+| 9 | caseoh_ | [forester](https://www.twitch.tv/caseoh_/clip/HeartlessAliveJellyfishKappaWealth-GFMO2DH05tQNtjsL) | 1469 | 252.8/h (Δ sur 1.6 h) | 6.2 h | jeu/autre | — |
+| 10 | lacy | [I swear](https://www.twitch.tv/lacy/clip/AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV) | 2000 | 32.2/h (Δ sur 1.6 h) | 43.7 h | Just Chatting | ✅ |
+| 11 | jasontheween | [Random twins proves twice to jason that twin tel](https://www.twitch.tv/jasontheween/clip/SpookyIgnorantSlothFailFish-uMNedMtZ7fO7uaQL) | 18 | 8.1/h (Δ sur 1.6 h) | 5.2 h | Just Chatting | ✅ |
+| 12 | lacy | [rage quit😂😂](https://www.twitch.tv/lacy/clip/ConfidentAttractiveSandwichVoteYea-SAFly1twstjodmrN) | 536 | 6.2/h (Δ sur 1.6 h) | 46.5 h | Just Chatting | ✅ |
+| 13 | jasontheween | [🔥 THE FINAL COREMAS STREAM DELIVERED EVERYTHING!](https://www.twitch.tv/jasontheween/clip/ObliviousExquisiteKathyTebowing-Mxoqqx4Xznmb_G91) | 9 | 3.1/h (Δ sur 1.6 h) | 8.1 h | Just Chatting | ✅ |
+| 14 | lacy | [a](https://www.twitch.tv/lacy/clip/SleepyExcitedCoyotePartyTime-HTuispvZQWunIwM8) | 977 | 36.6/h (Δ sur 1.6 h) | 45.9 h | Just Chatting | ✅ |
+| 15 | caseoh_ | [I guess we just cool with it](https://www.twitch.tv/caseoh_/clip/SwissThoughtfulGuanacoNotATK-qea1aTV8zuJtYP-V) | 3321 | 136.9/h (Δ sur 1.6 h) | 16.1 h | jeu/autre | — |
+| 16 | lacy | [L0 0700](https://www.twitch.tv/lacy/clip/ObedientAuspiciousCurryVoteYea-NtVej6GrsMVZRCqN) | 237 | 9.3/h (Δ sur 1.6 h) | 24.5 h | Just Chatting | ✅ |
+| 17 | yourragegaming | [Rage reacts to Emily's voice acting in Santa Cla](https://www.twitch.tv/yourragegaming/clip/PatientPoorDadVoHiYo-UfPxRqcvkBGFjyHk) | 554 | 32.8/h (Δ sur 1.6 h) | 14.4 h | Just Chatting | — |
+| 18 | arky | [Sunny??](https://www.twitch.tv/arky/clip/LaconicHonorableTurnipDendiFace-mpmsxLenvEKuO5gB) | 1148 | 30.4/h (Δ sur 1.6 h) | 16.5 h | Just Chatting | — |
+| 19 | clix | [clix cold sus](https://www.twitch.tv/clix/clip/JoyousBashfulCheesecakeDeIlluminati-Zie_g_cfcvgjUDEU) | 661 | 58.2/h (Δ sur 1.6 h) | 17.5 h | jeu/autre | ✅ |
+| 20 | lacy | [???](https://www.twitch.tv/lacy/clip/DistinctDreamyGazelleBibleThump-HBEX8MDijt_nbVrL) | 705 | 8.7/h (Δ sur 1.6 h) | 46.5 h | Just Chatting | ✅ |
+| 21 | ironmouse | [ironmouse moment](https://www.twitch.tv/ironmouse/clip/ExuberantOriginalBisonOneHand-uQXZt4FXvXFdYxUe) | 547 | 31.6/h (Δ sur 1.6 h) | 10.0 h | Just Chatting | — |
+| 22 | lacy | [lacy ask how’s pro](https://www.twitch.tv/lacy/clip/MotionlessKawaiiCrowDeIlluminati-OSg9LixiDLfVqu1o) | 655 | 5.6/h (Δ sur 1.6 h) | 26.9 h | Just Chatting | ✅ |
+| 23 | lacy | [L brother](https://www.twitch.tv/lacy/clip/ClearProudBeanVoteYea-aIeCXpEb_JBupXxG) | 55 | 3.7/h (Δ sur 1.6 h) | 23.1 h | Just Chatting | ✅ |
+| 24 | lacy | [a](https://www.twitch.tv/lacy/clip/NastySplendidCarabeefAliens-eCVaQv5R9ZtnC8mu) | 636 | 23.5/h (Δ sur 1.6 h) | 45.2 h | Just Chatting | ✅ |
+| 25 | lirik | [Lirik reaction to Summit](https://www.twitch.tv/lirik/clip/OnerousObesePelicanSoonerLater-y-dRobr0jtJFfaa1) | 1689 | 92.9/h (Δ sur 1.6 h) | 27.7 h | Just Chatting | — |
+| 26 | lacy | [lasy trolled](https://www.twitch.tv/lacy/clip/GenerousTalentedPepperTheRinger-fKe5gcB5PHZ2NVCs) | 418 | 5.6/h (Δ sur 1.6 h) | 27.0 h | Just Chatting | ✅ |
+| 27 | lacy | [a](https://www.twitch.tv/lacy/clip/AgitatedPrettyShieldRalpherZ-HvTNQG_3Y5FMN_ID) | 499 | 21.7/h (Δ sur 1.6 h) | 44.8 h | Just Chatting | ✅ |
+| 28 | yourragegaming | [lmao](https://www.twitch.tv/yourragegaming/clip/BrightStrangeOrcaHeyGuys-fV7xThltEl9IoIrv) | 682 | 24.8/h (Δ sur 1.6 h) | 18.4 h | Just Chatting | — |
+| 29 | lacy | [a](https://www.twitch.tv/lacy/clip/GloriousSpeedyTrayPJSalt-7N7slfqWX16wMq_H) | 389 | 14.9/h (Δ sur 1.6 h) | 43.6 h | Just Chatting | ✅ |
+| 30 | lacy | [smash](https://www.twitch.tv/lacy/clip/AntsyConcernedPieKlappa-Vm0Fb28TTBp69fR4) | 694 | 10.5/h (Δ sur 1.6 h) | 43.5 h | Just Chatting | ✅ |
 
 ## Créateurs AUTORISÉS (republication permise par écrit)
 | # | Streamer | Clip | Vues | Vitesse actuelle | Âge | Catégorie | Autorisé |
 |---|---|---|---|---|---|---|---|
-| 1 | lacy | [lacy want ti be pro](https://www.twitch.tv/lacy/clip/ZanySuaveBoarRlyTho-JOKvi2XT3Fx7IEOq) | 2059 | 52.6/h (Δ sur 9.2 h) | 25.3 h | Just Chatting | ✅ |
-| 2 | lacy | [lacy give small streamer life changing deal](https://www.twitch.tv/lacy/clip/SuperFurryGrasshopperPJSugar-B9bN_1LtXE0NnUWN) | 139 | 7.9/h (Δ sur 9.2 h) | 18.1 h | Just Chatting | ✅ |
-| 3 | lacy | [lacy ask how’s pro](https://www.twitch.tv/lacy/clip/MotionlessKawaiiCrowDeIlluminati-OSg9LixiDLfVqu1o) | 646 | 15.7/h (Δ sur 9.2 h) | 25.3 h | Just Chatting | ✅ |
-| 4 | lacy | [😂](https://www.twitch.tv/lacy/clip/UninterestedDependableOpossumPupper-U5hTkcxdckzMoO-4) | 147 | 6.7/h (Δ sur 9.2 h) | 21.4 h | Just Chatting | ✅ |
-| 5 | lacy | [w rage quit](https://www.twitch.tv/lacy/clip/BombasticPlausibleSardineSSSsss-eCH521RQZX3qm5vZ) | 1325 | 21.1/h (Δ sur 9.2 h) | 42.1 h | Just Chatting | ✅ |
-| 6 | lacy | [Lacy and Clix open their store](https://www.twitch.tv/lacy/clip/RudeRelievedGoldfishEleGiggle-yrbRJFt9fL5ZQ156) | 264 | 9.1/h (Δ sur 9.2 h) | 22.8 h | Just Chatting | ✅ |
-| 7 | lacy | [lasy trolled](https://www.twitch.tv/lacy/clip/GenerousTalentedPepperTheRinger-fKe5gcB5PHZ2NVCs) | 409 | 13.5/h (Δ sur 9.2 h) | 25.3 h | Just Chatting | ✅ |
-| 8 | lacy | [a](https://www.twitch.tv/lacy/clip/InterestingUnsightlyGarageTooSpicy-V7CNm64fgUDsDX0W) | 2044 | 43.1/h (Δ sur 9.2 h) | 44.7 h | Just Chatting | ✅ |
-| 9 | lacy | [rage quit😂😂](https://www.twitch.tv/lacy/clip/ConfidentAttractiveSandwichVoteYea-SAFly1twstjodmrN) | 526 | 7.6/h (Δ sur 9.2 h) | 44.8 h | Just Chatting | ✅ |
-| 10 | lacy | [I swear](https://www.twitch.tv/lacy/clip/AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV) | 1948 | 28.6/h (Δ sur 9.2 h) | 42.1 h | Just Chatting | ✅ |
-| 11 | lacy | [???](https://www.twitch.tv/lacy/clip/DistinctDreamyGazelleBibleThump-HBEX8MDijt_nbVrL) | 691 | 10.1/h (Δ sur 9.2 h) | 44.9 h | Just Chatting | ✅ |
-| 12 | lacy | [a](https://www.twitch.tv/lacy/clip/SleepyExcitedCoyotePartyTime-HTuispvZQWunIwM8) | 918 | 26.0/h (Δ sur 9.2 h) | 44.3 h | Just Chatting | ✅ |
-| 13 | lacy | [L0 0700](https://www.twitch.tv/lacy/clip/ObedientAuspiciousCurryVoteYea-NtVej6GrsMVZRCqN) | 222 | 7.1/h (Δ sur 9.2 h) | 22.8 h | Just Chatting | ✅ |
-| 14 | clix | [clix cold sus](https://www.twitch.tv/clix/clip/JoyousBashfulCheesecakeDeIlluminati-Zie_g_cfcvgjUDEU) | 567 | 45.5/h (Δ sur 9.2 h) | 15.9 h | jeu/autre | ✅ |
-| 15 | lacy | [Lacy playing after long time](https://www.twitch.tv/lacy/clip/TardyEnchantingYogurtKevinTurtle--_BoMC8ofd3MHf0T) | 225 | 6.4/h (Δ sur 9.2 h) | 25.2 h | Just Chatting | ✅ |
-| 16 | lacy | [a](https://www.twitch.tv/lacy/clip/NastySplendidCarabeefAliens-eCVaQv5R9ZtnC8mu) | 598 | 17.2/h (Δ sur 9.2 h) | 43.6 h | Just Chatting | ✅ |
-| 17 | lacy | [smash](https://www.twitch.tv/lacy/clip/AntsyConcernedPieKlappa-Vm0Fb28TTBp69fR4) | 677 | 10.6/h (Δ sur 9.2 h) | 41.9 h | Just Chatting | ✅ |
-| 18 | lacy | [L brother](https://www.twitch.tv/lacy/clip/ClearProudBeanVoteYea-aIeCXpEb_JBupXxG) | 49 | 2.3/h (Δ sur 9.2 h) | 21.5 h | Just Chatting | ✅ |
-| 19 | lacy | [a](https://www.twitch.tv/lacy/clip/AgitatedPrettyShieldRalpherZ-HvTNQG_3Y5FMN_ID) | 464 | 12.4/h (Δ sur 9.2 h) | 43.2 h | Just Chatting | ✅ |
-| 20 | lacy | [VIRAL 2](https://www.twitch.tv/lacy/clip/ExpensiveAstuteLionMoreCowbell-V9mP_SOA1ZuOxR4c) | 64 | 3.1/h (Δ sur 9.2 h) | 21.5 h | Just Chatting | ✅ |
+| 1 | lacy | [lacy want ti be pro](https://www.twitch.tv/lacy/clip/ZanySuaveBoarRlyTho-JOKvi2XT3Fx7IEOq) | 2111 | 32.2/h (Δ sur 1.6 h) | 26.9 h | Just Chatting | ✅ |
+| 2 | lacy | [lacy give small streamer life changing deal](https://www.twitch.tv/lacy/clip/SuperFurryGrasshopperPJSugar-B9bN_1LtXE0NnUWN) | 166 | 16.7/h (Δ sur 1.6 h) | 19.7 h | Just Chatting | ✅ |
+| 3 | lacy | [😂](https://www.twitch.tv/lacy/clip/UninterestedDependableOpossumPupper-U5hTkcxdckzMoO-4) | 164 | 10.5/h (Δ sur 1.6 h) | 23.0 h | Just Chatting | ✅ |
+| 4 | lacy | [Lacy and Clix open their store](https://www.twitch.tv/lacy/clip/RudeRelievedGoldfishEleGiggle-yrbRJFt9fL5ZQ156) | 287 | 14.3/h (Δ sur 1.6 h) | 24.4 h | Just Chatting | ✅ |
+| 5 | lacy | [a](https://www.twitch.tv/lacy/clip/InterestingUnsightlyGarageTooSpicy-V7CNm64fgUDsDX0W) | 2159 | 71.3/h (Δ sur 1.6 h) | 46.3 h | Just Chatting | ✅ |
+| 6 | clix | [clix cold rapid trio chem](https://www.twitch.tv/clix/clip/ResilientAlertWhaleMoreCowbell-_SdG9xG--CwB73dX) | 1636 | 154.3/h (Δ sur 1.6 h) | 18.0 h | jeu/autre | ✅ |
+| 7 | lacy | [w rage quit](https://www.twitch.tv/lacy/clip/BombasticPlausibleSardineSSSsss-eCH521RQZX3qm5vZ) | 1357 | 19.8/h (Δ sur 1.6 h) | 43.7 h | Just Chatting | ✅ |
+| 8 | lacy | [I swear](https://www.twitch.tv/lacy/clip/AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV) | 2000 | 32.2/h (Δ sur 1.6 h) | 43.7 h | Just Chatting | ✅ |
+| 9 | jasontheween | [Random twins proves twice to jason that twin tel](https://www.twitch.tv/jasontheween/clip/SpookyIgnorantSlothFailFish-uMNedMtZ7fO7uaQL) | 18 | 8.1/h (Δ sur 1.6 h) | 5.2 h | Just Chatting | ✅ |
+| 10 | lacy | [rage quit😂😂](https://www.twitch.tv/lacy/clip/ConfidentAttractiveSandwichVoteYea-SAFly1twstjodmrN) | 536 | 6.2/h (Δ sur 1.6 h) | 46.5 h | Just Chatting | ✅ |
+| 11 | jasontheween | [🔥 THE FINAL COREMAS STREAM DELIVERED EVERYTHING!](https://www.twitch.tv/jasontheween/clip/ObliviousExquisiteKathyTebowing-Mxoqqx4Xznmb_G91) | 9 | 3.1/h (Δ sur 1.6 h) | 8.1 h | Just Chatting | ✅ |
+| 12 | lacy | [a](https://www.twitch.tv/lacy/clip/SleepyExcitedCoyotePartyTime-HTuispvZQWunIwM8) | 977 | 36.6/h (Δ sur 1.6 h) | 45.9 h | Just Chatting | ✅ |
+| 13 | lacy | [L0 0700](https://www.twitch.tv/lacy/clip/ObedientAuspiciousCurryVoteYea-NtVej6GrsMVZRCqN) | 237 | 9.3/h (Δ sur 1.6 h) | 24.5 h | Just Chatting | ✅ |
+| 14 | clix | [clix cold sus](https://www.twitch.tv/clix/clip/JoyousBashfulCheesecakeDeIlluminati-Zie_g_cfcvgjUDEU) | 661 | 58.2/h (Δ sur 1.6 h) | 17.5 h | jeu/autre | ✅ |
+| 15 | lacy | [???](https://www.twitch.tv/lacy/clip/DistinctDreamyGazelleBibleThump-HBEX8MDijt_nbVrL) | 705 | 8.7/h (Δ sur 1.6 h) | 46.5 h | Just Chatting | ✅ |
+| 16 | lacy | [lacy ask how’s pro](https://www.twitch.tv/lacy/clip/MotionlessKawaiiCrowDeIlluminati-OSg9LixiDLfVqu1o) | 655 | 5.6/h (Δ sur 1.6 h) | 26.9 h | Just Chatting | ✅ |
+| 17 | lacy | [L brother](https://www.twitch.tv/lacy/clip/ClearProudBeanVoteYea-aIeCXpEb_JBupXxG) | 55 | 3.7/h (Δ sur 1.6 h) | 23.1 h | Just Chatting | ✅ |
+| 18 | lacy | [a](https://www.twitch.tv/lacy/clip/NastySplendidCarabeefAliens-eCVaQv5R9ZtnC8mu) | 636 | 23.5/h (Δ sur 1.6 h) | 45.2 h | Just Chatting | ✅ |
+| 19 | lacy | [lasy trolled](https://www.twitch.tv/lacy/clip/GenerousTalentedPepperTheRinger-fKe5gcB5PHZ2NVCs) | 418 | 5.6/h (Δ sur 1.6 h) | 27.0 h | Just Chatting | ✅ |
+| 20 | lacy | [a](https://www.twitch.tv/lacy/clip/AgitatedPrettyShieldRalpherZ-HvTNQG_3Y5FMN_ID) | 499 | 21.7/h (Δ sur 1.6 h) | 44.8 h | Just Chatting | ✅ |
 
 ## Fenêtres de campagne (clips des VOD autorisées, triés par vues × potentiel YouTube)
 | # | Streamer | Clip | Vues | Position VOD | Campagne | Hashtags |
@@ -66,7 +66,7 @@
 | 1 | stableronaldo | [ron plays new season of fn](https://www.twitch.tv/stableronaldo/clip/AdorableHelplessIcecreamRaccAttack-7L-BV_KcrtGqFdGh) | 8897 | 1:47:17 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 | 2 | stableronaldo | [Joe Bart is in Stables Chat](https://www.twitch.tv/stableronaldo/clip/WonderfulPricklySwallowTheRinger-HQ6PZ3l6mWJ08hur) | 1860 | 2:40:21 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 | 3 | stableronaldo | [OH YEAH, LA CHONA IS MY FAVORITE MEXICAN SONG](https://www.twitch.tv/stableronaldo/clip/MildTriumphantBunnyKAPOW-42zvrMKjtSSO5qHj) | 798 | 1:34:49 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
-| 4 | stableronaldo | [marlon hammer](https://www.twitch.tv/stableronaldo/clip/AggressiveBoldRavenKlappa-Q5etn-2kL6zMYT3T) | 605 | 2:02:29 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
+| 4 | stableronaldo | [marlon hammer](https://www.twitch.tv/stableronaldo/clip/AggressiveBoldRavenKlappa-Q5etn-2kL6zMYT3T) | 606 | 2:02:29 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 | 5 | stableronaldo | [lacy goes gym in fortnite](https://www.twitch.tv/stableronaldo/clip/JollyBitterJaguarFUNgineer-x-Ezz6f6UEohC6m8) | 273 | 1:52:03 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 | 6 | extraemily | [Emi grew to like minions because of Emily](https://www.twitch.tv/extraemily/clip/NastyAstuteInternKappa-ZvxALe7lDtx1PZZ8) | 397 | 4:47:48 | Emiru 71fd4b6c | #fortnitecreative #uefn |
 | 7 | extraemily | [Emily with the legendary pull](https://www.twitch.tv/extraemily/clip/ComfortableSarcasticRaisinMrDestructoid-GTSxlsDM0RaFo8Si) | 323 | 5:44:55 | Emiru 71fd4b6c | #fortnitecreative #uefn |
@@ -90,4 +90,4 @@
 | 25 | stableronaldo | [movement\](https://www.twitch.tv/stableronaldo/clip/BillowingManlyGoldfishDansGame-h4-v3X8reI-Xf-cX) | 8 | 1:37:23 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 
 ## Streamers émergents (lives IRL / Just Chatting)
-zackrawrr, qtcinderella, qoqsik, lirik, vanillamace, joe_bartolozzi, richyidk, jerma985, rdcgaming, northernlion, 2xrakai, realkatieb, mikarosemusic, denims, ironmouse, quin69, lospollostv, supertf, cinna, central_committee
+zackrawrr, qtcinderella, qoqsik, lirik, joe_bartolozzi, vanillamace, richyidk, jerma985, rdcgaming, northernlion, 2xrakai, realkatieb, mikarosemusic, denims, ironmouse, quin69, lospollostv, supertf, cinna, central_committee
