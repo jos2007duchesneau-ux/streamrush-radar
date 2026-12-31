@@ -1,69 +1,69 @@
-# Radar StreamRush — 2026-12-31T06:50:21Z
+# Radar StreamRush — 2026-12-31T12:10:49Z
 
-50 streamers suivis (30 fixes + 20 émergents), 290 clips classés.
+50 streamers suivis (30 fixes + 20 émergents), 292 clips classés.
 
 ## Meilleur potentiel (tous streamers)
 | # | Streamer | Clip | Vues | Vitesse actuelle | Âge | Catégorie | Autorisé |
 |---|---|---|---|---|---|---|---|
-| 1 | jasontheween | [bro dont know thors real name 🤣😭✌🏼](https://www.twitch.tv/jasontheween/clip/SincereSullenKoalaDancingBaby-xPkk-nGR1Li07FKj) | 1507 | 116.4/h (Δ sur 3.2 h) | 11.0 h | Just Chatting | ✅ |
-| 2 | lacy | [lacy gets attacked](https://www.twitch.tv/lacy/clip/HelplessCrepuscularAlligatorDancingBanana-Caxv9TBiHYRfVokU) | 1914 | 360.0/h (Δ sur 3.2 h) | 8.0 h | Just Chatting | ✅ |
-| 3 | lacy | [lacy call out al clippers out](https://www.twitch.tv/lacy/clip/PunchySuccessfulMuleTwitchRPG-RNPMRdo2h8XG7Vr3) | 358 | 45.3/h (Δ sur 3.2 h) | 8.4 h | Just Chatting | ✅ |
-| 4 | lacy | [MOST VIRAL TIKTOK EVER](https://www.twitch.tv/lacy/clip/PeacefulSpicyCheetahDxAbomb-GUhH6C4GBCVVpiRi) | 337 | 43.1/h (Δ sur 3.2 h) | 4.8 h | Just Chatting | ✅ |
-| 5 | lacy | [YUGI ANNOUCEMENT](https://www.twitch.tv/lacy/clip/GenerousBitterHorseradishBleedPurple-x3LhI45-pBOT7eJ8) | 569 | 83.4/h (Δ sur 3.2 h) | 7.2 h | Just Chatting | ✅ |
-| 6 | stableronaldo | [what did barry do bro ✌️😭👌](https://www.twitch.tv/stableronaldo/clip/ThoughtfulHelplessDootWow-1JNSxXFSLFQCjPrb) | 1434 | 112.7/h (Δ sur 3.2 h) | 10.1 h | Just Chatting | — |
-| 7 | stableronaldo | [Degloved HES CRAZY](https://www.twitch.tv/stableronaldo/clip/MildBoldWaterTwitchRaid-lIsc2eSKMNvbdWU_) | 5197 | 278.2/h (Δ sur 3.2 h) | 6.6 h | Just Chatting | — |
-| 8 | jasontheween | [JasonTheWeen Explains Tricking To Erica Ha! 😂](https://www.twitch.tv/jasontheween/clip/MoistPopularVultureOhMyDog-7zONswwFHKzekNd2) | 524 | 32.1/h (Δ sur 3.2 h) | 11.1 h | Just Chatting | ✅ |
-| 9 | jasontheween | [BURGER](https://www.twitch.tv/jasontheween/clip/LittlePoliteButterflyPraiseIt-sRk_qb6b6dFt6f1d) | 816 | 60.1/h (Δ sur 3.2 h) | 7.6 h | Just Chatting | ✅ |
-| 10 | lacy | [grown ahh man](https://www.twitch.tv/lacy/clip/LovelyWittyRadishBrainSlug-2_j-9OfRt29WwSpp) | 259 | 29.9/h (Δ sur 3.2 h) | 5.4 h | Just Chatting | ✅ |
-| 11 | lacy | [Lacy Attempts to do the video](https://www.twitch.tv/lacy/clip/ShortCrackyPoxFunRun-u_JNt782ly4XAYh3) | 179 | 26.7/h (Δ sur 3.2 h) | 5.1 h | Just Chatting | ✅ |
-| 12 | jasontheween | [😭👌🏻](https://www.twitch.tv/jasontheween/clip/BoldQuaintQueleaWOOP-2rq4Sq4pagvPItyC) | 345 | 20.8/h (Δ sur 3.2 h) | 11.5 h | Just Chatting | ✅ |
-| 13 | jasontheween | [oh fr](https://www.twitch.tv/jasontheween/clip/CoySmallBasenjiTheTarFu-oYQGsRulRI5i6-EB) | 336 | 40.3/h (Δ sur 3.2 h) | 11.3 h | Just Chatting | ✅ |
-| 14 | lacy | [clips](https://www.twitch.tv/lacy/clip/VivaciousInquisitiveGarlicCopyThis-DBXzoQlXt6BFzUfs) | 145 | 17.6/h (Δ sur 3.2 h) | 8.4 h | Just Chatting | ✅ |
-| 15 | lacy | [OhSHIT](https://www.twitch.tv/lacy/clip/YawningScaryPanPunchTrees-oe7CFWigQ2frg5ew) | 193 | 14.2/h (Δ sur 3.2 h) | 7.9 h | Just Chatting | ✅ |
-| 16 | clix | [LMFAOOOOOOOOOOOOOO](https://www.twitch.tv/clix/clip/AlertDependablePistachioOneHand-NhL6ZZPL5YqszDq0) | 836 | 71.1/h (Δ sur 3.2 h) | 5.9 h | jeu/autre | ✅ |
-| 17 | lacy | [a](https://www.twitch.tv/lacy/clip/BeautifulAssiduousDinosaurGingerPower-38Y1GulJVyKwFMS4) | 4152 | 128.1/h (Δ sur 3.2 h) | 33.5 h | Just Chatting | ✅ |
-| 18 | nymn | [it's forsen](https://www.twitch.tv/nymn/clip/IronicCreativePandaLitFam-9Hh4-lQ1qJdWlBdH) | 7874 | 457.6/h (Δ sur 3.2 h) | 10.4 h | Just Chatting | — |
-| 19 | lacy | [Lacy Leak](https://www.twitch.tv/lacy/clip/EasyHeartlessTitanDeIlluminati-gcdVEf4see10RC8S) | 95 | 8.8/h (Δ sur 3.2 h) | 4.4 h | Just Chatting | ✅ |
-| 20 | lacy | [wrap it up brah](https://www.twitch.tv/lacy/clip/JoyousSourTurnipNotATK-DOy5e5J2lTmClhJ6) | 120 | 11.0/h (Δ sur 3.2 h) | 8.3 h | Just Chatting | ✅ |
-| 21 | jasontheween | [jason hating on olivia rodrigo then starts singi](https://www.twitch.tv/jasontheween/clip/FragileCleanVampireSeemsGood-VrYyCAaQqRNIU37s) | 158 | 15.7/h (Δ sur 3.2 h) | 7.9 h | Just Chatting | ✅ |
-| 22 | jynxzi | [LOL jynxzi mad](https://www.twitch.tv/jynxzi/clip/MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn) | 2642 | 208.0/h (Δ sur 3.2 h) | 6.8 h | jeu/autre | — |
-| 23 | lacy | [wwwwwww](https://www.twitch.tv/lacy/clip/BumblingMoralPotatoCharlietheUnicorn-hZzRx_ZB9LxLN1rp) | 2214 | 59.8/h (Δ sur 3.2 h) | 33.2 h | Just Chatting | ✅ |
-| 24 | nymn | [erobb wins](https://www.twitch.tv/nymn/clip/AmusedCarefulFennelKevinTurtle-NDEzz-dt1Wxsk_NB) | 5151 | 215.9/h (Δ sur 3.2 h) | 12.7 h | Just Chatting | — |
-| 25 | lacy | [Lacy Goes over his new years resolution😂](https://www.twitch.tv/lacy/clip/ExquisiteJollyGorillaCharlieBitMe-VgsxShGt8DwBqwHg) | 201 | 8.2/h (Δ sur 3.2 h) | 26.1 h | Just Chatting | ✅ |
-| 26 | jasontheween | [tip meets weenie](https://www.twitch.tv/jasontheween/clip/AcceptableZealousLadiesKappa-dmnD2EUCEv9M4fxc) | 111 | 6.3/h (Δ sur 3.2 h) | 6.8 h | Just Chatting | ✅ |
-| 27 | lacy | [a](https://www.twitch.tv/lacy/clip/CooperativeNeighborlyOpossumRlyTho-EBDGhpUBhaLBtz84) | 1519 | 34.0/h (Δ sur 3.2 h) | 33.0 h | Just Chatting | ✅ |
-| 28 | lacy | [2.5bil 😳](https://www.twitch.tv/lacy/clip/CreativePoorKiwiRlyTho-5Be7ReN6x_CtJNge) | 70 | 3.8/h (Δ sur 3.2 h) | 8.5 h | Just Chatting | ✅ |
-| 29 | lacy | [Lacy trying to reach 2.5 B views](https://www.twitch.tv/lacy/clip/BovineBashfulHeronStrawBeary-2OF5GvS-rV2z4Fn_) | 75 | 6.0/h (Δ sur 3.2 h) | 8.5 h | Just Chatting | ✅ |
-| 30 | hasanabi | [WHERE IS THE LIE](https://www.twitch.tv/hasanabi/clip/SmellyArborealPigBudStar-TiBDGNEmpulctTwx) | 962 | 79.0/h (Δ sur 3.2 h) | 8.3 h | Just Chatting | — |
+| 1 | jasontheween | [bro dont know thors real name 🤣😭✌🏼](https://www.twitch.tv/jasontheween/clip/SincereSullenKoalaDancingBaby-xPkk-nGR1Li07FKj) | 1850 | 64.2/h (Δ sur 5.3 h) | 16.3 h | Just Chatting | ✅ |
+| 2 | lacy | [lacy gets attacked](https://www.twitch.tv/lacy/clip/HelplessCrepuscularAlligatorDancingBanana-Caxv9TBiHYRfVokU) | 2711 | 149.2/h (Δ sur 5.3 h) | 13.3 h | Just Chatting | ✅ |
+| 3 | lacy | [........](https://www.twitch.tv/lacy/clip/CoySassyPidgeonKappa-f_VNttPHmdOG9Z6_) | 871 | 100.5/h (Δ sur 5.3 h) | 12.4 h | Just Chatting | ✅ |
+| 4 | lacy | [lacy call out al clippers out](https://www.twitch.tv/lacy/clip/PunchySuccessfulMuleTwitchRPG-RNPMRdo2h8XG7Vr3) | 495 | 25.6/h (Δ sur 5.3 h) | 13.8 h | Just Chatting | ✅ |
+| 5 | stableronaldo | [what did barry do bro ✌️😭👌](https://www.twitch.tv/stableronaldo/clip/ThoughtfulHelplessDootWow-1JNSxXFSLFQCjPrb) | 2078 | 120.6/h (Δ sur 5.3 h) | 15.5 h | Just Chatting | — |
+| 6 | lacy | [MOST VIRAL TIKTOK EVER](https://www.twitch.tv/lacy/clip/PeacefulSpicyCheetahDxAbomb-GUhH6C4GBCVVpiRi) | 464 | 23.8/h (Δ sur 5.3 h) | 10.2 h | Just Chatting | ✅ |
+| 7 | stableronaldo | [Degloved HES CRAZY](https://www.twitch.tv/stableronaldo/clip/MildBoldWaterTwitchRaid-lIsc2eSKMNvbdWU_) | 6247 | 196.6/h (Δ sur 5.3 h) | 12.0 h | Just Chatting | — |
+| 8 | lacy | [Lacy deletes the most viewed tiktok](https://www.twitch.tv/lacy/clip/DignifiedAgreeableSlothTBTacoRight-E-tPpSn7oMrJlmkr) | 505 | 27.5/h (Δ sur 5.3 h) | 8.3 h | Just Chatting | ✅ |
+| 9 | lacy | [YUGI ANNOUCEMENT](https://www.twitch.tv/lacy/clip/GenerousBitterHorseradishBleedPurple-x3LhI45-pBOT7eJ8) | 792 | 41.8/h (Δ sur 5.3 h) | 12.5 h | Just Chatting | ✅ |
+| 10 | lacy | [a](https://www.twitch.tv/lacy/clip/GentleLaconicDragonflyAllenHuhu-HLNSzpXTn19ShUFQ) | 227 | 31.5/h (Δ sur 5.3 h) | 8.4 h | Just Chatting | ✅ |
+| 11 | jasontheween | [JasonTheWeen Explains Tricking To Erica Ha! 😂](https://www.twitch.tv/jasontheween/clip/MoistPopularVultureOhMyDog-7zONswwFHKzekNd2) | 645 | 22.7/h (Δ sur 5.3 h) | 16.4 h | Just Chatting | ✅ |
+| 12 | lacy | [grown ahh man](https://www.twitch.tv/lacy/clip/LovelyWittyRadishBrainSlug-2_j-9OfRt29WwSpp) | 380 | 22.7/h (Δ sur 5.3 h) | 10.7 h | Just Chatting | ✅ |
+| 13 | jasontheween | [BURGER](https://www.twitch.tv/jasontheween/clip/LittlePoliteButterflyPraiseIt-sRk_qb6b6dFt6f1d) | 1001 | 34.6/h (Δ sur 5.3 h) | 12.9 h | Just Chatting | ✅ |
+| 14 | lacy | [Lacy Attempts to do the video](https://www.twitch.tv/lacy/clip/ShortCrackyPoxFunRun-u_JNt782ly4XAYh3) | 264 | 15.9/h (Δ sur 5.3 h) | 10.5 h | Just Chatting | ✅ |
+| 15 | jasontheween | [😭👌🏻](https://www.twitch.tv/jasontheween/clip/BoldQuaintQueleaWOOP-2rq4Sq4pagvPItyC) | 440 | 17.8/h (Δ sur 5.3 h) | 16.9 h | Just Chatting | ✅ |
+| 16 | lacy | [Lacy FaceTimes Yonna Jay! 😂](https://www.twitch.tv/lacy/clip/CogentNaivePuddingBibleThump-RDLmaWAlg0IBz2DH) | 75 | 5.2/h (Δ sur 5.3 h) | 10.1 h | Just Chatting | ✅ |
+| 17 | lacy | [Get the fuh away from me](https://www.twitch.tv/lacy/clip/AmusedTallTofuM4xHeh-8aH2RdjuArAQwjCp) | 214 | 11.4/h (Δ sur 5.3 h) | 10.6 h | Just Chatting | ✅ |
+| 18 | nymn | [it's forsen](https://www.twitch.tv/nymn/clip/IronicCreativePandaLitFam-9Hh4-lQ1qJdWlBdH) | 9907 | 380.6/h (Δ sur 5.3 h) | 15.7 h | Just Chatting | — |
+| 19 | lacy | [JasonTheWeen FaceTimes Lacy! 😂](https://www.twitch.tv/lacy/clip/NaiveTacitHorseCurseLit-UIVnENw0_yYT1FDb) | 62 | 3.7/h (Δ sur 5.3 h) | 10.0 h | Just Chatting | ✅ |
+| 20 | jasontheween | [🔴IRL IN NYC🔴CHECKING BAKERY AUNTY 🔴BALL DROP TMR](https://www.twitch.tv/jasontheween/clip/CourageousSweetPastaUnSane-o1PFft8p5ecmMLKd) | 74 | 5.2/h (Δ sur 5.3 h) | 13.9 h | Just Chatting | ✅ |
+| 21 | lacy | [OhSHIT](https://www.twitch.tv/lacy/clip/YawningScaryPanPunchTrees-oe7CFWigQ2frg5ew) | 235 | 7.9/h (Δ sur 5.3 h) | 13.2 h | Just Chatting | ✅ |
+| 22 | yourragegaming | [Rage reacts to Emily and Mari talking about crea](https://www.twitch.tv/yourragegaming/clip/KathishCheerfulPidgeonAliens-UdrmMRtvWefdMGiA) | 666 | 42.9/h (Δ sur 5.3 h) | 10.3 h | Just Chatting | — |
+| 23 | lacy | [a](https://www.twitch.tv/lacy/clip/BeautifulAssiduousDinosaurGingerPower-38Y1GulJVyKwFMS4) | 4349 | 36.9/h (Δ sur 5.3 h) | 38.8 h | Just Chatting | ✅ |
+| 24 | clix | [LMFAOOOOOOOOOOOOOO](https://www.twitch.tv/clix/clip/AlertDependablePistachioOneHand-NhL6ZZPL5YqszDq0) | 981 | 27.1/h (Δ sur 5.3 h) | 11.2 h | jeu/autre | ✅ |
+| 25 | jasontheween | [oh fr](https://www.twitch.tv/jasontheween/clip/CoySmallBasenjiTheTarFu-oYQGsRulRI5i6-EB) | 412 | 14.2/h (Δ sur 5.3 h) | 16.6 h | Just Chatting | ✅ |
+| 26 | jasontheween | [jason hating on olivia rodrigo then starts singi](https://www.twitch.tv/jasontheween/clip/FragileCleanVampireSeemsGood-VrYyCAaQqRNIU37s) | 222 | 12.0/h (Δ sur 5.3 h) | 13.2 h | Just Chatting | ✅ |
+| 27 | clix | [Lacy and Clix open the store](https://www.twitch.tv/clix/clip/LazyZanyPepperCeilingCat-w33idkxmmJlG5UY5) | 36 | 5.4/h (Δ sur 5.3 h) | 5.9 h | Just Chatting | ✅ |
+| 28 | jynxzi | [LOL jynxzi mad](https://www.twitch.tv/jynxzi/clip/MuddyObservantConsoleBrokeBack-8DcbCy9g0N6MSORn) | 3395 | 141.0/h (Δ sur 5.3 h) | 12.1 h | jeu/autre | — |
+| 29 | lacy | [clips](https://www.twitch.tv/lacy/clip/VivaciousInquisitiveGarlicCopyThis-DBXzoQlXt6BFzUfs) | 183 | 7.1/h (Δ sur 5.3 h) | 13.8 h | Just Chatting | ✅ |
+| 30 | lacy | [2.5bil 😳](https://www.twitch.tv/lacy/clip/CreativePoorKiwiRlyTho-5Be7ReN6x_CtJNge) | 96 | 4.9/h (Δ sur 5.3 h) | 13.8 h | Just Chatting | ✅ |
 
 ## Créateurs AUTORISÉS (republication permise par écrit)
 | # | Streamer | Clip | Vues | Vitesse actuelle | Âge | Catégorie | Autorisé |
 |---|---|---|---|---|---|---|---|
-| 1 | jasontheween | [bro dont know thors real name 🤣😭✌🏼](https://www.twitch.tv/jasontheween/clip/SincereSullenKoalaDancingBaby-xPkk-nGR1Li07FKj) | 1507 | 116.4/h (Δ sur 3.2 h) | 11.0 h | Just Chatting | ✅ |
-| 2 | lacy | [lacy gets attacked](https://www.twitch.tv/lacy/clip/HelplessCrepuscularAlligatorDancingBanana-Caxv9TBiHYRfVokU) | 1914 | 360.0/h (Δ sur 3.2 h) | 8.0 h | Just Chatting | ✅ |
-| 3 | lacy | [lacy call out al clippers out](https://www.twitch.tv/lacy/clip/PunchySuccessfulMuleTwitchRPG-RNPMRdo2h8XG7Vr3) | 358 | 45.3/h (Δ sur 3.2 h) | 8.4 h | Just Chatting | ✅ |
-| 4 | lacy | [MOST VIRAL TIKTOK EVER](https://www.twitch.tv/lacy/clip/PeacefulSpicyCheetahDxAbomb-GUhH6C4GBCVVpiRi) | 337 | 43.1/h (Δ sur 3.2 h) | 4.8 h | Just Chatting | ✅ |
-| 5 | lacy | [YUGI ANNOUCEMENT](https://www.twitch.tv/lacy/clip/GenerousBitterHorseradishBleedPurple-x3LhI45-pBOT7eJ8) | 569 | 83.4/h (Δ sur 3.2 h) | 7.2 h | Just Chatting | ✅ |
-| 6 | jasontheween | [JasonTheWeen Explains Tricking To Erica Ha! 😂](https://www.twitch.tv/jasontheween/clip/MoistPopularVultureOhMyDog-7zONswwFHKzekNd2) | 524 | 32.1/h (Δ sur 3.2 h) | 11.1 h | Just Chatting | ✅ |
-| 7 | jasontheween | [BURGER](https://www.twitch.tv/jasontheween/clip/LittlePoliteButterflyPraiseIt-sRk_qb6b6dFt6f1d) | 816 | 60.1/h (Δ sur 3.2 h) | 7.6 h | Just Chatting | ✅ |
-| 8 | lacy | [grown ahh man](https://www.twitch.tv/lacy/clip/LovelyWittyRadishBrainSlug-2_j-9OfRt29WwSpp) | 259 | 29.9/h (Δ sur 3.2 h) | 5.4 h | Just Chatting | ✅ |
-| 9 | lacy | [Lacy Attempts to do the video](https://www.twitch.tv/lacy/clip/ShortCrackyPoxFunRun-u_JNt782ly4XAYh3) | 179 | 26.7/h (Δ sur 3.2 h) | 5.1 h | Just Chatting | ✅ |
-| 10 | jasontheween | [😭👌🏻](https://www.twitch.tv/jasontheween/clip/BoldQuaintQueleaWOOP-2rq4Sq4pagvPItyC) | 345 | 20.8/h (Δ sur 3.2 h) | 11.5 h | Just Chatting | ✅ |
-| 11 | jasontheween | [oh fr](https://www.twitch.tv/jasontheween/clip/CoySmallBasenjiTheTarFu-oYQGsRulRI5i6-EB) | 336 | 40.3/h (Δ sur 3.2 h) | 11.3 h | Just Chatting | ✅ |
-| 12 | lacy | [clips](https://www.twitch.tv/lacy/clip/VivaciousInquisitiveGarlicCopyThis-DBXzoQlXt6BFzUfs) | 145 | 17.6/h (Δ sur 3.2 h) | 8.4 h | Just Chatting | ✅ |
-| 13 | lacy | [OhSHIT](https://www.twitch.tv/lacy/clip/YawningScaryPanPunchTrees-oe7CFWigQ2frg5ew) | 193 | 14.2/h (Δ sur 3.2 h) | 7.9 h | Just Chatting | ✅ |
-| 14 | clix | [LMFAOOOOOOOOOOOOOO](https://www.twitch.tv/clix/clip/AlertDependablePistachioOneHand-NhL6ZZPL5YqszDq0) | 836 | 71.1/h (Δ sur 3.2 h) | 5.9 h | jeu/autre | ✅ |
-| 15 | lacy | [a](https://www.twitch.tv/lacy/clip/BeautifulAssiduousDinosaurGingerPower-38Y1GulJVyKwFMS4) | 4152 | 128.1/h (Δ sur 3.2 h) | 33.5 h | Just Chatting | ✅ |
-| 16 | lacy | [Lacy Leak](https://www.twitch.tv/lacy/clip/EasyHeartlessTitanDeIlluminati-gcdVEf4see10RC8S) | 95 | 8.8/h (Δ sur 3.2 h) | 4.4 h | Just Chatting | ✅ |
-| 17 | lacy | [wrap it up brah](https://www.twitch.tv/lacy/clip/JoyousSourTurnipNotATK-DOy5e5J2lTmClhJ6) | 120 | 11.0/h (Δ sur 3.2 h) | 8.3 h | Just Chatting | ✅ |
-| 18 | jasontheween | [jason hating on olivia rodrigo then starts singi](https://www.twitch.tv/jasontheween/clip/FragileCleanVampireSeemsGood-VrYyCAaQqRNIU37s) | 158 | 15.7/h (Δ sur 3.2 h) | 7.9 h | Just Chatting | ✅ |
-| 19 | lacy | [wwwwwww](https://www.twitch.tv/lacy/clip/BumblingMoralPotatoCharlietheUnicorn-hZzRx_ZB9LxLN1rp) | 2214 | 59.8/h (Δ sur 3.2 h) | 33.2 h | Just Chatting | ✅ |
-| 20 | lacy | [Lacy Goes over his new years resolution😂](https://www.twitch.tv/lacy/clip/ExquisiteJollyGorillaCharlieBitMe-VgsxShGt8DwBqwHg) | 201 | 8.2/h (Δ sur 3.2 h) | 26.1 h | Just Chatting | ✅ |
+| 1 | jasontheween | [bro dont know thors real name 🤣😭✌🏼](https://www.twitch.tv/jasontheween/clip/SincereSullenKoalaDancingBaby-xPkk-nGR1Li07FKj) | 1850 | 64.2/h (Δ sur 5.3 h) | 16.3 h | Just Chatting | ✅ |
+| 2 | lacy | [lacy gets attacked](https://www.twitch.tv/lacy/clip/HelplessCrepuscularAlligatorDancingBanana-Caxv9TBiHYRfVokU) | 2711 | 149.2/h (Δ sur 5.3 h) | 13.3 h | Just Chatting | ✅ |
+| 3 | lacy | [........](https://www.twitch.tv/lacy/clip/CoySassyPidgeonKappa-f_VNttPHmdOG9Z6_) | 871 | 100.5/h (Δ sur 5.3 h) | 12.4 h | Just Chatting | ✅ |
+| 4 | lacy | [lacy call out al clippers out](https://www.twitch.tv/lacy/clip/PunchySuccessfulMuleTwitchRPG-RNPMRdo2h8XG7Vr3) | 495 | 25.6/h (Δ sur 5.3 h) | 13.8 h | Just Chatting | ✅ |
+| 5 | lacy | [MOST VIRAL TIKTOK EVER](https://www.twitch.tv/lacy/clip/PeacefulSpicyCheetahDxAbomb-GUhH6C4GBCVVpiRi) | 464 | 23.8/h (Δ sur 5.3 h) | 10.2 h | Just Chatting | ✅ |
+| 6 | lacy | [Lacy deletes the most viewed tiktok](https://www.twitch.tv/lacy/clip/DignifiedAgreeableSlothTBTacoRight-E-tPpSn7oMrJlmkr) | 505 | 27.5/h (Δ sur 5.3 h) | 8.3 h | Just Chatting | ✅ |
+| 7 | lacy | [YUGI ANNOUCEMENT](https://www.twitch.tv/lacy/clip/GenerousBitterHorseradishBleedPurple-x3LhI45-pBOT7eJ8) | 792 | 41.8/h (Δ sur 5.3 h) | 12.5 h | Just Chatting | ✅ |
+| 8 | lacy | [a](https://www.twitch.tv/lacy/clip/GentleLaconicDragonflyAllenHuhu-HLNSzpXTn19ShUFQ) | 227 | 31.5/h (Δ sur 5.3 h) | 8.4 h | Just Chatting | ✅ |
+| 9 | jasontheween | [JasonTheWeen Explains Tricking To Erica Ha! 😂](https://www.twitch.tv/jasontheween/clip/MoistPopularVultureOhMyDog-7zONswwFHKzekNd2) | 645 | 22.7/h (Δ sur 5.3 h) | 16.4 h | Just Chatting | ✅ |
+| 10 | lacy | [grown ahh man](https://www.twitch.tv/lacy/clip/LovelyWittyRadishBrainSlug-2_j-9OfRt29WwSpp) | 380 | 22.7/h (Δ sur 5.3 h) | 10.7 h | Just Chatting | ✅ |
+| 11 | jasontheween | [BURGER](https://www.twitch.tv/jasontheween/clip/LittlePoliteButterflyPraiseIt-sRk_qb6b6dFt6f1d) | 1001 | 34.6/h (Δ sur 5.3 h) | 12.9 h | Just Chatting | ✅ |
+| 12 | lacy | [Lacy Attempts to do the video](https://www.twitch.tv/lacy/clip/ShortCrackyPoxFunRun-u_JNt782ly4XAYh3) | 264 | 15.9/h (Δ sur 5.3 h) | 10.5 h | Just Chatting | ✅ |
+| 13 | jasontheween | [😭👌🏻](https://www.twitch.tv/jasontheween/clip/BoldQuaintQueleaWOOP-2rq4Sq4pagvPItyC) | 440 | 17.8/h (Δ sur 5.3 h) | 16.9 h | Just Chatting | ✅ |
+| 14 | lacy | [Lacy FaceTimes Yonna Jay! 😂](https://www.twitch.tv/lacy/clip/CogentNaivePuddingBibleThump-RDLmaWAlg0IBz2DH) | 75 | 5.2/h (Δ sur 5.3 h) | 10.1 h | Just Chatting | ✅ |
+| 15 | lacy | [Get the fuh away from me](https://www.twitch.tv/lacy/clip/AmusedTallTofuM4xHeh-8aH2RdjuArAQwjCp) | 214 | 11.4/h (Δ sur 5.3 h) | 10.6 h | Just Chatting | ✅ |
+| 16 | lacy | [JasonTheWeen FaceTimes Lacy! 😂](https://www.twitch.tv/lacy/clip/NaiveTacitHorseCurseLit-UIVnENw0_yYT1FDb) | 62 | 3.7/h (Δ sur 5.3 h) | 10.0 h | Just Chatting | ✅ |
+| 17 | jasontheween | [🔴IRL IN NYC🔴CHECKING BAKERY AUNTY 🔴BALL DROP TMR](https://www.twitch.tv/jasontheween/clip/CourageousSweetPastaUnSane-o1PFft8p5ecmMLKd) | 74 | 5.2/h (Δ sur 5.3 h) | 13.9 h | Just Chatting | ✅ |
+| 18 | lacy | [OhSHIT](https://www.twitch.tv/lacy/clip/YawningScaryPanPunchTrees-oe7CFWigQ2frg5ew) | 235 | 7.9/h (Δ sur 5.3 h) | 13.2 h | Just Chatting | ✅ |
+| 19 | lacy | [a](https://www.twitch.tv/lacy/clip/BeautifulAssiduousDinosaurGingerPower-38Y1GulJVyKwFMS4) | 4349 | 36.9/h (Δ sur 5.3 h) | 38.8 h | Just Chatting | ✅ |
+| 20 | clix | [LMFAOOOOOOOOOOOOOO](https://www.twitch.tv/clix/clip/AlertDependablePistachioOneHand-NhL6ZZPL5YqszDq0) | 981 | 27.1/h (Δ sur 5.3 h) | 11.2 h | jeu/autre | ✅ |
 
 ## Fenêtres de campagne (clips des VOD autorisées, triés par vues × potentiel YouTube)
 | # | Streamer | Clip | Vues | Position VOD | Campagne | Hashtags |
 |---|---|---|---|---|---|---|
-| 1 | stableronaldo | [ron plays new season of fn](https://www.twitch.tv/stableronaldo/clip/AdorableHelplessIcecreamRaccAttack-7L-BV_KcrtGqFdGh) | 8944 | 1:47:17 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
+| 1 | stableronaldo | [ron plays new season of fn](https://www.twitch.tv/stableronaldo/clip/AdorableHelplessIcecreamRaccAttack-7L-BV_KcrtGqFdGh) | 8945 | 1:47:17 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 | 2 | stableronaldo | [Joe Bart is in Stables Chat](https://www.twitch.tv/stableronaldo/clip/WonderfulPricklySwallowTheRinger-HQ6PZ3l6mWJ08hur) | 1869 | 2:40:21 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 | 3 | stableronaldo | [OH YEAH, LA CHONA IS MY FAVORITE MEXICAN SONG](https://www.twitch.tv/stableronaldo/clip/MildTriumphantBunnyKAPOW-42zvrMKjtSSO5qHj) | 803 | 1:34:49 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 | 4 | stableronaldo | [marlon hammer](https://www.twitch.tv/stableronaldo/clip/AggressiveBoldRavenKlappa-Q5etn-2kL6zMYT3T) | 607 | 2:02:29 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
@@ -87,7 +87,7 @@
 | 22 | stableronaldo | [aura](https://www.twitch.tv/stableronaldo/clip/SuccessfulThankfulArugulaCurseLit-zgV9GREszwBOzDjC) | 9 | 3:12:39 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 | 23 | emiru | [SUB SUNDAY!!! :D ❄️ IM HOME VARIETY GAMING ❄️ SU](https://www.twitch.tv/emiru/clip/PlayfulElegantCroissantKappaClaus-24kon6p5API0spz2) | 16 | 5:42:58 | Emiru 71fd4b6c | #fortnitecreative #uefn |
 | 24 | emiru | [SUB SUNDAY!!! :D ❄️ IM HOME VARIETY GAMING ❄️ SU](https://www.twitch.tv/emiru/clip/DullOilyOkapiChocolateRain--NzWOwZcma924uep) | 16 | 5:40:34 | Emiru 71fd4b6c | #fortnitecreative #uefn |
-| 25 | stableronaldo | [movement\](https://www.twitch.tv/stableronaldo/clip/BillowingManlyGoldfishDansGame-h4-v3X8reI-Xf-cX) | 8 | 1:37:23 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
+| 25 | stableronaldo | [Big OVO](https://www.twitch.tv/stableronaldo/clip/UnusualSpineyChamoisPanicVis-Mop3l-I_EsVxq_Ks) | 8 | 1:25:11 | CORE Gaming 229a8097 | #Fortnite #Stableronaldo |
 
 ## Streamers émergents (lives IRL / Just Chatting)
 zackrawrr, qoqsik, lirik, joe_bartolozzi, vanillamace, richyidk, jerma985, nymn, rynenzo, rdcgaming, northernlion, realkatieb, denims, ironmouse, adapt, quin69, supertf, cinna, central_committee, angryginge13
